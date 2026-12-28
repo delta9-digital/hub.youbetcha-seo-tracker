@@ -1,0 +1,4515 @@
+{
+  "date": "2026-12-28",
+  "site": {
+    "base": "https://youbetchacannabis.com",
+    "robotsTxt": "User-agent: *\nDisallow: /wp-content/uploads/wc-logs/\nDisallow: /wp-content/uploads/woocommerce_transient_files/\nDisallow: /wp-content/uploads/woocommerce_uploads/\nDisallow: /*?add-to-cart=\nDisallow: /*?*add-to-cart=\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nCrawl-delay: 10\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://youbetchacannabis.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+    "sitemaps": [
+      "https://youbetchacannabis.com/post-sitemap.xml",
+      "https://youbetchacannabis.com/page-sitemap.xml",
+      "https://youbetchacannabis.com/product-sitemap.xml",
+      "https://youbetchacannabis.com/category-sitemap.xml",
+      "https://youbetchacannabis.com/post_tag-sitemap.xml",
+      "https://youbetchacannabis.com/product_cat-sitemap.xml",
+      "https://youbetchacannabis.com/product_tag-sitemap.xml",
+      "https://youbetchacannabis.com/commission_cat-sitemap.xml",
+      "https://youbetchacannabis.com/author-sitemap.xml"
+    ],
+    "sitemapCounts": {
+      "post": 15,
+      "page": 24,
+      "product": 11,
+      "category": 3,
+      "post_tag": 181,
+      "product_cat": 133,
+      "product_tag": 20,
+      "commission_cat": 2,
+      "author": 2
+    },
+    "urlCount": 391,
+    "entries": [
+      {
+        "path": "/news-resources/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/functional-mushrooms-benefits/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/exploring-additional-cannabinoids-with-you-betcha-2/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/thc-gummies-for-sleep/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/lgbtq-cannabis-brand/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/how-to-choose-thc-products/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/thc-drink-potency/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/thc-drinks-for-sleep/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/thc-drinks-vs-alcohol-a-better-way-to-unwind/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/thc-for-different-times-of-day/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/how-long-do-thc-drinks-take-to-kick-in/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/best-thc-drinks-for-beginners-what-to-expect-on-your-first-sip/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/next-steps-for-cbd-in-minnesota/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/the-abcs-of-cbd-and-thc/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/exploring-additional-cannabinoids-with-you-betcha/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/color-palette/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/icons/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/products-old/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/single-product/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/sorry/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/style-guide/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/1447-2/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/wholesale-registration/thanks/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/agent-details-dashboard/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/all-products/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/cart/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/checkout/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/my-account/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/all-products/thc-gummies/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/about-us/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/contact-us/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/all-products/thc-drinks/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/disclaimer/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/terms-of-service/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/wholesale-registration/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/privacy-policy/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/faq/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/testing-results/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/products-old/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/day-time-gummies-strawberry-kiwi-sourgreenapple/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/night-time-beverage/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/hibiscus-mint/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/blood-orange-lime/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/any-time-beverage/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/jasmine-lemon/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/day-time-gummies-strawberry-watermelon/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/night-time-gummies-strawberry-watermelon/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/any-time-gummies-strawberry-watermelon/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/category/event/",
+        "sitemap": "category"
+      },
+      {
+        "path": "/category/news/",
+        "sitemap": "category"
+      },
+      {
+        "path": "/category/resources/",
+        "sitemap": "category"
+      },
+      {
+        "path": "/tag/adaptogen-infused-thc-beverages/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/adaptogen-thc-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/adaptogenic-mushrooms/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/adaptogenic-sleep-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/adaptogens-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/additional-cannabinoids/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/additional-cannabinoids-cbg/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/alcohol-alternative/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/alcohol-alternative-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/alternative-to-alcohol-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/anytime-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/balanced-thc-buzz/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/best-hemp-blend-for-daytime-and-nighttime/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabinoid-education/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabinoid-synergy/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-beverages/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-community/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-drink-for-relaxation/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-drink-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-drinks-vs-alcohol/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-edibles/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-gummies-for-deep-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-lifestyle/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-lifestyle-brand/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-pride-celebration/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-sleep-support/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-wellness/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cannabis-infused-sparkling-water/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbd-cbn-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbd-and-thc-together/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbd-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbd-cbn-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbd-cbn-sleep-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbd-for-stress/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbd-immune-support/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbd-sleep-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbd-thc-gummies-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbg-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbg-for-focus/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbg-for-inflammation/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbg-vs-cbd/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbn-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbn-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbn-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbn-gummies-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbn-sleep-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cbn-vs-cbd-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/chaga-mushroom/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/chaga-mushroom-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cognitive-support-mushroom/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cordyceps-energy-support/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cordyceps-for-stamina/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cordyceps-for-workouts/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cordyceps-mushroom/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/cordyceps-mushroom-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/daytime-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/daytime-thc-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/deep-restorative-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/entourage-effect/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/entourage-effect-cannabinoids/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/farm-to-shelf-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/farm-to-shelf-thc-products/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/fast-acting-thc-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/fast-acting-thc-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/focus/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/full-spectrum-cannabis/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/full-spectrum-cbd/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/full-spectrum-cbd-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/full-spectrum-thc-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-cannabinoids/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-cannabis/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-cannabis-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-hemp-beverage/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-mushroom/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-mushroom-thc-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-mushroom-thc-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-mushrooms/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-mushrooms-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/functional-wellness/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/gummies-with-adaptogens-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/hemp-sleep-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/hemp-sleep-products/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/hemp-wellness/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/hemp-wellness-routine/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/hemp-derived-cannabinoids/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/hemp-derived-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/hemp-derived-thc-beverages/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/high-quality-thc-beverages/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/immune-system/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/inclusive-cannabis-brand/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/inclusive-hemp-brand/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/infused-beverages/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/lgbtq-allies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/lgbtq-friendly-brand/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/lgbtq-friendly-thc-brand/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/lgbtq-inclusive-wellness-brand/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/lions-mane-for-focus/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/lions-mane-for-memory/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/lions-mane-mushroom/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/lions-mane-mushroom-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/low-calorie-thc-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/low-dose-cannabis-beverage/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/micro-dose-thc-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/microdose-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/microdose-thc-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/minnesota-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/minor-cannabinoids/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushroom-chocolate/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushroom-for-endurance/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushroom-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushroom-infused/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushroom-infused-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushroom-tea/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushroom-tea-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushrooms-for-focus/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushrooms-for-immune-support/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/mushrooms-for-stress-relief/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/nano-emulsified-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/natural-brain-boost/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/natural-sleep-aid/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/natural-sleep-aid-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/natural-wellness-support/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/night-time-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/night-time-thc-beverage/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/nighttime-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/nighttime-thc-beverage/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/nighttime-thc-drink/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/no-hangover-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/non-alcoholic-buzz/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/pride-cannabis-event/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/pride-celebration/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/pride-event-brand/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/pride-event-cannabis-brand/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/quality-thc-beverages/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/reishi-antioxidant-properties/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/reishi-for-relaxation/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/reishi-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/reishi-for-stress-relief/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/reishi-immune-support/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/reishi-mushroom/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/reishi-mushroom-benefits/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/reishi-sleep-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/sedative-cannabinoids/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/sleep-recovery/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/sober-curious-lifestyle/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/stress/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-alcohol-alternative/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-beverage-for-focus/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-beverages/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-beverages-and-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-daily-routine/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-drink-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-drink-guide/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-drinks-at-events/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-drinks-at-pride/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-drinks-for-relaxation/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-drinks-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-drinks-vs-alcohol/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-drinks-vs-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-for-energy/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-for-focus/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-for-productivity/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-for-relaxation/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-for-socializing/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-formulation/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-gummies/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-gummies-for-sleep/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-instead-of-alcohol/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-products/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-seltzer/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-seltzer-daytime-vs-nighttime/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-sleep-beverage/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-tea/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-wellness/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/thc-wellness-products/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/used-in-traditional-medicine/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/you-betcha-thc/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/tag/zero-sugar-thc-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "path": "/product-category/10mg/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/caffeine/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/dietiry-facts/cruelty-free/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/dietiry-facts/non-gmo/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/dietiry-facts/organically-farmed/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/nutrition-facts/calories/0/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/nutrition-facts/sugars/0-sugars/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/nutrition-facts/calories/10/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbd-active-ingredients/10mg-cbd-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbg-active-ingredients/10mg-cbg-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/thc-active-ingredients/10mg-thc-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredient-label/per-container/10mg-thc-per-container/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbn/1mg-cbn/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbd-active-ingredients/25mg-cbd-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbd-active-ingredients/5mg-cbd-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbg-active-ingredients/5mg-cbg-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbn/5mg-cbn/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/thc-active-ingredients/5mg-thc-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredient-label/per-container/5mg-thc-per-container/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredient-label/per-serving/5mg-thc-per-serving/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/daytime/active/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredient-label/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/chamomile/aids-digestion-chamomile/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/reishi/antioxidant-reishi/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hibiscus-flower/antioxidant-hibiscus-flower/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/natural-lemon-juice/antioxidant-natural-lemon-juice/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/chaga/antioxidant-chaga/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/black-seed/antioxidant-black-seed/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/anytime/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/ashwagandha/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/product-categories/thc-drinks/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/black-seed/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/black-seed/boosts-immune-system-black-seed/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/nighttime/calming/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hibiscus-flower/calming-the-mind-and-body-hibiscus-flower/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/chamomile/calming-the-mind-and-body-chamomile/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hops/calming-the-mind-and-body-hops/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbn-cana-facts/calming-the-mind-and-body/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbd/calming-the-mind-and-body-cbd/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hibiscus/calming-the-mind-and-body-hibiscus/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/ashwagandha/calming-the-mind-and-body-ashwagandha/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/nutrition-facts/calories/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbd/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbd-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbg/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbg-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbn-cana-facts/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/cbn/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/chaga/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/chamomile/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/cordyceps/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/daytime/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/dietiry-facts/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/anytime/easygoing/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/lions-mane/energizing/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/yerba-mate/energizing-yerba-mate/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/maca/energizing-maca/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/cordyceps/energizing-cordyceps/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/daytime/energizing-daytime/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/cordyceps/enhances-exercise-performance-and-recovery-cordyceps/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/daytime/focus/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/product-type/green-tea-product-type/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/product-categories/gummies/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/product-type/thc-gummy/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/product-type/herbal-tea/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hibiscus/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hibiscus-flower/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hops/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/jasmine-flower/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/kiwi/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/lions-mane/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/maca/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/spearmint-leaf/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/natural-lemon-juice/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/nighttime/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/nutrition-facts/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredient-label/per-container/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredient-label/per-serving/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/product-categories/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/product-type/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/daytime/productivity/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/reishi/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/reishi/relaxing-reishi/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/lions-mane/relaxing-lions-mane/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/ashwagandha/relaxing-ashwagandha/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/spearmint-leaf/relaxing-leaf/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/jasmine-flower/relaxing-jasmine-flower/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/chamomile/relaxing-chamomile/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hops/relaxing-hops/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hibiscus/relaxing-hibiscus/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/nighttime/relaxing/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/nighttime/sleep/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/reishi/sleep-support-reishi/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/ashwagandha/sleep-support-ashwagandha/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/chamomile/sleep-support-chamomile/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hops/sleep-support-hops/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/hibiscus/sleep-support-hibiscus/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbn-cana-facts/sleep-support/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbd/sleep-support-cbd/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/thc/sleep-support-thc/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/daytime/social/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/anytime/social-anytime/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbn-cana-facts/soothe-discomfort-cbn/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbd/soothe-discomfort-cbd/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/thc/soothe-discomfort-thc/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/product-type/sparkling-water/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/maca/increases-stamina/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/cordyceps/increases-stamina-cordyceps/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/strawberry/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/nutrition-facts/sugars/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/lions-mane/sharpens-focus-and-mental-clarity/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/yerba-mate/sharpens-focus-and-mental-clarity-yerba-mate/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/cordyceps/sharpens-focus-and-mental-clarity-cordyceps/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbg/sharpens-focus-and-mental-clarity-cbg/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/thc/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/active-ingredients/thc-active-ingredients/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/yerba-mate/uplifting-yerba-mate/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/maca/uplifting-maca/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/jasmine-flower/uplifting-jasmine-flower/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbg/uplifting-cbg/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/thc/uplifting-thc/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/anytime/uplifting/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/mood/daytime/uplifting-daytime/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/black-seed/whole-body-wellness-black-seed/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbn-cana-facts/whole-body-wellness-cbn/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbg/whole-body-wellness-cbg/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/cbd/whole-body-wellness-cbd/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/cana-facts/thc/whole-body-wellness-thc/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/ingredients/yerba-mate/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-tag/aids-recovery/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/antioxidant/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/calming/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/energizing/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/immunity-boost/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/increases-stamina/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/package-1/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/package-10/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/package-11/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/package-2/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/package-3/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/package-4/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/package-5/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/package-9/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/relaxing/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/sharpens-focus/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/sleep-support/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/soothe-discomfort/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/supports-focus/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/product-tag/whole-body-wellness/",
+        "sitemap": "product_tag"
+      },
+      {
+        "path": "/agent/50-per-box/",
+        "sitemap": "commission_cat"
+      },
+      {
+        "path": "/agent/no-commission/",
+        "sitemap": "commission_cat"
+      },
+      {
+        "path": "/author/clay/",
+        "sitemap": "author"
+      },
+      {
+        "path": "/author/ginalipkin/",
+        "sitemap": "author"
+      }
+    ],
+    "pages": [
+      {
+        "url": "https://youbetchacannabis.com/news-resources/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/news-resources/",
+        "title": "THC Education and Resources | You Betcha! Cannabis",
+        "titleLength": 50,
+        "descriptionLength": 160,
+        "canonical": "https://youbetchacannabis.com/news-resources/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 1176,
+        "images": 10,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 8,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-12-06T18:47:07+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 6,
+        "path": "/news-resources/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/functional-mushrooms-benefits/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/functional-mushrooms-benefits/",
+        "title": "Functional Mushrooms Benefits: Boost Your Wellness with the Power of Functional Mushrooms & You Betcha! - You Betcha Cannabis %",
+        "titleLength": 127,
+        "descriptionLength": 139,
+        "canonical": "https://youbetchacannabis.com/functional-mushrooms-benefits/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Functional Mushrooms Benefits: Boost Your Wellness with the Power of Functional Mushrooms & You Betcha!",
+          "",
+          "",
+          "Functional Mushrooms Benefits: Reishi, Lion’s Mane, Chaga & Cordyceps Explained"
+        ],
+        "words": 1410,
+        "images": 32,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 7,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2024-12-13T21:57:43+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/functional-mushrooms-benefits/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/exploring-additional-cannabinoids-with-you-betcha-2/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/exploring-additional-cannabinoids-with-you-betcha-2/",
+        "title": "Additional Cannabinoids: CBG, CBD & CBN Benefits Explained - You Betcha Cannabis",
+        "titleLength": 80,
+        "descriptionLength": 136,
+        "canonical": "https://youbetchacannabis.com/exploring-additional-cannabinoids-with-you-betcha-2/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Additional Cannabinoids: CBG, CBD & CBN Benefits Explained",
+          "Exploring Additional Cannabinoids for Improved Health and Wellness with You Betcha!"
+        ],
+        "words": 745,
+        "images": 11,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-04-04T19:53:37+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/exploring-additional-cannabinoids-with-you-betcha-2/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/thc-gummies-for-sleep/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/thc-gummies-for-sleep/",
+        "title": "Night Time Gummies For Sleep: Your Natural Solution for Deep, Restorative Sleep! - You Betcha Cannabis",
+        "titleLength": 102,
+        "descriptionLength": 134,
+        "canonical": "https://youbetchacannabis.com/thc-gummies-for-sleep/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Night Time Gummies For Sleep: Your Natural Solution for Deep, Restorative Sleep!",
+          "Night Time THC Gummies For Sleep: Your Natural Solution for Deep, Restorative Sleep!"
+        ],
+        "words": 1043,
+        "images": 11,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-07-02T21:37:32+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 7,
+        "path": "/thc-gummies-for-sleep/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/lgbtq-cannabis-brand/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/lgbtq-cannabis-brand/",
+        "title": "Grateful to Celebrate Pride with Purpose, Flavor & Wellness! - You Betcha Cannabis",
+        "titleLength": 82,
+        "descriptionLength": 134,
+        "canonical": "https://youbetchacannabis.com/lgbtq-cannabis-brand/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Grateful to Celebrate Pride with Purpose, Flavor & Wellness!"
+        ],
+        "words": 328,
+        "images": 11,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-08-14T21:41:51+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/lgbtq-cannabis-brand/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/how-to-choose-thc-products/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/how-to-choose-thc-products/",
+        "title": "Which Blend Is Right for You? - You Betcha Cannabis",
+        "titleLength": 51,
+        "descriptionLength": 129,
+        "canonical": "https://youbetchacannabis.com/how-to-choose-thc-products/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Which Blend Is Right for You?"
+        ],
+        "words": 861,
+        "images": 14,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-02-06T19:21:57+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/how-to-choose-thc-products/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/thc-drink-potency/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/thc-drink-potency/",
+        "title": "Why Packaging and Potency Accuracy Matter in THC Beverages - You Betcha Cannabis",
+        "titleLength": 80,
+        "descriptionLength": 130,
+        "canonical": "https://youbetchacannabis.com/thc-drink-potency/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Why Packaging and Potency Accuracy Matter in THC Beverages"
+        ],
+        "words": 533,
+        "images": 11,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-02-19T16:22:07+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/thc-drink-potency/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/thc-drinks-for-sleep/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/thc-drinks-for-sleep/",
+        "title": "THC, CBD & CBN Sleep Drinks with Functional Mushrooms and Adaptogens - You Betcha Cannabis",
+        "titleLength": 90,
+        "descriptionLength": 121,
+        "canonical": "https://youbetchacannabis.com/thc-drinks-for-sleep/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "THC, CBD & CBN Sleep Drinks with Functional Mushrooms and Adaptogens",
+          "Why Add Functional Mushrooms to a THC Sleep Drink?",
+          "The Role of Adaptogens in Nighttime Wellness",
+          "Why This Multi-Ingredient Approach Matters"
+        ],
+        "words": 488,
+        "images": 15,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-02-19T20:54:55+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/thc-drinks-for-sleep/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/thc-drinks-vs-alcohol-a-better-way-to-unwind/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/thc-drinks-vs-alcohol-a-better-way-to-unwind/",
+        "title": "THC Drinks vs Alcohol: A Better Way to Unwind? - You Betcha Cannabis THC Drinks vs Alcohol: Which Is Better?",
+        "titleLength": 108,
+        "descriptionLength": 133,
+        "canonical": "https://youbetchacannabis.com/thc-drinks-vs-alcohol-a-better-way-to-unwind/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "THC Drinks vs Alcohol: A Better Way to Unwind?"
+        ],
+        "words": 795,
+        "images": 12,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-02-20T00:39:32+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/thc-drinks-vs-alcohol-a-better-way-to-unwind/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/thc-for-different-times-of-day/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/thc-for-different-times-of-day/",
+        "title": "THC for Different Times of Day: for Morning, Afternoon, and Night - You Betcha Cannabis",
+        "titleLength": 87,
+        "descriptionLength": 142,
+        "canonical": "https://youbetchacannabis.com/thc-for-different-times-of-day/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "THC for Different Times of Day: for Morning, Afternoon, and Night"
+        ],
+        "words": 1020,
+        "images": 28,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-04-01T22:51:38+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/thc-for-different-times-of-day/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/how-long-do-thc-drinks-take-to-kick-in/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/how-long-do-thc-drinks-take-to-kick-in/",
+        "title": "How Long Do THC Drinks Take To Kick-In? - You Betcha Cannabis",
+        "titleLength": 61,
+        "descriptionLength": 142,
+        "canonical": "https://youbetchacannabis.com/how-long-do-thc-drinks-take-to-kick-in/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "How Long Do THC Drinks Take To Kick-In?",
+          "How Long Do THC Drinks Take to Kick In?"
+        ],
+        "words": 1152,
+        "images": 11,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-06-01T22:07:53+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/how-long-do-thc-drinks-take-to-kick-in/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/best-thc-drinks-for-beginners-what-to-expect-on-your-first-sip/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/best-thc-drinks-for-beginners-what-to-expect-on-your-first-sip/",
+        "title": "Best THC Drinks for Beginners: What to Expect on Your First Sip - You Betcha Cannabis",
+        "titleLength": 85,
+        "descriptionLength": 142,
+        "canonical": "https://youbetchacannabis.com/best-thc-drinks-for-beginners-what-to-expect-on-your-first-sip/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Best THC Drinks for Beginners: What to Expect on Your First Sip",
+          "Best THC Drinks for Beginners: What to Expect on Your First You Betcha! Sip"
+        ],
+        "words": 1513,
+        "images": 11,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-06-03T17:02:05+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 11,
+        "path": "/best-thc-drinks-for-beginners-what-to-expect-on-your-first-sip/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/next-steps-for-cbd-in-minnesota/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/next-steps-for-cbd-in-minnesota/",
+        "title": "Next Steps for Hemp in Minnesota? - You Betcha Cannabis",
+        "titleLength": 55,
+        "descriptionLength": 130,
+        "canonical": "https://youbetchacannabis.com/next-steps-for-cbd-in-minnesota/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Next Steps for Hemp in Minnesota?"
+        ],
+        "words": 647,
+        "images": 11,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Clay Johnston"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2023-05-31T18:53:27+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/next-steps-for-cbd-in-minnesota/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/the-abcs-of-cbd-and-thc/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/the-abcs-of-cbd-and-thc/",
+        "title": "The ABCs of CBD and THC - You Betcha Cannabis",
+        "titleLength": 45,
+        "descriptionLength": 134,
+        "canonical": "https://youbetchacannabis.com/the-abcs-of-cbd-and-thc/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "The ABCs of CBD and THC"
+        ],
+        "words": 642,
+        "images": 11,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Clay Johnston"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-12-06T18:44:44+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/the-abcs-of-cbd-and-thc/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/exploring-additional-cannabinoids-with-you-betcha/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/exploring-additional-cannabinoids-with-you-betcha/",
+        "title": "Exploring Additional Cannabinoids with You Betcha! - You Betcha Cannabis",
+        "titleLength": 72,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/exploring-additional-cannabinoids-with-you-betcha/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Exploring Additional Cannabinoids with You Betcha!"
+        ],
+        "words": 641,
+        "images": 10,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-06-10T16:46:07+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/exploring-additional-cannabinoids-with-you-betcha/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchacannabis.com/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/",
+        "title": "Hemp-Derived THC Drinks and Gummies | You Betcha!",
+        "titleLength": 49,
+        "descriptionLength": 161,
+        "canonical": "https://youbetchacannabis.com/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 1476,
+        "images": 87,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 33,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2016-01-19T22:19:40+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 3,
+        "path": "/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/color-palette/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/color-palette/",
+        "title": "Color Palette - You Betcha Cannabis",
+        "titleLength": 35,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/color-palette/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 344,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-07-15T18:03:18+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/color-palette/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/icons/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/icons/",
+        "title": "Icons - You Betcha Cannabis",
+        "titleLength": 27,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/icons/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 327,
+        "images": 31,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 29,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-07-01T20:00:25+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/icons/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/products-old/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/products-old/",
+        "title": "Products - You Betcha Cannabis",
+        "titleLength": 30,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/products-old/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 47,
+        "images": 12,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 0,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:18:33+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/products-old/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/single-product/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/single-product/",
+        "title": "Single Product - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/single-product/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 493,
+        "images": 41,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 39,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2024-11-27T15:25:32+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/single-product/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/sorry/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/sorry/",
+        "title": "Sorry - You Betcha Cannabis",
+        "titleLength": 27,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/sorry/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 305,
+        "images": 5,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-18T21:08:37+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/sorry/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/style-guide/",
+        "status": null,
+        "error": "page.goto: Timeout 60000ms exceeded.",
+        "path": "/style-guide/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/1447-2/",
+        "status": 500,
+        "finalUrl": "https://youbetchacannabis.com/1447-2/",
+        "title": "WordPress › Error",
+        "titleLength": 17,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [],
+        "words": 14,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 0,
+        "jsonLdTypes": [],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/1447-2/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/wholesale-registration/thanks/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/wholesale-registration/thanks/",
+        "title": "Thanks! - You Betcha Cannabis",
+        "titleLength": 29,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/wholesale-registration/thanks/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 320,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-09-27T16:37:31+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/wholesale-registration/thanks/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/agent-details-dashboard/",
+        "status": 404,
+        "finalUrl": "https://youbetchacannabis.com/agent-details-dashboard/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [],
+        "words": 302,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/agent-details-dashboard/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/all-products/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/all-products/",
+        "title": "THC Drinks & Gummies | You Betcha!",
+        "titleLength": 34,
+        "descriptionLength": 135,
+        "canonical": "https://youbetchacannabis.com/all-products/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 1388,
+        "images": 100,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 46,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-04-29T19:56:54+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 3,
+        "path": "/all-products/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/cart/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/cart/",
+        "title": "Your Cart | You Betcha",
+        "titleLength": 22,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/cart/",
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Cart"
+        ],
+        "words": 8,
+        "images": 16,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 14,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-18T21:24:51+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/cart/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/checkout/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/cart/",
+        "title": "Your Cart | You Betcha",
+        "titleLength": 22,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/cart/",
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Cart"
+        ],
+        "words": 8,
+        "images": 16,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 14,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-18T21:24:51+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/checkout/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/my-account/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/my-account/",
+        "title": "My Account | You Betcha!",
+        "titleLength": 24,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/my-account/",
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [],
+        "words": 363,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-18T21:24:51+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/my-account/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/all-products/thc-gummies/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/all-products/thc-gummies/",
+        "title": "Gummies - You Betcha Cannabis",
+        "titleLength": 29,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/all-products/thc-gummies/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 748,
+        "images": 88,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 39,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-04-29T19:40:20+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/all-products/thc-gummies/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/about-us/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/about-us/",
+        "title": "Minnesota Hemp-Derived THC Company | You Betcha",
+        "titleLength": 47,
+        "descriptionLength": 148,
+        "canonical": "https://youbetchacannabis.com/about-us/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 685,
+        "images": 27,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 25,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-06-26T18:36:20+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/about-us/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/contact-us/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/contact-us/",
+        "title": "Contact You Betcha Cannabis | Customer Support",
+        "titleLength": 46,
+        "descriptionLength": 135,
+        "canonical": "https://youbetchacannabis.com/contact-us/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Contact"
+        ],
+        "words": 889,
+        "images": 16,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 14,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-04-24T13:40:56+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/contact-us/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/all-products/thc-drinks/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/all-products/thc-drinks/",
+        "title": "THC Drinks, Seltzers and Teas | You Betcha!",
+        "titleLength": 43,
+        "descriptionLength": 141,
+        "canonical": "https://youbetchacannabis.com/all-products/thc-drinks/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 810,
+        "images": 96,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 47,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-03-20T18:16:47+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/all-products/thc-drinks/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/disclaimer/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/disclaimer/",
+        "title": "Disclaimer - You Betcha Cannabis",
+        "titleLength": 32,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/disclaimer/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Disclaimer"
+        ],
+        "words": 1069,
+        "images": 16,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 14,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-05-10T20:33:02+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/disclaimer/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/terms-of-service/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/terms-of-service/",
+        "title": "Terms of Service - You Betcha Cannabis",
+        "titleLength": 38,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/terms-of-service/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Terms of Service"
+        ],
+        "words": 3137,
+        "images": 16,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 14,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2024-07-24T19:46:52+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/terms-of-service/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/wholesale-registration/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/wholesale-registration/",
+        "title": "Wholesale Registration - You Betcha Cannabis",
+        "titleLength": 44,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/wholesale-registration/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Wholesale Registration"
+        ],
+        "words": 847,
+        "images": 16,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 14,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-09-27T16:36:26+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/wholesale-registration/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/privacy-policy/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/privacy-policy/",
+        "title": "Privacy Policy - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/privacy-policy/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Privacy Policy"
+        ],
+        "words": 7788,
+        "images": 9,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 7,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:20:50+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/privacy-policy/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/faq/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/faq/",
+        "title": "Hemp-Derived THC FAQ | You Betcha Cannabis",
+        "titleLength": 42,
+        "descriptionLength": 139,
+        "canonical": "https://youbetchacannabis.com/faq/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 3426,
+        "images": 9,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 7,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2025-05-15T19:38:36+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/faq/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/testing-results/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/testing-results/",
+        "title": "Testing Results - You Betcha Cannabis",
+        "titleLength": 37,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/testing-results/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 1034,
+        "images": 19,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 7,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:22:18+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/testing-results/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchacannabis.com/products-old/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/products-old/",
+        "title": "Products - You Betcha Cannabis",
+        "titleLength": 30,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/products-old/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 47,
+        "images": 12,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 0,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:18:33+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/products-old/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "title": "Night Time THC, CBD & CBN Gummies | You Betcha!",
+        "titleLength": 47,
+        "descriptionLength": 144,
+        "canonical": "https://youbetchacannabis.com/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 544,
+        "images": 44,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Sweet-Cherry Sour-Pink-Lemonade",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2024-02-15T17:36:50+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-kiwi-sourgreenapple/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-kiwi-sourgreenapple/",
+        "title": "Day Time THC Gummies with CBG & Lion’s Mane | You Betcha!",
+        "titleLength": 57,
+        "descriptionLength": 142,
+        "canonical": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-kiwi-sourgreenapple/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 533,
+        "images": 45,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Strawberry Kiwi &amp;amp; Sour Green Apple",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2024-02-15T16:33:30+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/day-time-gummies-strawberry-kiwi-sourgreenapple/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/night-time-beverage/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/night-time-beverage/",
+        "title": "Blackberry Lemon THC Drink – Night Time | You Betcha!",
+        "titleLength": 53,
+        "descriptionLength": 146,
+        "canonical": "https://youbetchacannabis.com/product/night-time-beverage/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 627,
+        "images": 47,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Blackberry Lemon",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2023-02-17T21:46:16+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/night-time-beverage/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/hibiscus-mint/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/hibiscus-mint/",
+        "title": "Hibiscus Mint THC Drink – Night Time | You Betcha!",
+        "titleLength": 50,
+        "descriptionLength": 156,
+        "canonical": "https://youbetchacannabis.com/product/hibiscus-mint/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 617,
+        "images": 47,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Hibiscus Mint",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2024-11-19T19:28:32+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/hibiscus-mint/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/blood-orange-lime/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/blood-orange-lime/",
+        "title": "Blood Orange Lime THC Drink – Day Time | You Betcha!",
+        "titleLength": 52,
+        "descriptionLength": 155,
+        "canonical": "https://youbetchacannabis.com/product/blood-orange-lime/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 693,
+        "images": 45,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Blood Orange Lime",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2025-03-04T20:48:22+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/blood-orange-lime/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/any-time-beverage/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/any-time-beverage/",
+        "title": "Kiwi Strawberry THC Drink – Any Time | You Betcha!",
+        "titleLength": 50,
+        "descriptionLength": 150,
+        "canonical": "https://youbetchacannabis.com/product/any-time-beverage/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 502,
+        "images": 45,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Kiwi Strawberry",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2023-11-28T22:51:00+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/any-time-beverage/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/jasmine-lemon/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/jasmine-lemon/",
+        "title": "Jasmine Lemon THC Drink – Day Time | You Betcha!",
+        "titleLength": 48,
+        "descriptionLength": 154,
+        "canonical": "https://youbetchacannabis.com/product/jasmine-lemon/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 667,
+        "images": 45,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Jasmine Lemon",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/OutOfStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2024-11-19T19:26:34+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/jasmine-lemon/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-watermelon/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-watermelon/",
+        "title": "Day Time THC Gummies with Yerba Mate & Chaga | You Betcha!",
+        "titleLength": 58,
+        "descriptionLength": 140,
+        "canonical": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-watermelon/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 487,
+        "images": 45,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Strawberry &amp;amp; Watermelon",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T17:17:59+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/day-time-gummies-strawberry-watermelon/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/night-time-gummies-strawberry-watermelon/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/night-time-gummies-strawberry-watermelon/",
+        "title": "Best-Selling Night Time THC Gummies with CBN | You Betcha!",
+        "titleLength": 58,
+        "descriptionLength": 155,
+        "canonical": "https://youbetchacannabis.com/product/night-time-gummies-strawberry-watermelon/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 535,
+        "images": 44,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Strawberry &amp;amp; Watermelon",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T18:11:17+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/night-time-gummies-strawberry-watermelon/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product/any-time-gummies-strawberry-watermelon/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product/any-time-gummies-strawberry-watermelon/",
+        "title": "Any Time 5mg THC Gummies | You Betcha!",
+        "titleLength": 38,
+        "descriptionLength": 123,
+        "canonical": "https://youbetchacannabis.com/product/any-time-gummies-strawberry-watermelon/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 410,
+        "images": 44,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 35,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Strawberry &amp;amp; Watermelon",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T18:15:46+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product/any-time-gummies-strawberry-watermelon/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchacannabis.com/category/event/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/category/event/",
+        "title": "Event Archives - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/category/event/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 630,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/category/event/",
+        "sitemap": "category"
+      },
+      {
+        "url": "https://youbetchacannabis.com/category/news/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/category/news/",
+        "title": "News Archives - You Betcha Cannabis",
+        "titleLength": 35,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/category/news/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Best THC Drinks for Beginners: What to Expect on Your First You Betcha! Sip"
+        ],
+        "words": 1815,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 12,
+        "path": "/category/news/",
+        "sitemap": "category"
+      },
+      {
+        "url": "https://youbetchacannabis.com/category/resources/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/category/resources/",
+        "title": "Resources Archives - You Betcha Cannabis",
+        "titleLength": 40,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/category/resources/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Night Time THC Gummies For Sleep: Your Natural Solution for Deep, Restorative Sleep!"
+        ],
+        "words": 1345,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 8,
+        "path": "/category/resources/",
+        "sitemap": "category"
+      },
+      {
+        "url": "https://youbetchacannabis.com/tag/adaptogen-infused-thc-beverages/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/tag/adaptogen-infused-thc-beverages/",
+        "title": "Adaptogen infused THC beverages Archives - You Betcha Cannabis",
+        "titleLength": 62,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/tag/adaptogen-infused-thc-beverages/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 630,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/tag/adaptogen-infused-thc-beverages/",
+        "sitemap": "post_tag"
+      },
+      {
+        "url": "https://youbetchacannabis.com/tag/adaptogen-thc-drinks/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/tag/adaptogen-thc-drinks/",
+        "title": "Adaptogen THC drinks Archives - You Betcha Cannabis",
+        "titleLength": 51,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/tag/adaptogen-thc-drinks/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 630,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/tag/adaptogen-thc-drinks/",
+        "sitemap": "post_tag"
+      },
+      {
+        "url": "https://youbetchacannabis.com/tag/adaptogenic-mushrooms/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/tag/adaptogenic-mushrooms/",
+        "title": "Adaptogenic mushrooms Archives - You Betcha Cannabis",
+        "titleLength": 52,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/tag/adaptogenic-mushrooms/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "",
+          "",
+          "Functional Mushrooms Benefits: Reishi, Lion’s Mane, Chaga & Cordyceps Explained"
+        ],
+        "words": 1712,
+        "images": 28,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 6,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 3,
+        "path": "/tag/adaptogenic-mushrooms/",
+        "sitemap": "post_tag"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product-category/10mg/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product-category/10mg/",
+        "title": "10mg Archives - You Betcha Cannabis",
+        "titleLength": 35,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/product-category/10mg/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "10MG"
+        ],
+        "words": 737,
+        "images": 74,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 29,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/product-category/10mg/",
+        "sitemap": "product_cat"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product-category/ingredients/caffeine/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product-category/ingredients/caffeine/",
+        "title": "Caffeine Archives - You Betcha Cannabis",
+        "titleLength": 39,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/product-category/ingredients/caffeine/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "CAFFEINE"
+        ],
+        "words": 734,
+        "images": 74,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 29,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/product-category/ingredients/caffeine/",
+        "sitemap": "product_cat"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product-category/dietiry-facts/cruelty-free/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product-category/dietiry-facts/cruelty-free/",
+        "title": "CRUELTY-FREE Archives - You Betcha Cannabis",
+        "titleLength": 43,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/product-category/dietiry-facts/cruelty-free/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "CRUELTY-FREE"
+        ],
+        "words": 954,
+        "images": 83,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 29,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/product-category/dietiry-facts/cruelty-free/",
+        "sitemap": "product_cat"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product-category/dietiry-facts/non-gmo/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product-category/dietiry-facts/non-gmo/",
+        "title": "NON-GMO Archives - You Betcha Cannabis",
+        "titleLength": 38,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/product-category/dietiry-facts/non-gmo/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "NON-GMO"
+        ],
+        "words": 954,
+        "images": 83,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 29,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/product-category/dietiry-facts/non-gmo/",
+        "sitemap": "product_cat"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product-tag/aids-recovery/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product-tag/aids-recovery/",
+        "title": "Aids Recovery Archives - You Betcha Cannabis",
+        "titleLength": 44,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/product-tag/aids-recovery/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "AIDS RECOVERY"
+        ],
+        "words": 131,
+        "images": 13,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 7,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product-tag/aids-recovery/",
+        "sitemap": "product_tag"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product-tag/antioxidant/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product-tag/antioxidant/",
+        "title": "Antioxidant Archives - You Betcha Cannabis",
+        "titleLength": 42,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/product-tag/antioxidant/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "ANTIOXIDANT"
+        ],
+        "words": 129,
+        "images": 12,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 7,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product-tag/antioxidant/",
+        "sitemap": "product_tag"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product-tag/calming/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product-tag/calming/",
+        "title": "Calming Archives - You Betcha Cannabis",
+        "titleLength": 38,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/product-tag/calming/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "CALMING"
+        ],
+        "words": 217,
+        "images": 17,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 7,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 0,
+        "path": "/product-tag/calming/",
+        "sitemap": "product_tag"
+      },
+      {
+        "url": "https://youbetchacannabis.com/agent/50-per-box/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/",
+        "title": "Hemp-Derived THC Drinks and Gummies | You Betcha!",
+        "titleLength": 49,
+        "descriptionLength": 161,
+        "canonical": "https://youbetchacannabis.com/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 1476,
+        "images": 87,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 33,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2016-01-19T22:19:40+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 3,
+        "path": "/agent/50-per-box/",
+        "sitemap": "commission_cat"
+      },
+      {
+        "url": "https://youbetchacannabis.com/agent/no-commission/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/",
+        "title": "Hemp-Derived THC Drinks and Gummies | You Betcha!",
+        "titleLength": 49,
+        "descriptionLength": 161,
+        "canonical": "https://youbetchacannabis.com/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 1476,
+        "images": 87,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 33,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2016-01-19T22:19:40+00:00",
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 3,
+        "path": "/agent/no-commission/",
+        "sitemap": "commission_cat"
+      },
+      {
+        "url": "https://youbetchacannabis.com/author/clay/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/author/clay/",
+        "title": "Clay Johnston, Author at You Betcha Cannabis",
+        "titleLength": 44,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/author/clay/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [],
+        "words": 949,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "ProfilePage",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Clay Johnston"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 1,
+        "path": "/author/clay/",
+        "sitemap": "author"
+      },
+      {
+        "url": "https://youbetchacannabis.com/author/ginalipkin/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/author/ginalipkin/",
+        "title": "Gina Lipkin, Author at You Betcha Cannabis",
+        "titleLength": 42,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/author/ginalipkin/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Best THC Drinks for Beginners: What to Expect on Your First You Betcha! Sip"
+        ],
+        "words": 1815,
+        "images": 7,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 5,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "ProfilePage",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Gina Lipkin"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 12,
+        "path": "/author/ginalipkin/",
+        "sitemap": "author"
+      },
+      {
+        "url": "https://youbetchacannabis.com/product-category/ingredients/hops/relaxing-hops/",
+        "status": 200,
+        "finalUrl": "https://youbetchacannabis.com/product-category/ingredients/hops/relaxing-hops/",
+        "title": "Relaxing Archives - You Betcha Cannabis",
+        "titleLength": 39,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchacannabis.com/product-category/ingredients/hops/relaxing-hops/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "RELAXING"
+        ],
+        "words": 720,
+        "images": 74,
+        "imagesMissingAlt": 1,
+        "imagesEmptyAlt": 29,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": "https://youbetchacannabis.com/products/",
+        "questionHeadings": 2,
+        "path": "/product-category/ingredients/hops/relaxing-hops/",
+        "sitemap": "sample"
+      }
+    ],
+    "emptyCartHref": "https://youbetchacannabis.com/products-old/"
+  },
+  "statusChecks": [
+    {
+      "from": "/products/",
+      "status": 301,
+      "location": "https://youbetchacannabis.com/products-old/",
+      "to": "/products-old/"
+    },
+    {
+      "from": "/merchandise/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/policies/",
+      "status": 301,
+      "location": "/privacy-policy/",
+      "to": "/privacy-policy/"
+    },
+    {
+      "from": "/product-category/beverages/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product-category/wholesale/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/night-time-beverage-2/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/any-time-beverage-2/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/day-time-beverage-2/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/day-time-green-tea-beverage/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/any-time-herbal-tea-beverage/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/you-betcha-bar/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/betcha-bar-coffee-crisp/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/betcha-bar-cranberry-hibiscus/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/llms.txt",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/1447-2/",
+      "status": 500,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/products-old/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/style-guide/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/color-palette/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/icons/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/single-product/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/sorry/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/agent-details-dashboard/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/wholesale-registration/thanks/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/where-to-buy/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/store-locator/",
+      "status": 404,
+      "location": null,
+      "to": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "hub.youbetcha-seo-tracker",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "crawl": "node scripts/crawl.mjs && git diff --stat",
+    "uiux": "node scripts/uiux-check.mjs",
+    "check-page": "node scripts/check-page.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

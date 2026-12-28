@@ -1,0 +1,3152 @@
+{
+  "meta": {
+    "site": "youbetchacannabis.com",
+    "live": "https://youbetchacannabis.com",
+    "old": "https://youbetchastg.wpenginepowered.com",
+    "lastCrawl": "2026-12-28",
+    "lastUpdated": "2026-12-28",
+    "auditDate": "2026-11-23",
+    "preparedBy": "D9D (Delta 9 Digital)",
+    "client": "North Star Hemp"
+  },
+  "comparison": [
+    {
+      "signal": "Homepage title",
+      "old": "\"Home - You Betcha Cannabis\" (no keyword)",
+      "nov": "\"Hemp-Derived THC Drinks and Gummies | You Betcha!\"",
+      "now": "Same, 49 characters",
+      "status": "good"
+    },
+    {
+      "signal": "Homepage content",
+      "old": "82 words, no description",
+      "nov": "About 1,480 words, 161-character description, FAQ block",
+      "now": "1,476 words, 161-character description",
+      "status": "good"
+    },
+    {
+      "signal": "About / FAQ pages",
+      "old": "None",
+      "nov": "Both present, with real facts",
+      "now": "Both present; the FAQ now opens with \"Hemp Ban Update 2026\"",
+      "status": "good"
+    },
+    {
+      "signal": "Product pages",
+      "old": "22 in the sitemap (8 already 404); 64 to 221 words",
+      "nov": "11, all 200; 400 to 685 words with fact tables",
+      "now": "11, all 200; 410 to 693 words; gummy slugs renamed Dec 19 (old slugs 301)",
+      "status": "good"
+    },
+    {
+      "signal": "Blog",
+      "old": "3 posts, last updated Dec 2024",
+      "nov": "15 posts with Article and author schema",
+      "now": "15 posts; the newest is from June 3, 2026",
+      "status": "warn",
+      "note": "Nothing published since the federal rule change. See p2-1."
+    },
+    {
+      "signal": "/policies/ redirect",
+      "old": "Live page, about 3,700 words",
+      "nov": "404",
+      "now": "301 to /privacy-policy/",
+      "status": "fixed"
+    },
+    {
+      "signal": "URLs in sitemap",
+      "old": "50 (22 products, 8 of them 404)",
+      "nov": "66 crawled, plus 313 archives",
+      "now": "391 (24 pages, 15 posts, 11 products, 336 tag/category archives)",
+      "status": "bad",
+      "note": "Archives far outnumber real pages. See q-4."
+    },
+    {
+      "signal": "Broken URLs in sitemap",
+      "old": "8 dead \"box-of-10\" products",
+      "nov": "500 /1447-2/, 404 /agent-details-dashboard/",
+      "now": "timeout /style-guide/, 500 /1447-2/, 404 /agent-details-dashboard/",
+      "status": "bad",
+      "note": "/style-guide/ also failed to load within 60 seconds in the crawl."
+    },
+    {
+      "signal": "Header Shop link",
+      "old": "/products/ (H1 \"Products\", 90 words)",
+      "nov": "/products/ (301 to /products-old/)",
+      "now": "/products/ (301 to /products-old/)",
+      "status": "bad"
+    },
+    {
+      "signal": "Empty-cart \"Start shopping\"",
+      "old": "Not checked",
+      "nov": "/products-old/",
+      "now": "/products-old/ (mini-cart drawer)",
+      "status": "bad"
+    },
+    {
+      "signal": "Old URLs that 404",
+      "old": "Not applicable",
+      "nov": "12 public URLs, no redirect",
+      "now": "12 still 404",
+      "status": "bad",
+      "note": "See the redirect table below."
+    },
+    {
+      "signal": "H1 on key pages",
+      "old": "One H1 on products, contact, policies; none on home",
+      "nov": "None on home, About, FAQ, shop or any product; 12 of 15 posts have 2 to 4",
+      "now": "28 pages with no H1 (incl. /, /all-products/, /about-us/, /faq/; 11 of 11 products); 6 with 2+",
+      "status": "bad"
+    },
+    {
+      "signal": "Product categories",
+      "old": "4 simple categories",
+      "nov": "132 categories + 20 product tags",
+      "now": "133 categories + 20 product tags + 181 blog tags + 2 sales-agent archives",
+      "status": "bad"
+    },
+    {
+      "signal": "Image alt text",
+      "old": "Mostly 2 to 3 missing per page",
+      "nov": "26 to 36 missing per page, from the global template",
+      "now": "900 of 1,348 images have empty or no alt across 52 pages (51 with no alt attribute)",
+      "status": "bad",
+      "note": "On Nov 23 only images with no alt attribute were counted. The Dec 28 count also includes alt=\"\" on meaningful images such as the logo, award badges and products."
+    },
+    {
+      "signal": "Long titles (60+ chars)",
+      "old": "None long; all used the default pattern",
+      "nov": "5 of 15 posts over 80 characters (longest 127)",
+      "now": "11 (longest 127)",
+      "status": "warn"
+    },
+    {
+      "signal": "Missing meta descriptions",
+      "old": "Homepage, shop, blog index, archives",
+      "nov": "/all-products/thc-gummies/, /testing-results/, the original cannabinoids post, archives",
+      "now": "19: /exploring-additional-cannabinoids-with-you-betcha/, /color-palette/, /icons/, /products-old/, /single-product/, /sorry/ ...",
+      "status": "warn"
+    },
+    {
+      "signal": "FAQ / HowTo schema",
+      "old": "None (no FAQ content)",
+      "nov": "None, even on /faq/",
+      "now": "FAQPage on 0, HowTo on 0 of 52 pages",
+      "status": "bad"
+    },
+    {
+      "signal": "Organization sameAs",
+      "old": "None",
+      "nov": "None (name, URL and logo only)",
+      "now": "None; no parentOrganization",
+      "status": "warn"
+    },
+    {
+      "signal": "Product schema",
+      "old": "Product + Offer",
+      "nov": "Price + InStock; no brand or reviews; names double-encoded",
+      "now": "11 products; 10 without brand; 4 with \"&amp;amp;\" in the name",
+      "status": "warn"
+    },
+    {
+      "signal": "llms.txt",
+      "old": "Not checked",
+      "nov": "404",
+      "now": "404",
+      "status": "warn"
+    },
+    {
+      "signal": "robots.txt Crawl-delay",
+      "old": "Disallow: / (blocked, correct for the old copy)",
+      "nov": "10 seconds",
+      "now": "10 seconds",
+      "status": "warn"
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/products/",
+      "to": "/all-products/",
+      "confirmed301": false,
+      "now": "301 to /products-old/"
+    },
+    {
+      "from": "/merchandise/",
+      "to": "/all-products/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/policies/",
+      "to": "/privacy-policy/",
+      "confirmed301": true,
+      "now": "301 to /privacy-policy/",
+      "note": "The audit suggested /terms-of-service/. /privacy-policy/ was chosen when the ToS checkbox shipped."
+    },
+    {
+      "from": "/product-category/beverages/",
+      "to": "/all-products/thc-drinks/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/product-category/wholesale/",
+      "to": "/wholesale-registration/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/product/night-time-beverage-2/",
+      "to": "/product/night-time-beverage/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/product/any-time-beverage-2/",
+      "to": "/product/any-time-beverage/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/product/day-time-beverage-2/",
+      "to": "/all-products/thc-drinks/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/product/day-time-green-tea-beverage/",
+      "to": "/all-products/thc-drinks/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/product/any-time-herbal-tea-beverage/",
+      "to": "/all-products/thc-drinks/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/product/you-betcha-bar/",
+      "to": "/all-products/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/product/betcha-bar-coffee-crisp/",
+      "to": "/all-products/",
+      "confirmed301": false,
+      "now": "404"
+    },
+    {
+      "from": "/product/betcha-bar-cranberry-hibiscus/",
+      "to": "/all-products/",
+      "confirmed301": false,
+      "now": "404"
+    }
+  ],
+  "pages": [
+    {
+      "path": "/news-resources/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 1176,
+      "h1": 0,
+      "missingAlt": 9,
+      "note": "Blog index; no H1 or og:image."
+    },
+    {
+      "path": "/functional-mushrooms-benefits/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 1410,
+      "h1": 4,
+      "missingAlt": 8,
+      "note": "4 H1s; 127-character title ending in a stray \"%\"."
+    },
+    {
+      "path": "/exploring-additional-cannabinoids-with-you-betcha-2/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 745,
+      "h1": 2,
+      "missingAlt": 7,
+      "note": null
+    },
+    {
+      "path": "/thc-gummies-for-sleep/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 1043,
+      "h1": 2,
+      "missingAlt": 7,
+      "note": null
+    },
+    {
+      "path": "/lgbtq-cannabis-brand/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 328,
+      "h1": 1,
+      "missingAlt": 7,
+      "note": "Thin: 328 words."
+    },
+    {
+      "path": "/how-to-choose-thc-products/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 861,
+      "h1": 1,
+      "missingAlt": 7,
+      "note": null
+    },
+    {
+      "path": "/thc-drink-potency/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 533,
+      "h1": 1,
+      "missingAlt": 7,
+      "note": null
+    },
+    {
+      "path": "/thc-drinks-for-sleep/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 488,
+      "h1": 4,
+      "missingAlt": 7,
+      "note": "4 H1s; 488 words."
+    },
+    {
+      "path": "/thc-drinks-vs-alcohol-a-better-way-to-unwind/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 795,
+      "h1": 1,
+      "missingAlt": 6,
+      "note": "Title tag runs two titles together (108 characters)."
+    },
+    {
+      "path": "/thc-for-different-times-of-day/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 1020,
+      "h1": 1,
+      "missingAlt": 7,
+      "note": null
+    },
+    {
+      "path": "/how-long-do-thc-drinks-take-to-kick-in/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 1152,
+      "h1": 2,
+      "missingAlt": 7,
+      "note": null
+    },
+    {
+      "path": "/best-thc-drinks-for-beginners-what-to-expect-on-your-first-sip/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 1513,
+      "h1": 2,
+      "missingAlt": 7,
+      "note": null
+    },
+    {
+      "path": "/next-steps-for-cbd-in-minnesota/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 647,
+      "h1": 1,
+      "missingAlt": 7,
+      "note": null
+    },
+    {
+      "path": "/the-abcs-of-cbd-and-thc/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 642,
+      "h1": 1,
+      "missingAlt": 7,
+      "note": null
+    },
+    {
+      "path": "/exploring-additional-cannabinoids-with-you-betcha/",
+      "type": "Blog post",
+      "status": 200,
+      "words": 641,
+      "h1": 1,
+      "missingAlt": 6,
+      "note": "Near-duplicate of the -2 post; no meta description. 301 it to -2 (p1-7)."
+    },
+    {
+      "path": "/",
+      "type": "Homepage",
+      "status": 200,
+      "words": 1476,
+      "h1": 0,
+      "missingAlt": 34,
+      "note": "No H1; 87 images, 34 with empty or no alt; 7.1 MB, 165 requests."
+    },
+    {
+      "path": "/color-palette/",
+      "type": "Page",
+      "status": 200,
+      "words": 344,
+      "h1": 0,
+      "missingAlt": 6,
+      "note": null
+    },
+    {
+      "path": "/icons/",
+      "type": "Page",
+      "status": 200,
+      "words": 327,
+      "h1": 0,
+      "missingAlt": 30,
+      "note": null
+    },
+    {
+      "path": "/products-old/",
+      "type": "Product",
+      "status": 200,
+      "words": 47,
+      "h1": 0,
+      "missingAlt": 1,
+      "note": "Legacy page that the header Shop link lands on. Listed in both the page and product sitemaps."
+    },
+    {
+      "path": "/single-product/",
+      "type": "Page",
+      "status": 200,
+      "words": 493,
+      "h1": 0,
+      "missingAlt": 40,
+      "note": null
+    },
+    {
+      "path": "/sorry/",
+      "type": "Page",
+      "status": 200,
+      "words": 305,
+      "h1": 0,
+      "missingAlt": 5,
+      "note": "Age-gate exit page; should be noindex."
+    },
+    {
+      "path": "/style-guide/",
+      "type": "Page",
+      "status": null,
+      "words": null,
+      "h1": null,
+      "missingAlt": 0,
+      "note": "Design page; timed out (60 seconds)."
+    },
+    {
+      "path": "/1447-2/",
+      "type": "Page",
+      "status": 500,
+      "words": null,
+      "h1": 0,
+      "missingAlt": 0,
+      "note": "HTTP 500."
+    },
+    {
+      "path": "/wholesale-registration/thanks/",
+      "type": "Page",
+      "status": 200,
+      "words": 320,
+      "h1": 0,
+      "missingAlt": 6,
+      "note": null
+    },
+    {
+      "path": "/agent-details-dashboard/",
+      "type": "Page",
+      "status": 404,
+      "words": null,
+      "h1": 0,
+      "missingAlt": 6,
+      "note": "404, still in the sitemap."
+    },
+    {
+      "path": "/all-products/",
+      "type": "Page",
+      "status": 200,
+      "words": 1388,
+      "h1": 0,
+      "missingAlt": 47,
+      "note": "No H1 or og:image. The \"Shop Chocolates\" button goes to a 404."
+    },
+    {
+      "path": "/cart/",
+      "type": "Page",
+      "status": 200,
+      "words": 8,
+      "h1": 1,
+      "missingAlt": 15,
+      "note": null
+    },
+    {
+      "path": "/checkout/",
+      "type": "Page",
+      "status": 200,
+      "words": 8,
+      "h1": 1,
+      "missingAlt": 15,
+      "note": null
+    },
+    {
+      "path": "/my-account/",
+      "type": "Page",
+      "status": 200,
+      "words": 363,
+      "h1": 0,
+      "missingAlt": 6,
+      "note": null
+    },
+    {
+      "path": "/all-products/thc-gummies/",
+      "type": "Page",
+      "status": 200,
+      "words": 748,
+      "h1": 0,
+      "missingAlt": 40,
+      "note": "No H1 or meta description; title is \"Gummies - You Betcha Cannabis\"."
+    },
+    {
+      "path": "/about-us/",
+      "type": "Page",
+      "status": 200,
+      "words": 685,
+      "h1": 0,
+      "missingAlt": 26,
+      "note": "Strong farm facts (Elk River, 80 acres, certified organic, 2019). No H1; 26 of 27 images have empty or no alt."
+    },
+    {
+      "path": "/contact-us/",
+      "type": "Page",
+      "status": 200,
+      "words": 889,
+      "h1": 1,
+      "missingAlt": 15,
+      "note": "Email only; no phone or address. A forms-plugin script fails to load (ux-11)."
+    },
+    {
+      "path": "/all-products/thc-drinks/",
+      "type": "Page",
+      "status": 200,
+      "words": 810,
+      "h1": 0,
+      "missingAlt": 48,
+      "note": "No H1; good title and description."
+    },
+    {
+      "path": "/disclaimer/",
+      "type": "Page",
+      "status": 200,
+      "words": 1069,
+      "h1": 1,
+      "missingAlt": 15,
+      "note": null
+    },
+    {
+      "path": "/terms-of-service/",
+      "type": "Page",
+      "status": 200,
+      "words": 3137,
+      "h1": 1,
+      "missingAlt": 15,
+      "note": null
+    },
+    {
+      "path": "/wholesale-registration/",
+      "type": "Page",
+      "status": 200,
+      "words": 847,
+      "h1": 1,
+      "missingAlt": 15,
+      "note": null
+    },
+    {
+      "path": "/privacy-policy/",
+      "type": "Page",
+      "status": 200,
+      "words": 7788,
+      "h1": 1,
+      "missingAlt": 8,
+      "note": null
+    },
+    {
+      "path": "/faq/",
+      "type": "Page",
+      "status": 200,
+      "words": 3426,
+      "h1": 0,
+      "missingAlt": 8,
+      "note": "About 3,400 words of Q&A. No H1, and no FAQPage schema; the questions are not headings."
+    },
+    {
+      "path": "/testing-results/",
+      "type": "Page",
+      "status": 200,
+      "words": 1034,
+      "h1": 0,
+      "missingAlt": 8,
+      "note": "No H1 or meta description; no explanation of how to read a COA."
+    },
+    {
+      "path": "/product/night-time-sour-cherry-sour-pink-lemonade/",
+      "type": "Product",
+      "status": 200,
+      "words": 544,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/product/day-time-gummies-strawberry-kiwi-sourgreenapple/",
+      "type": "Product",
+      "status": 200,
+      "words": 533,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/product/night-time-beverage/",
+      "type": "Product",
+      "status": 200,
+      "words": 627,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/product/hibiscus-mint/",
+      "type": "Product",
+      "status": 200,
+      "words": 617,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/product/blood-orange-lime/",
+      "type": "Product",
+      "status": 200,
+      "words": 693,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/product/any-time-beverage/",
+      "type": "Product",
+      "status": 200,
+      "words": 502,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/product/jasmine-lemon/",
+      "type": "Product",
+      "status": 200,
+      "words": 667,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/product/day-time-gummies-strawberry-watermelon/",
+      "type": "Product",
+      "status": 200,
+      "words": 487,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/product/night-time-gummies-strawberry-watermelon/",
+      "type": "Product",
+      "status": 200,
+      "words": 535,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/product/any-time-gummies-strawberry-watermelon/",
+      "type": "Product",
+      "status": 200,
+      "words": 410,
+      "h1": 0,
+      "missingAlt": 36,
+      "note": null
+    },
+    {
+      "path": "/category/event/",
+      "type": "Blog category",
+      "status": 200,
+      "words": 630,
+      "h1": 0,
+      "missingAlt": 6,
+      "note": "No H1; no description."
+    },
+    {
+      "path": "/category/news/",
+      "type": "Blog category",
+      "status": 200,
+      "words": 1815,
+      "h1": 1,
+      "missingAlt": 6,
+      "note": null
+    },
+    {
+      "path": "/category/resources/",
+      "type": "Blog category",
+      "status": 200,
+      "words": 1345,
+      "h1": 1,
+      "missingAlt": 6,
+      "note": null
+    },
+    {
+      "path": "/author/clay/",
+      "type": "Author",
+      "status": 200,
+      "words": 949,
+      "h1": 0,
+      "missingAlt": 6,
+      "note": "No H1 and no bio."
+    },
+    {
+      "path": "/author/ginalipkin/",
+      "type": "Author",
+      "status": 200,
+      "words": 1815,
+      "h1": 1,
+      "missingAlt": 6,
+      "note": "No bio."
+    }
+  ],
+  "sitemapCounts": {
+    "post": 15,
+    "page": 24,
+    "product": 11,
+    "category": 3,
+    "post_tag": 181,
+    "product_cat": 133,
+    "product_tag": 20,
+    "commission_cat": 2,
+    "author": 2
+  },
+  "checks": {
+    "status": {
+      "/llms.txt": 404,
+      "/1447-2/": 500,
+      "/products-old/": 200,
+      "/style-guide/": 200,
+      "/color-palette/": 200,
+      "/icons/": 200,
+      "/single-product/": 200,
+      "/sorry/": 200,
+      "/agent-details-dashboard/": 404,
+      "/wholesale-registration/thanks/": 200,
+      "/where-to-buy/": 404,
+      "/store-locator/": 404
+    },
+    "emptyCartHref": "/products-old/"
+  },
+  "scores": [
+    {
+      "dim": "SEO",
+      "old": 3,
+      "now": 5,
+      "target": 8,
+      "note": "Same as Nov 23. Of the audit's issues, only the /policies/ redirect has been fixed."
+    },
+    {
+      "dim": "GEO",
+      "old": 3,
+      "now": 5,
+      "target": 7,
+      "note": "Strong About facts; no bios, citations or entity links yet."
+    },
+    {
+      "dim": "AEO",
+      "old": 2,
+      "now": 6,
+      "target": 8,
+      "note": "Answer-ready FAQ and posts, but no FAQ or HowTo schema."
+    },
+    {
+      "dim": "UI/UX",
+      "now": 5.1,
+      "target": 8,
+      "note": "New audit Dec 28. It covers the live site only."
+    }
+  ],
+  "overview": {
+    "intro": "The live site has strong content but weak plumbing. Scores come from the Nov 23 SEO / GEO / AEO audits and the Dec 28 UI/UX audit. A Dec 28 re-crawl confirmed that nearly every Nov 23 issue is still open. Progress is counted from the plan tasks.",
+    "priorities": [
+      {
+        "title": "Fix the shopping path.",
+        "text": "The header \"Shop\" link and the mini-cart \"Start shopping\" button both land on /products-old/, a 47-word legacy page. On the shop page, \"Shop Chocolates\" leads to a 404.",
+        "tasks": [
+          "q-1",
+          "q-10"
+        ]
+      },
+      {
+        "title": "Clean up indexing.",
+        "text": "Remove the test pages, the page that returns a 500 error and 336 thin archives from the sitemap. Redirect the 12 old-site URLs that 404.",
+        "tasks": [
+          "q-2",
+          "q-3",
+          "q-4"
+        ]
+      },
+      {
+        "title": "Give every page one H1.",
+        "text": "The homepage, About, FAQ, the shop pages and all 11 products have no H1. Six posts have two to four.",
+        "tasks": [
+          "q-5",
+          "ux-5"
+        ]
+      }
+    ],
+    "context": [
+      "Checkout is paused: a banner on every page sends orders to info@northstarhemp.com. Product schema still says InStock.",
+      "Federal hemp limits took effect December 11, 2026: 0.4 mg total THC per container. The 5 mg and 10 mg products ended December 10. Product-page keyword work waits for the new lineup. Until then the plan favors work that keeps its value either way: brand, education content and technical health.",
+      "Ahrefs and Semrush returned no site data (insufficient plan / no API units), so search volume, rankings, traffic and backlinks are not measured yet. Domain Rating (Ahrefs free checker): You Betcha 15, Minny Grown 21, BRĒZ 61.",
+      "The old site (youbetchastg.wpenginepowered.com) now returns a Cloudflare 403, so its columns are the Nov 23 snapshot."
+    ]
+  },
+  "checkNotes": {
+    "/llms.txt": "Optional AI-crawler summary file; not present (p1-5).",
+    "/1447-2/": "Returns WordPress \"Error\" and is listed in the sitemap. Delete or restore it.",
+    "/products-old/": "Legacy 47-word shop page. The header Shop link and Start shopping both land here.",
+    "/style-guide/": "Design page; in the sitemap. Timed out in the full crawl.",
+    "/color-palette/": "Design page; in the sitemap.",
+    "/icons/": "Design page; in the sitemap.",
+    "/single-product/": "Template test page; in the sitemap.",
+    "/sorry/": "Age-gate exit page; indexable. It should be noindex.",
+    "/agent-details-dashboard/": "Returns 404 but is still listed in the sitemap.",
+    "/wholesale-registration/thanks/": "Thank-you page; indexable.",
+    "/where-to-buy/": "Does not exist yet (p2-2).",
+    "/store-locator/": "Does not exist yet (p2-2)."
+  },
+  "planIntro": "Built from the Nov 23 prioritized action plan, the SEO proposal phases and the Dec 28 UI/UX audit. Task notes record what the Dec 28 re-check found.",
+  "plan": [
+    {
+      "title": "Phase 0: Quick wins (this week)",
+      "goal": "Configuration changes in WordPress and Yoast, not new content. Do these first.",
+      "groups": [
+        {
+          "name": "Shopping path",
+          "tasks": [
+            {
+              "id": "q-1",
+              "text": "Point the header \"Shop\" link and the mini-cart \"Start shopping\" button at /all-products/; change the /products/ 301 to /all-products/; unpublish /products-old/",
+              "status": "todo",
+              "effort": "30 min",
+              "impact": "High",
+              "note": "Dec 28: still unchanged. Shop goes to /products/, which 301s to /products-old/; Start shopping goes to /products-old/."
+            },
+            {
+              "id": "q-10",
+              "text": "Fix the \"Shop Chocolates\" column on /all-products/: its button goes to /all-products/chocolates/ (404). The bars are retired, so remove the column and 301 /product-category/chocolate-bars/ to /all-products/",
+              "status": "todo",
+              "effort": "20 min",
+              "impact": "High",
+              "tags": [
+                "UI/UX audit"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Indexing",
+          "tasks": [
+            {
+              "id": "q-2",
+              "text": "Add 301s for the 12 old-site URLs that 404 (redirect table on the Old vs new tab)",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "High",
+              "note": "Dec 28: /policies/ now 301s to /privacy-policy/. The other 12 still 404."
+            },
+            {
+              "id": "q-3",
+              "text": "Unpublish or noindex /style-guide/, /color-palette/, /icons/, /single-product/, /sorry/ and /wholesale-registration/thanks/; fix or delete /1447-2/ (500); drop /agent-details-dashboard/ (404) from the sitemap",
+              "status": "todo",
+              "effort": "30 min",
+              "impact": "High"
+            },
+            {
+              "id": "q-4",
+              "text": "In Yoast, noindex blog tags, product tags, the sales-agent archives and the filter-only product categories (ingredients, cana-facts, nutrition-facts, dietiry-facts, active-ingredient-label), and drop them from the sitemap. Keep the real shopping categories",
+              "status": "todo",
+              "effort": "30 min",
+              "impact": "High",
+              "note": "Dec 28: 336 of 391 sitemap URLs are archives. First decide which shop categories stay indexable."
+            }
+          ]
+        },
+        {
+          "name": "On-page",
+          "tasks": [
+            {
+              "id": "q-5",
+              "text": "One H1 per template: homepage, About, FAQ, shop and category pages, and the product template (product name as H1); demote in-body H1s on posts",
+              "status": "todo",
+              "effort": "1 to 2 hours",
+              "impact": "High",
+              "note": "Dec 28: 28 sitemap pages have no H1, including all 11 products. 6 posts have 2 to 4."
+            },
+            {
+              "id": "q-6",
+              "text": "Shorten the mushrooms post title (127 characters, stray \"%\"); keep one title on the alcohol post (108 characters); point footer \"Cookie Settings\" at a real cookie policy or settings",
+              "status": "todo",
+              "effort": "20 min",
+              "impact": "Medium"
+            },
+            {
+              "id": "q-7",
+              "text": "Meta descriptions for /all-products/thc-gummies/ (and a \"THC gummies\" title), /testing-results/, the 3 blog categories and the original cannabinoids post; name the category in the two \"Archives\" titles; set a default social image (og:image) in Yoast",
+              "status": "todo",
+              "effort": "45 min",
+              "impact": "Medium"
+            },
+            {
+              "id": "q-8",
+              "text": "Organization schema in Yoast: sameAs (Instagram, Facebook), parentOrganization North Star Hemp, contactPoint email; Elk River address if the client agrees",
+              "status": "todo",
+              "effort": "20 min",
+              "impact": "Medium"
+            },
+            {
+              "id": "q-9",
+              "text": "Alt text in the global header, menu and footer (logo, award badges, menu images) and on product galleries; give every image-only link a name",
+              "status": "todo",
+              "effort": "1 to 2 hours",
+              "impact": "Medium",
+              "note": "Dec 28: 900 of 1,348 images on 52 pages have empty or no alt. The logo and award badges use alt=\"\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Phase 1: Technical foundation (month 1)",
+      "goal": "Make every page eligible to rank: structured data, crawl access, speed and measurement. Also includes the first round of UI/UX fixes.",
+      "groups": [
+        {
+          "name": "Structured data",
+          "tasks": [
+            {
+              "id": "p1-1",
+              "text": "FAQPage schema on /faq/ and the homepage FAQ block, with each question as an H3",
+              "status": "todo",
+              "effort": "Half day",
+              "impact": "High"
+            },
+            {
+              "id": "p1-2",
+              "text": "Product schema: brand \"You Betcha!\", product title as name, fix the double-encoded \"&amp;amp;\", and state availability honestly while checkout is paused",
+              "status": "todo",
+              "effort": "Half day",
+              "impact": "Medium",
+              "note": "Dec 28: 10 of 11 products have no brand, 4 names contain \"&amp;amp;\", and all say InStock."
+            },
+            {
+              "id": "p1-3",
+              "text": "Merchant listing fields flagged by Search Console: add validFrom and brand now; add shippingDetails and hasMerchantReturnPolicy once p1-6 is answered",
+              "status": "todo",
+              "effort": "Half day",
+              "impact": "Medium"
+            },
+            {
+              "id": "p1-4",
+              "text": "HowTo schema on \"Tips for First-Time THC Drink Consumers\" in the beginners post",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "Low"
+            }
+          ]
+        },
+        {
+          "name": "Crawl access and cleanup",
+          "tasks": [
+            {
+              "id": "p1-5",
+              "text": "Add /llms.txt (brand, products, FAQ, testing pages) and drop the 10-second Crawl-delay from robots.txt",
+              "status": "todo",
+              "effort": "30 min",
+              "impact": "Low"
+            },
+            {
+              "id": "p1-6",
+              "text": "Get shipping and return policy answers from North Star Hemp (table below the plan)",
+              "status": "client",
+              "effort": "Client",
+              "impact": "Medium"
+            },
+            {
+              "id": "p1-7",
+              "text": "301 /exploring-additional-cannabinoids-with-you-betcha/ to the -2 version",
+              "status": "todo",
+              "effort": "10 min",
+              "impact": "Medium"
+            }
+          ]
+        },
+        {
+          "name": "Speed",
+          "tasks": [
+            {
+              "id": "p1-8",
+              "text": "Cut homepage weight: lazy-load the mega-menu and below-the-fold images, serve sized WebP, and defer the 3D and form scripts. Target: under 3 MB and LCP under 2.5 seconds on mobile",
+              "status": "todo",
+              "effort": "1 to 2 days",
+              "impact": "High",
+              "note": "Dec 28 lab test (fresh browser): the homepage is 7.1 MB in 165 requests, with LCP around 10.8 seconds. Category pages are about 4.5 MB.",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "p1-9",
+              "text": "Run PageSpeed Insights (field data) on the homepage, a category page and a product page, mobile and desktop, and record Core Web Vitals here",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "Medium"
+            }
+          ]
+        },
+        {
+          "name": "Measurement",
+          "tasks": [
+            {
+              "id": "p1-10",
+              "text": "Connect Search Console (Site Kit) and export 6 months of queries and pages; buy Ahrefs or Semrush data and record a baseline (DR 15 today); then re-run keyword sizing",
+              "status": "client",
+              "effort": "1 hour",
+              "impact": "Medium",
+              "note": "Waiting on Gina to finish the Site Kit setup."
+            }
+          ]
+        },
+        {
+          "name": "UI/UX fixes, first two weeks",
+          "tasks": [
+            {
+              "id": "ux-1",
+              "text": "Age gate: remove the × button (it skips the question without setting the cookie); point \"No, Not Yet\" straight to /sorry/; style the buttons in brand colors; add alt text to the crest",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "High",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "ux-2",
+              "text": "Navigation: stop the desktop menu wrapping (at 1280px, Contact drops to its own second row); add About, News, FAQ and Contact to the mobile menu, which lists only shop filters",
+              "status": "todo",
+              "effort": "2 hours",
+              "impact": "High",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "ux-3",
+              "text": "Point the mega-menu image links straight at /all-products/thc-drinks/ and /all-products/thc-gummies/ (they currently go through 301s from /beverages/ and /gummies/)",
+              "status": "todo",
+              "effort": "15 min",
+              "impact": "Medium",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "ux-4",
+              "text": "404 page: add a \"page not found\" message, search, and links to Shop, FAQ and Contact (today it shows only the newsletter form and footer)",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "Medium",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "ux-5",
+              "text": "Make the mega-menu \"Beverages\" and \"Gummies\" headings styled text instead of H2s, so each page's outline starts with its own H1",
+              "status": "todo",
+              "effort": "30 min",
+              "impact": "Medium",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "ux-6",
+              "text": "Product page: show the product name, price and Add to Cart above the fold on desktop and right after the main image on mobile; raise the contrast of description text and inactive tab labels on colored panels",
+              "status": "todo",
+              "effort": "1 day",
+              "impact": "High",
+              "tags": [
+                "UI/UX audit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Phase 2: On-page and content (months 2 to 3)",
+      "goal": "Pages that are eligible to rank should deserve to: fill the content gaps, add authorship and sources, and rework products once the lineup is set.",
+      "groups": [
+        {
+          "name": "Content",
+          "tasks": [
+            {
+              "id": "p2-1",
+              "text": "Hemp-ban explainer post (what changed December 11, 2026), kept current as Congress acts",
+              "status": "todo",
+              "effort": "Half day + updates",
+              "impact": "High",
+              "note": "Needs client sign-off on messaging and a legal review. The FAQ now opens with \"Hemp Ban Update 2026\", but there is no standalone page."
+            },
+            {
+              "id": "p2-2",
+              "text": "Where-to-buy page listing retailers and brewery partners",
+              "status": "doing",
+              "effort": "1 to 2 days",
+              "impact": "High",
+              "note": "A store-locator plugin was built and tested locally on Dec 15. Still needed: the retailer list from North Star Hemp and a home for the code."
+            },
+            {
+              "id": "p2-3",
+              "text": "Functional-mushrooms pillar page linking the 3 related posts",
+              "status": "todo",
+              "effort": "2 to 3 days",
+              "impact": "High",
+              "note": "Confirm the target keyword with the client."
+            },
+            {
+              "id": "p2-4",
+              "text": "Merge the two cannabinoid posts into one guide with a THC / CBD / CBN / CBG comparison table (with p1-7)",
+              "status": "todo",
+              "effort": "Half day",
+              "impact": "Medium"
+            },
+            {
+              "id": "p2-5",
+              "text": "\"Minnesota-grown organic hemp\" landing page built from the About page's farm facts",
+              "status": "todo",
+              "effort": "Moderate",
+              "impact": "Medium"
+            },
+            {
+              "id": "p2-6",
+              "text": "Lab testing explained: add an H1, a description and a short \"how to read a COA\" intro to /testing-results/, and link it from product pages",
+              "status": "todo",
+              "effort": "1 to 2 hours",
+              "impact": "Medium"
+            },
+            {
+              "id": "p2-7",
+              "text": "Brewery partner page (e.g. Dangerous Man Brewing's THC Tonic)",
+              "status": "todo",
+              "effort": "Moderate",
+              "impact": "Medium"
+            },
+            {
+              "id": "p2-8",
+              "text": "Name the awards behind \"award-winning\" on About or the homepage",
+              "status": "todo",
+              "effort": "Quick",
+              "impact": "Low"
+            },
+            {
+              "id": "p2-9",
+              "text": "Expand /lgbtq-cannabis-brand/ (328 words)",
+              "status": "todo",
+              "effort": "1 to 2 hours",
+              "impact": "Low"
+            }
+          ]
+        },
+        {
+          "name": "Authorship and sources",
+          "tasks": [
+            {
+              "id": "p2-10",
+              "text": "Short bios and roles for Gina Lipkin and Clay Johnston on their author pages",
+              "status": "todo",
+              "effort": "Quick",
+              "impact": "Medium",
+              "note": "Bios come from Gina and Clay."
+            },
+            {
+              "id": "p2-11",
+              "text": "Cite sources (MN Office of Cannabis Management, lab reports) in posts that make health or legal claims",
+              "status": "todo",
+              "effort": "1 day",
+              "impact": "Medium"
+            }
+          ]
+        },
+        {
+          "name": "Products and categories",
+          "tasks": [
+            {
+              "id": "p2-12",
+              "text": "Rework product copy, titles and Product schema for the lineup after December 11; then do product keyword work (e.g. \"5mg thc drink\")",
+              "status": "todo",
+              "effort": "1 to 2 days",
+              "impact": "Medium",
+              "note": "Waiting on the post-December 11 product lineup."
+            },
+            {
+              "id": "p2-13",
+              "text": "Turn /all-products/thc-drinks/ and /all-products/thc-gummies/ into landing pages with keyword-led intros (e.g. \"organic hemp THC drinks\")",
+              "status": "todo",
+              "effort": "Half day",
+              "impact": "Medium"
+            },
+            {
+              "id": "p2-14",
+              "text": "Update /thc-gummies-for-sleep/ toward CBN and CBD; add FAQ sections to the kick-in post and the lion's mane section",
+              "status": "todo",
+              "effort": "Half day",
+              "impact": "Medium"
+            }
+          ]
+        },
+        {
+          "name": "UI/UX fixes, later",
+          "tasks": [
+            {
+              "id": "ux-7",
+              "text": "Page heroes (FAQ, About, Cart, Testing Results): replace the full-screen logo image with a shorter hero and a real H1, so content starts above the fold",
+              "status": "todo",
+              "effort": "Half day",
+              "impact": "Medium",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "ux-8",
+              "text": "Make footer links at least 24px tall with spacing (41 of the 48 undersized tap targets on the mobile homepage are footer links)",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "Medium",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "ux-9",
+              "text": "Accessibility basics: give the newsletter email field a label (it has only a placeholder) and add a skip link to every template (missing on home, shop, FAQ, About and Contact)",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "Medium",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "ux-10",
+              "text": "Copy and polish: \"LESS THEN 5G CARBS\" should say \"than\"; stop the shop column headings being cut off at the bottom; remove the duplicate post title (hero + body); shorten the 3-line mobile banner",
+              "status": "todo",
+              "effort": "2 hours",
+              "impact": "Low",
+              "tags": [
+                "UI/UX audit"
+              ]
+            },
+            {
+              "id": "ux-11",
+              "text": "Contact page: a forms-plugin script fails to load (ChunkLoadError). Confirm the form still submits and fix the chunk path",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "Medium",
+              "tags": [
+                "UI/UX audit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Phase 3: Authority and local (ongoing)",
+      "goal": "Compounding authority and local visibility, plus monthly upkeep so the site doesn't drift back.",
+      "groups": [
+        {
+          "name": "Links and press",
+          "tasks": [
+            {
+              "id": "p3-1",
+              "text": "Ask brewery partners (e.g. Dangerous Man, which credits You Betcha as its THC supplier) to link to You Betcha",
+              "status": "todo",
+              "effort": "Ongoing",
+              "impact": "Medium"
+            },
+            {
+              "id": "p3-2",
+              "text": "Pitch Minnesota press: Racket, Axios Twin Cities, Minnesota Monthly",
+              "status": "todo",
+              "effort": "Ongoing",
+              "impact": "Medium"
+            }
+          ]
+        },
+        {
+          "name": "Local",
+          "tasks": [
+            {
+              "id": "p3-3",
+              "text": "Google Business Profile and review generation, if there is a retail or pickup footprint",
+              "status": "todo",
+              "effort": "Half day + ongoing",
+              "impact": "Medium"
+            },
+            {
+              "id": "p3-4",
+              "text": "Local landing pages (e.g. where to buy in Minneapolis) once p2-2 is live",
+              "status": "todo",
+              "effort": "Moderate",
+              "impact": "Medium"
+            }
+          ]
+        },
+        {
+          "name": "Reporting and upkeep",
+          "tasks": [
+            {
+              "id": "p3-5",
+              "text": "Monthly written report against the KPIs below, plus a quarterly strategy review",
+              "status": "todo",
+              "effort": "Monthly",
+              "impact": "Medium"
+            },
+            {
+              "id": "p3-6",
+              "text": "Re-crawl monthly (npm run crawl and npm run uiux) and update statuses here",
+              "status": "todo",
+              "effort": "1 hour / month",
+              "impact": "Medium"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "clientInput": {
+    "intro": "These fields show up in search results, so the markup must match the published policy exactly. Start from the existing shipping and returns pages, and ask Gina only to fill the gaps. Handling and transit times are declared as ranges, so both ends are needed.",
+    "rows": [
+      [
+        "Shipping destinations",
+        "Which states they ship to, given hemp-derived THC restrictions"
+      ],
+      [
+        "Shipping cost",
+        "Flat rate, rate per destination, and any free-shipping threshold"
+      ],
+      [
+        "Handling time",
+        "Business days from order to carrier hand-off, and which days they ship"
+      ],
+      [
+        "Transit time",
+        "Minimum and maximum business days in transit"
+      ],
+      [
+        "Returns accepted",
+        "Whether returns are accepted at all (\"no returns\" is a valid declared policy)"
+      ],
+      [
+        "Return window",
+        "Number of days"
+      ],
+      [
+        "Return shipping cost",
+        "Customer pays or merchant pays"
+      ],
+      [
+        "Restocking fee",
+        "Yes or no, and the amount"
+      ],
+      [
+        "Refund type",
+        "Refund, exchange or store credit"
+      ],
+      [
+        "Return method",
+        "Ship back, in store, or both"
+      ],
+      [
+        "Brand",
+        "House brand for all products, or per-product brand"
+      ],
+      [
+        "GTIN",
+        "Whether any products carry real UPC or EAN barcodes (optional)"
+      ]
+    ]
+  },
+  "kpis": [
+    "Organic sessions, month over month and year over year",
+    "Keywords ranking in positions 1 to 10, and 1 to 3",
+    "Organic revenue and organic conversion rate from WooCommerce analytics (once checkout reopens)",
+    "Referring domains gained (Domain Rating 15 at the start)",
+    "Core Web Vitals pass rate",
+    "Google Business Profile views, calls and direction requests",
+    "Expect early movement around month three and real compounding from month six."
+  ],
+  "keywords": {
+    "intro": "The best openings are long-tail, Minnesota-specific and functional-ingredient terms, where a DR 15 site can compete. Head terms like \"THC drinks\" belong to national brands and publishers. Difficulty and opportunity are estimates from the competitive landscape: Ahrefs and Semrush returned no volume, difficulty or rank data, so current rankings are not measured.",
+    "rows": [
+      {
+        "kw": "you betcha thc / you betcha cannabis",
+        "difficulty": "Easy",
+        "opportunity": "High",
+        "coverage": "Homepage (brand)",
+        "intent": "Navigational",
+        "action": "Homepage H1 + Organization schema",
+        "tasks": [
+          "q-5",
+          "q-8"
+        ]
+      },
+      {
+        "kw": "minnesota made thc drinks",
+        "difficulty": "Moderate",
+        "opportunity": "High",
+        "coverage": "Homepage, About (no dedicated page)",
+        "intent": "Commercial",
+        "action": "Landing page: Minnesota-grown story + products",
+        "tasks": [
+          "p2-5"
+        ]
+      },
+      {
+        "kw": "thc drinks with functional mushrooms",
+        "difficulty": "Moderate",
+        "opportunity": "High",
+        "coverage": "/thc-drinks-for-sleep/ (partial)",
+        "intent": "Commercial",
+        "action": "Pillar page on mushroom + THC blends",
+        "tasks": [
+          "p2-3"
+        ]
+      },
+      {
+        "kw": "organic hemp thc drinks",
+        "difficulty": "Moderate",
+        "opportunity": "High",
+        "coverage": "About (farm facts)",
+        "intent": "Commercial",
+        "action": "Section on /all-products/thc-drinks/",
+        "tasks": [
+          "p2-13"
+        ]
+      },
+      {
+        "kw": "how long do thc drinks take to kick in",
+        "difficulty": "Moderate",
+        "opportunity": "High",
+        "coverage": "Dedicated post (2 H1s)",
+        "intent": "Informational",
+        "action": "Fix H1, add FAQ schema",
+        "tasks": [
+          "q-5",
+          "p2-14"
+        ]
+      },
+      {
+        "kw": "thc drinks for beginners",
+        "difficulty": "Moderate",
+        "opportunity": "High",
+        "coverage": "Dedicated post",
+        "intent": "Informational",
+        "action": "Fix H1, add HowTo schema",
+        "tasks": [
+          "q-5",
+          "p1-4"
+        ]
+      },
+      {
+        "kw": "thc drinks vs alcohol",
+        "difficulty": "Moderate",
+        "opportunity": "High",
+        "coverage": "Dedicated post (broken title)",
+        "intent": "Informational",
+        "action": "Fix title, add comparison table",
+        "tasks": [
+          "q-6"
+        ]
+      },
+      {
+        "kw": "hemp ban 2026 what it means",
+        "difficulty": "Moderate",
+        "opportunity": "High",
+        "coverage": "FAQ section only",
+        "intent": "Informational",
+        "action": "Standalone explainer, updated as the law changes",
+        "tasks": [
+          "p2-1"
+        ]
+      },
+      {
+        "kw": "cbn gummies for sleep",
+        "difficulty": "Moderate",
+        "opportunity": "High",
+        "coverage": "/thc-gummies-for-sleep/",
+        "intent": "Commercial",
+        "action": "Update post toward CBN and CBD",
+        "tasks": [
+          "p2-14"
+        ]
+      },
+      {
+        "kw": "thc gummies for sleep",
+        "difficulty": "Hard",
+        "opportunity": "Medium",
+        "coverage": "/thc-gummies-for-sleep/",
+        "intent": "Commercial",
+        "action": "Strengthen existing post",
+        "tasks": [
+          "p2-14"
+        ]
+      },
+      {
+        "kw": "cbg benefits",
+        "difficulty": "Moderate",
+        "opportunity": "Medium",
+        "coverage": "Two duplicate cannabinoid posts",
+        "intent": "Informational",
+        "action": "Merge into one guide",
+        "tasks": [
+          "p2-4",
+          "p1-7"
+        ]
+      },
+      {
+        "kw": "cbd vs thc vs cbn vs cbg",
+        "difficulty": "Moderate",
+        "opportunity": "Medium",
+        "coverage": "/the-abcs-of-cbd-and-thc/",
+        "intent": "Informational",
+        "action": "Comparison table page",
+        "tasks": [
+          "p2-4"
+        ]
+      },
+      {
+        "kw": "lion's mane and thc",
+        "difficulty": "Easy",
+        "opportunity": "Medium",
+        "coverage": "/functional-mushrooms-benefits/",
+        "intent": "Informational",
+        "action": "Section + FAQ on existing post",
+        "tasks": [
+          "p2-14",
+          "p2-3"
+        ]
+      },
+      {
+        "kw": "reishi sleep drink",
+        "difficulty": "Easy",
+        "opportunity": "Medium",
+        "coverage": "/thc-drinks-for-sleep/",
+        "intent": "Commercial",
+        "action": "Product-led blog section",
+        "tasks": [
+          "p2-3"
+        ]
+      },
+      {
+        "kw": "5mg thc drink",
+        "difficulty": "Moderate",
+        "opportunity": "Medium",
+        "coverage": "Product pages",
+        "intent": "Transactional",
+        "action": "Hold until the post-Dec 11 lineup is set",
+        "tasks": [
+          "p2-12"
+        ]
+      },
+      {
+        "kw": "what is hemp derived thc",
+        "difficulty": "Hard",
+        "opportunity": "Medium",
+        "coverage": "FAQ + homepage FAQ",
+        "intent": "Informational",
+        "action": "FAQ schema on existing answer",
+        "tasks": [
+          "p1-1"
+        ]
+      },
+      {
+        "kw": "thc drink potency accuracy",
+        "difficulty": "Easy",
+        "opportunity": "Medium",
+        "coverage": "/thc-drink-potency/",
+        "intent": "Informational",
+        "action": "Link Testing Results page from post",
+        "tasks": [
+          "p2-6"
+        ]
+      },
+      {
+        "kw": "where to buy thc drinks minneapolis",
+        "difficulty": "Moderate",
+        "opportunity": "Medium",
+        "coverage": "None",
+        "intent": "Local",
+        "action": "Store locator page (Minny Grown runs one)",
+        "tasks": [
+          "p2-2",
+          "p3-4"
+        ]
+      },
+      {
+        "kw": "lgbtq owned cannabis brand minnesota",
+        "difficulty": "Easy",
+        "opportunity": "Low",
+        "coverage": "/lgbtq-cannabis-brand/ (328 words)",
+        "intent": "Navigational",
+        "action": "Expand post",
+        "tasks": [
+          "p2-9"
+        ]
+      },
+      {
+        "kw": "hemp derived thc legal minnesota",
+        "difficulty": "Hard",
+        "opportunity": "Low",
+        "coverage": "FAQ",
+        "intent": "Informational",
+        "action": "Cite MN Office of Cannabis Management",
+        "tasks": [
+          "p2-11"
+        ]
+      }
+    ]
+  },
+  "competitors": {
+    "intro": "You Betcha publishes more content than both competitors but has less authority than either. Minny Grown is a Minnesota hemp-gummy brand. BRĒZ is a national THC drink brand built on functional mushrooms, the closest match to You Betcha's positioning. Both homepages and sitemaps were checked November 23, 2026.",
+    "columns": [
+      "You Betcha",
+      "Minny Grown",
+      "BRĒZ"
+    ],
+    "rows": [
+      {
+        "dim": "Domain Rating (Ahrefs)",
+        "values": [
+          "15",
+          "21",
+          "61"
+        ],
+        "winner": "BRĒZ"
+      },
+      {
+        "dim": "Content depth",
+        "values": [
+          "15 blog posts, ~3,400-word FAQ, ~1,480-word homepage",
+          "No blog sitemap; ~480-word homepage",
+          "Blog present (Shopify); ~460-word homepage"
+        ],
+        "winner": "You Betcha"
+      },
+      {
+        "dim": "Publishing frequency",
+        "values": [
+          "Regular through mid-2026",
+          "No blog found",
+          "Not measured"
+        ],
+        "winner": "You Betcha"
+      },
+      {
+        "dim": "Local / store locator",
+        "values": [
+          "None",
+          "5 store-locator sitemaps",
+          "Not checked"
+        ],
+        "winner": "Minny Grown"
+      },
+      {
+        "dim": "Homepage title",
+        "values": [
+          "\"Hemp-Derived THC Drinks and Gummies | You Betcha!\"",
+          "\"Minny Grown - Minny Grown\"",
+          "\"THC Drinks - Cannabis Infused Drinks - BREZ\""
+        ],
+        "winner": "You Betcha"
+      },
+      {
+        "dim": "H1 discipline",
+        "values": [
+          "0 on homepage",
+          "14 on homepage",
+          "1 empty H1"
+        ],
+        "winner": "None"
+      },
+      {
+        "dim": "Schema",
+        "values": [
+          "Organization, WebSite, Article, Product, Breadcrumb",
+          "Organization, WebSite, Article",
+          "Organization (with sameAs), WebSite"
+        ],
+        "winner": "You Betcha"
+      },
+      {
+        "dim": "FAQ schema",
+        "values": [
+          "No",
+          "No",
+          "No"
+        ],
+        "winner": "None"
+      },
+      {
+        "dim": "Alt text (homepage)",
+        "values": [
+          "34 of 87 missing",
+          "2 of 30 missing",
+          "5 of 86 missing"
+        ],
+        "winner": "Minny Grown"
+      },
+      {
+        "dim": "Keyword count, SERP features",
+        "values": [
+          "Not measured",
+          "Not measured",
+          "Not measured"
+        ],
+        "winner": "Unknown"
+      }
+    ],
+    "note": "Domain Rating is from Ahrefs' free checker. Keyword counts and SERP features could not be pulled. You Betcha's DR of 15 is close to sister site Carpe Diem CBD (16), and it already has partner links to build on, such as Dangerous Man Brewing."
+  },
+  "contentIntro": "The biggest gap is a page explaining the hemp law change, followed by a where-to-buy page and a functional-mushrooms pillar. Each gap links to its plan task. Change the task's status in the plan and this table follows.",
+  "contentGaps": [
+    {
+      "topic": "Hemp ban explainer: what changed December 11, 2026",
+      "why": "Customers are searching now; the answer sits inside the FAQ with no page of its own",
+      "format": "Blog post, updated as Congress acts",
+      "priority": "High",
+      "effort": "Half day",
+      "task": "p2-1"
+    },
+    {
+      "topic": "Where to buy You Betcha",
+      "why": "Products are sold through retailers and breweries; Minny Grown runs 5 store-locator sitemaps; matters more while online checkout is paused",
+      "format": "Store locator or retailer list page",
+      "priority": "High",
+      "effort": "Moderate",
+      "task": "p2-2"
+    },
+    {
+      "topic": "Functional mushrooms + THC/CBD pillar",
+      "why": "The brand's clearest point of difference; content is spread across 3 posts",
+      "format": "Pillar guide linking existing posts",
+      "priority": "High",
+      "effort": "Multi-day",
+      "task": "p2-3"
+    },
+    {
+      "topic": "Minnesota-grown story page",
+      "why": "About has strong farm facts but targets no search term",
+      "format": "Landing page: \"Minnesota-grown organic hemp\"",
+      "priority": "Medium",
+      "effort": "Moderate",
+      "task": "p2-5"
+    },
+    {
+      "topic": "Cannabinoid comparison (THC, CBD, CBN, CBG)",
+      "why": "Two near-duplicate posts compete; neither has a comparison table",
+      "format": "Merge into one guide with a table",
+      "priority": "Medium",
+      "effort": "Moderate",
+      "task": "p2-4"
+    },
+    {
+      "topic": "Lab testing explained",
+      "why": "Testing Results has no H1, description or explanation",
+      "format": "Intro on how to read a COA, linked from products",
+      "priority": "Medium",
+      "effort": "1 to 2 hours",
+      "task": "p2-6"
+    },
+    {
+      "topic": "Brewery partnerships",
+      "why": "You Betcha supplies THC for other brands; a partner page earns links and brand searches",
+      "format": "Partner page + ask partners to link back",
+      "priority": "Medium",
+      "effort": "Moderate",
+      "task": "p2-7"
+    },
+    {
+      "topic": "Award details",
+      "why": "The site says \"award-winning\" but never names the awards",
+      "format": "Short section on About or homepage",
+      "priority": "Low",
+      "effort": "Quick",
+      "task": "p2-8"
+    },
+    {
+      "topic": "Author bios",
+      "why": "Gina Lipkin and Clay Johnston author pages have no bio or role",
+      "format": "Bio blocks",
+      "priority": "Low",
+      "effort": "Quick",
+      "task": "p2-10"
+    }
+  ],
+  "audits": [
+    {
+      "id": "seo-2026-11-23",
+      "kind": "seo",
+      "title": "SEO / GEO / AEO audit: old site vs live site",
+      "date": "2026-11-23",
+      "recheck": "2026-12-28",
+      "method": "On Nov 23 every sitemap URL on both sites (50 old, 66 live) was opened in a real browser, and its rendered head, headings, schema, images and links were read. The 313 archives were sampled. On Dec 28 the live site was re-crawled: 391 sitemap URLs, 68 pages opened (archives sampled), plus redirect and status checks.",
+      "targetNote": "90-day targets. SEO reaches 8 when the indexing, H1 and redirect fixes are done, and AEO when FAQ and HowTo schema ship. GEO needs bios, citations and outside links, so it moves more slowly.",
+      "sites": {
+        "old": {
+          "label": "Old site · youbetchastg (Nov 23)",
+          "pages": "50 URLs",
+          "scores": {
+            "SEO": 3,
+            "GEO": 3,
+            "AEO": 2
+          },
+          "summary": "Thin. The homepage title was \"Home - You Betcha Cannabis\", with about 82 words and no description. There was no About or FAQ page and only 3 blog posts. Products ran 64 to 221 words, and 8 of 22 product URLs already returned 404. It did two things the new site lost: one H1 per page, and small alt-text gaps."
+        },
+        "live": {
+          "label": "Live site · youbetchacannabis.com",
+          "pages": "391 URLs, 68 crawled",
+          "scores": {
+            "SEO": 5,
+            "GEO": 5,
+            "AEO": 6
+          },
+          "scoreNote": "Same as Nov 23. The Dec 28 re-check found the same issues; only /policies/ was fixed.",
+          "summary": "A big step up: keyword-led titles and descriptions, a clean Yoast schema graph, 15 posts with named authors, and About and FAQ pages with citable facts. The problems are structural: no H1 on key templates, a Shop link to a legacy page, a sitemap full of test pages and 336 thin archives, and 12 old URLs that 404."
+        }
+      },
+      "dimensions": [
+        {
+          "dim": "SEO",
+          "old": "Clean H1s and canonicals, but generic titles, thin pages and dead URLs in the sitemap.",
+          "live": "Good titles and schema, undercut by missing H1s, index bloat and a broken Shop path.",
+          "future": "One H1 per page, a clean sitemap, redirects in place, and alt text in the global template."
+        },
+        {
+          "dim": "GEO",
+          "old": "No About page, no brand story, minimal contact info.",
+          "live": "Strong farm and testing facts on About; brand entity, bios and citations are thin.",
+          "future": "Organization with sameAs and parent, author bios, cited sources, partner links."
+        },
+        {
+          "dim": "AEO",
+          "old": "No FAQ page, no question-led content, only 3 posts.",
+          "live": "FAQ and blog content is answer-ready, but there is no FAQ schema and the FAQ questions are not headings.",
+          "future": "FAQPage and HowTo schema, question headings on /faq/, comparison tables."
+        }
+      ],
+      "sections": [
+        {
+          "title": "SEO: technical on-page",
+          "rows": [
+            {
+              "signal": "Title tags",
+              "old": {
+                "s": "attention",
+                "t": "Default \"Page - You Betcha Cannabis\" on every page; homepage title has no product keyword."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Commercial pages are 34 to 58 characters and keyword-led. 11 titles run over 60 characters (longest 127, the mushrooms post, ending in a stray \"%\"); the alcohol post runs two titles together; /all-products/thc-gummies/ is \"Gummies - You Betcha Cannabis\"."
+              },
+              "future": {
+                "s": "good",
+                "t": "Post titles under about 60 characters, one title per page, a gummies title that targets \"THC gummies\".",
+                "tasks": [
+                  "q-6",
+                  "q-7"
+                ]
+              }
+            },
+            {
+              "signal": "Meta descriptions",
+              "old": {
+                "s": "attention",
+                "t": "Missing on the homepage, shop, blog index and archives."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Present on home, shop, About, Contact, FAQ, products and most posts. Missing on /all-products/thc-gummies/, /testing-results/, the original cannabinoids post, blog categories and archives."
+              },
+              "future": {
+                "s": "good",
+                "t": "Descriptions on every indexable page.",
+                "tasks": [
+                  "q-7"
+                ]
+              }
+            },
+            {
+              "signal": "H1 headings",
+              "old": {
+                "s": "good",
+                "t": "Exactly one H1 on products, contact, policies, shop and blog index; none on the homepage."
+              },
+              "live": {
+                "s": "missing",
+                "t": "28 sitemap pages have no H1, including home, About, FAQ, the shop pages and all 11 products (the product name is an H2). 6 posts have 2 to 4. The menu's H2s are the first headings on every page."
+              },
+              "future": {
+                "s": "good",
+                "t": "Exactly one H1 per page, and an outline that starts with it.",
+                "tasks": [
+                  "q-5",
+                  "ux-5"
+                ]
+              }
+            },
+            {
+              "signal": "Canonical tags",
+              "old": {
+                "s": "good",
+                "t": "Self-referencing; /checkout/ points to /cart/."
+              },
+              "live": {
+                "s": "good",
+                "t": "Self-referencing on every indexable page; /checkout/ points to /cart/."
+              },
+              "future": {
+                "s": "good",
+                "t": "Already in place; nothing planned.",
+                "tasks": []
+              }
+            },
+            {
+              "signal": "Robots / indexing",
+              "old": {
+                "s": "good",
+                "t": "robots.txt Disallow: / (correct for the old copy); meta robots still index, follow."
+              },
+              "live": {
+                "s": "critical",
+                "t": "The sitemap lists /style-guide/, /color-palette/, /icons/, /single-product/, /sorry/, /wholesale-registration/thanks/, /products-old/, /1447-2/ (500) and /agent-details-dashboard/ (404)."
+              },
+              "future": {
+                "s": "good",
+                "t": "Only real pages in the sitemap; test and utility pages noindex or gone.",
+                "tasks": [
+                  "q-3",
+                  "q-1"
+                ]
+              }
+            },
+            {
+              "signal": "Index bloat",
+              "old": {
+                "s": "good",
+                "t": "4 simple product categories."
+              },
+              "live": {
+                "s": "critical",
+                "t": "336 of 391 sitemap URLs are archives: 181 blog tags, 133 product categories, 20 product tags and 2 sales-agent archives, against 11 products and 15 posts. One category tree is misspelled \"dietiry-facts\"."
+              },
+              "future": {
+                "s": "good",
+                "t": "Tags and filter-only categories noindexed and out of the sitemap.",
+                "tasks": [
+                  "q-4"
+                ]
+              }
+            },
+            {
+              "signal": "Internal links / navigation",
+              "old": null,
+              "live": {
+                "s": "critical",
+                "t": "Header Shop goes to /products/, which 301s to /products-old/ (47 words). The mini-cart's \"Start shopping\" goes to /products-old/. \"Shop Chocolates\" goes to a 404. Mega-menu image links go through 301s. Footer \"Cookie Settings\" goes to /terms-of-service/."
+              },
+              "future": {
+                "s": "good",
+                "t": "Every nav and cart link goes straight to a live page.",
+                "tasks": [
+                  "q-1",
+                  "q-10",
+                  "ux-3",
+                  "q-6"
+                ]
+              }
+            },
+            {
+              "signal": "Old URLs redirected",
+              "old": {
+                "s": null,
+                "t": "Its own sitemap listed 8 dead \"box-of-10\" products."
+              },
+              "live": {
+                "s": "critical",
+                "t": "12 public old URLs still 404 (8 products, /merchandise/, 2 categories); /products/ still goes to /products-old/. /policies/ now 301s to /privacy-policy/ (fixed since Nov 23)."
+              },
+              "future": {
+                "s": "good",
+                "t": "All 13 confirmed as 301s to the right target.",
+                "tasks": [
+                  "q-2",
+                  "q-1"
+                ]
+              }
+            },
+            {
+              "signal": "URL structure",
+              "old": {
+                "s": "good",
+                "t": "Simple product and category slugs."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Clean slugs; gummy slugs were renamed to flavor names on Dec 19 (old slugs 301). A duplicate post slug (-2) remains."
+              },
+              "future": {
+                "s": "good",
+                "t": "One cannabinoids post, the other 301ed.",
+                "tasks": [
+                  "p1-7"
+                ]
+              }
+            },
+            {
+              "signal": "Image alt text",
+              "old": {
+                "s": "good",
+                "t": "Small gaps: 2 to 3 images per page."
+              },
+              "live": {
+                "s": "critical",
+                "t": "900 of 1,348 images on 52 pages have empty or no alt (34 of 87 on the homepage, 26 of 27 on About). The logo, award badges and menu images use alt=\"\"."
+              },
+              "future": {
+                "s": "good",
+                "t": "Meaningful images described in the global header, menu, footer and galleries.",
+                "tasks": [
+                  "q-9"
+                ]
+              }
+            },
+            {
+              "signal": "Open Graph / social",
+              "old": {
+                "s": "attention",
+                "t": "og:image on products and posts only."
+              },
+              "live": {
+                "s": "attention",
+                "t": "On home, products, posts and most pages. Missing on /all-products/, /news-resources/, cart pages and all archives."
+              },
+              "future": {
+                "s": "good",
+                "t": "Default social image set in Yoast.",
+                "tasks": [
+                  "q-7"
+                ]
+              }
+            },
+            {
+              "signal": "Mobile viewport",
+              "old": {
+                "s": "good",
+                "t": "Present on every page."
+              },
+              "live": {
+                "s": "good",
+                "t": "Present on every page; no horizontal overflow at 390px on the 11 page types checked."
+              },
+              "future": {
+                "s": "good",
+                "t": "Already in place; nothing planned.",
+                "tasks": []
+              }
+            }
+          ]
+        },
+        {
+          "title": "SEO: content",
+          "rows": [
+            {
+              "signal": "Word count",
+              "old": {
+                "s": "critical",
+                "t": "Homepage 82 words, shop 90, contact 36, merchandise 4; products 64 to 221."
+              },
+              "live": {
+                "s": "good",
+                "t": "Homepage about 1,480, FAQ about 3,400, posts 330 to 1,500, products 410 to 693 (much of it shared template text)."
+              },
+              "future": {
+                "s": "good",
+                "t": "Unique product copy for the new lineup.",
+                "tasks": [
+                  "p2-12"
+                ]
+              }
+            },
+            {
+              "signal": "Keyword targeting",
+              "old": {
+                "s": "attention",
+                "t": "No page targets \"THC drinks\" or \"THC gummies\"."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Clear focus on hemp-derived THC drinks and gummies and Minnesota. Two near-duplicate cannabinoid posts compete; no page targets \"Minnesota made THC drinks\" or mushrooms + THC."
+              },
+              "future": {
+                "s": "good",
+                "t": "One page per target term (pillar, Minnesota page, category intros).",
+                "tasks": [
+                  "p2-3",
+                  "p2-4",
+                  "p2-5",
+                  "p2-13"
+                ]
+              }
+            },
+            {
+              "signal": "Freshness",
+              "old": {
+                "s": "attention",
+                "t": "3 posts; post sitemap last updated December 2024."
+              },
+              "live": {
+                "s": "attention",
+                "t": "15 dated posts, but the newest is from June 3, 2026, and nothing covers the December 11 rule change."
+              },
+              "future": {
+                "s": "good",
+                "t": "Hemp-ban explainer live and kept current.",
+                "tasks": [
+                  "p2-1"
+                ]
+              }
+            },
+            {
+              "signal": "Thin pages",
+              "old": {
+                "s": "critical",
+                "t": "Most pages under 100 words."
+              },
+              "live": {
+                "s": "attention",
+                "t": "/lgbtq-cannabis-brand/ has 328 words; archives have 131 to 217 words of unique text; /products-old/ has 47."
+              },
+              "future": {
+                "s": "good",
+                "t": "Thin post expanded; thin archives out of the index.",
+                "tasks": [
+                  "p2-9",
+                  "q-4",
+                  "q-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Structured data",
+          "rows": [
+            {
+              "signal": "Site-wide graph",
+              "old": {
+                "s": "good",
+                "t": "Yoast WebSite, Organization, WebPage, BreadcrumbList; valid JSON-LD."
+              },
+              "live": {
+                "s": "good",
+                "t": "Same graph on every page; JSON-LD parsed without errors."
+              },
+              "future": {
+                "s": "good",
+                "t": "Already in place; nothing planned.",
+                "tasks": []
+              }
+            },
+            {
+              "signal": "Product schema",
+              "old": {
+                "s": "good",
+                "t": "Product + Offer on live product pages."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Price and availability on all 11. 10 have no brand, none have reviews, 4 names contain \"&amp;amp;\", and all say InStock while checkout is paused. Search Console flags missing shippingDetails, hasMerchantReturnPolicy, validFrom and brand."
+              },
+              "future": {
+                "s": "good",
+                "t": "Brand, clean names, honest availability, merchant listing fields.",
+                "tasks": [
+                  "p1-2",
+                  "p1-3",
+                  "p1-6"
+                ]
+              }
+            },
+            {
+              "signal": "Article schema",
+              "old": {
+                "s": "good",
+                "t": "Article with a Person author."
+              },
+              "live": {
+                "s": "good",
+                "t": "Article with headline, datePublished and a Person author (Gina Lipkin, Clay Johnston)."
+              },
+              "future": {
+                "s": "good",
+                "t": "Already in place; nothing planned.",
+                "tasks": []
+              }
+            },
+            {
+              "signal": "FAQPage schema",
+              "old": {
+                "s": "missing",
+                "t": "None (no FAQ content)."
+              },
+              "live": {
+                "s": "missing",
+                "t": "None anywhere, including /faq/ and the homepage FAQ block."
+              },
+              "future": {
+                "s": "good",
+                "t": "FAQPage on /faq/ and the homepage FAQ.",
+                "tasks": [
+                  "p1-1"
+                ]
+              }
+            },
+            {
+              "signal": "HowTo schema",
+              "old": {
+                "s": "missing",
+                "t": "Not used."
+              },
+              "live": {
+                "s": "missing",
+                "t": "Not used; \"Tips for First-Time THC Drink Consumers\" is a natural candidate."
+              },
+              "future": {
+                "s": "good",
+                "t": "HowTo on the beginners tips.",
+                "tasks": [
+                  "p1-4"
+                ]
+              }
+            },
+            {
+              "signal": "Organization schema",
+              "old": {
+                "s": "attention",
+                "t": "Name, URL and logo only."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Name, URL and logo only: no sameAs, parentOrganization or contactPoint."
+              },
+              "future": {
+                "s": "good",
+                "t": "sameAs, parentOrganization North Star Hemp, contactPoint.",
+                "tasks": [
+                  "q-8"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "GEO: brand and authorship",
+          "rows": [
+            {
+              "signal": "About page",
+              "old": {
+                "s": "missing",
+                "t": "Does not exist."
+              },
+              "live": {
+                "s": "good",
+                "t": "Specific and verifiable: North Star Hemp, an 80-acre certified organic farm in Elk River, founded 2019, more than 250,000 plants."
+              },
+              "future": {
+                "s": "good",
+                "t": "Awards named.",
+                "tasks": [
+                  "p2-8"
+                ]
+              }
+            },
+            {
+              "signal": "Authors",
+              "old": {
+                "s": "attention",
+                "t": "\"northstarhemp\" and Clay Johnston; no bios."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Gina Lipkin and Clay Johnston have author archives but no bios or roles; Clay's page has no H1."
+              },
+              "future": {
+                "s": "good",
+                "t": "Bios and roles on both author pages.",
+                "tasks": [
+                  "p2-10"
+                ]
+              }
+            },
+            {
+              "signal": "Contact / NAP",
+              "old": {
+                "s": "missing",
+                "t": "36-word contact page; no phone or address."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Email on every page and a contact form; no phone, street address or hours."
+              },
+              "future": {
+                "s": "good",
+                "t": "contactPoint in schema; address if the client agrees.",
+                "tasks": [
+                  "q-8"
+                ]
+              }
+            },
+            {
+              "signal": "Source citations",
+              "old": {
+                "s": "missing",
+                "t": "None."
+              },
+              "live": {
+                "s": "missing",
+                "t": "No outbound links to regulators or lab reports; health-adjacent claims (sleep, focus, digestion) are uncited."
+              },
+              "future": {
+                "s": "good",
+                "t": "MN OCM and lab reports cited where claims are made.",
+                "tasks": [
+                  "p2-11",
+                  "p2-6"
+                ]
+              }
+            },
+            {
+              "signal": "Entity clarity",
+              "old": {
+                "s": "attention",
+                "t": "Nothing connects the brand to North Star Hemp or Minnesota."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Titles mix \"You Betcha!\", \"You Betcha Cannabis\" and \"You Betcha! Cannabis\"; North Star Hemp is mentioned only on About."
+              },
+              "future": {
+                "s": "good",
+                "t": "One brand name in titles; parentOrganization in schema.",
+                "tasks": [
+                  "q-8"
+                ]
+              }
+            },
+            {
+              "signal": "AI crawler access",
+              "old": {
+                "s": "good",
+                "t": "Blocked by robots.txt (intended)."
+              },
+              "live": {
+                "s": "attention",
+                "t": "AI crawlers are not blocked, but a 10-second Crawl-delay slows Bing and some AI crawlers; no /llms.txt (404)."
+              },
+              "future": {
+                "s": "good",
+                "t": "Crawl-delay removed, /llms.txt added.",
+                "tasks": [
+                  "p1-5"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "AEO: answers",
+          "rows": [
+            {
+              "signal": "Direct answers",
+              "old": {
+                "s": "attention",
+                "t": "Only the 3 posts have answer-style paragraphs."
+              },
+              "live": {
+                "s": "good",
+                "t": "FAQ answers are short and direct; blog sections open with direct answers."
+              },
+              "future": {
+                "s": "good",
+                "t": "Already in place; nothing planned.",
+                "tasks": []
+              }
+            },
+            {
+              "signal": "Question headings",
+              "old": {
+                "s": "missing",
+                "t": "Rare; one post title is a question."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Posts use them well; on /faq/ the questions are not headings (only the section labels are H2s)."
+              },
+              "future": {
+                "s": "good",
+                "t": "FAQ questions as H3s.",
+                "tasks": [
+                  "p1-1"
+                ]
+              }
+            },
+            {
+              "signal": "Lists and tables",
+              "old": {
+                "s": "missing",
+                "t": "Minimal."
+              },
+              "live": {
+                "s": "good",
+                "t": "Kick-in post has a comparison table; products have nutrition and Cana Facts tables. None on home, About or FAQ."
+              },
+              "future": {
+                "s": "good",
+                "t": "Cannabinoid comparison table added.",
+                "tasks": [
+                  "p2-4"
+                ]
+              }
+            },
+            {
+              "signal": "Local signals",
+              "old": {
+                "s": "missing",
+                "t": "Minnesota in one post title; no address or location schema."
+              },
+              "live": {
+                "s": "attention",
+                "t": "Minnesota and Elk River are named; no LocalBusiness schema, address, phone or where-to-buy page."
+              },
+              "future": {
+                "s": "good",
+                "t": "Where-to-buy page; Business Profile if there is a footprint.",
+                "tasks": [
+                  "p2-2",
+                  "p3-3"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "strengths": [
+        {
+          "s": "Commercial titles and descriptions",
+          "e": "Home, shop, About, Contact, FAQ and all 11 products have keyword-led titles and 121 to 161 character descriptions."
+        },
+        {
+          "s": "Clean technical base",
+          "e": "HTTPS, self-referencing canonicals, cart/checkout/account correctly noindex, valid JSON-LD throughout."
+        },
+        {
+          "s": "Content investment",
+          "e": "The blog grew from 3 to 15 posts with dates, Article schema and named authors; the FAQ is about 3,400 words."
+        },
+        {
+          "s": "Distinct brand story",
+          "e": "Verifiable specifics: Elk River farm, 80 acres, certified organic, 2019, 250,000 plants."
+        },
+        {
+          "s": "Answer-shaped posts",
+          "e": "Posts like \"How Long Do THC Drinks Take To Kick-In?\" use question headings, a comparison table and lists."
+        },
+        {
+          "s": "Product fact tables",
+          "e": "Nutrition Facts and Cana Facts on every product give search and AI engines precise numbers."
+        }
+      ],
+      "notAssessed": [
+        "Field Core Web Vitals: run PageSpeed Insights on the homepage and a product page (p1-9). The Dec 28 UI/UX audit has lab page-weight and LCP numbers.",
+        "Rankings, traffic and backlinks: pull an Ahrefs or Search Console baseline once Site Kit is connected (p1-10).",
+        "Which old URLs had real traffic or links: check Search Console Pages and Ahrefs Top pages before prioritizing redirects.",
+        "How crawlers see the age gate: the content is in the server HTML and the popup is client-side, so crawling isn't blocked, but this was not tested with a Googlebot fetch."
+      ]
+    },
+    {
+      "id": "uiux-2026-12-28",
+      "kind": "uiux",
+      "title": "UI/UX audit: live site",
+      "date": "2026-12-28",
+      "method": "11 page types screenshotted at 1280×800 and 390×844, plus automated checks of headings, alt text, link names, tap-target size, form labels, skip links, overflow, page weight and largest paint. The age gate was tested on a first visit. Read-only: nothing was submitted and the cart was never touched.",
+      "summary": "The live site scores about 5 out of 10. The brand system is strong: illustrated cans, the Day / Any / Night Time color code, script type and real farm photography. The flavor picker and fact tables make product pages genuinely useful. Plumbing and accessibility hold it back. The homepage weighs 7.1 MB, with a largest paint near 11 seconds in a fresh browser. No key template has an H1. The age gate can be skipped with its × button. The mobile menu has no About, FAQ or Contact. On product pages, the name, price and Add to Cart sit below the fold.",
+      "overall": {
+        "now": 5.1,
+        "future": 8
+      },
+      "scores": [
+        {
+          "area": "First impression",
+          "now": 6,
+          "note": "Clear Day / Night positioning and strong photography. No H1 or one-line offer in text, and the \"checkout paused\" banner is the first thing on every page.",
+          "future": 8,
+          "tasks": [
+            "q-5",
+            "p1-8"
+          ]
+        },
+        {
+          "area": "Navigation",
+          "now": 4,
+          "note": "At 1280px, Contact wraps alone onto a second menu row. Shop goes to a legacy page. The mobile menu lists only shop filters (no About, News, FAQ or Contact). Mega-menu links go through redirects.",
+          "future": 8,
+          "tasks": [
+            "ux-2",
+            "q-1",
+            "ux-3"
+          ]
+        },
+        {
+          "area": "Shopping path",
+          "now": 4,
+          "note": "Shop and Start shopping lead to /products-old/. Shop Chocolates leads to a 404. Checkout is paused. On product pages, the name and price sit below the fold.",
+          "future": 8.5,
+          "tasks": [
+            "q-1",
+            "q-10",
+            "ux-6"
+          ]
+        },
+        {
+          "area": "Product pages",
+          "now": 6,
+          "note": "The flavor picker, can art and fact tables are strong. Pale description text and tab labels on colored panels; no H1.",
+          "future": 8,
+          "tasks": [
+            "ux-6",
+            "q-5"
+          ]
+        },
+        {
+          "area": "Content and readability",
+          "now": 6,
+          "note": "Posts have a hero, date and author, but the title appears twice. FAQ, About and Cart open with a full-screen logo hero, so content starts below the fold.",
+          "future": 8,
+          "tasks": [
+            "ux-7",
+            "ux-10"
+          ]
+        },
+        {
+          "area": "Mobile",
+          "now": 5,
+          "note": "No horizontal overflow. The banner takes 3 lines; on product pages, the price and Add to Cart sit after the can image and a flavor grid; footer links are small.",
+          "future": 8,
+          "tasks": [
+            "ux-6",
+            "ux-8",
+            "ux-10",
+            "ux-2"
+          ]
+        },
+        {
+          "area": "Accessibility",
+          "now": 4,
+          "note": "No H1 on key templates; the menu's H2s come first on every page; 34 of 87 homepage images have empty or no alt; 4 image links (the logo and menu images) have no accessible name; newsletter field has a placeholder but no label; no skip link on home, shop, FAQ, About or Contact.",
+          "future": 8,
+          "tasks": [
+            "q-5",
+            "ux-5",
+            "q-9",
+            "ux-9",
+            "ux-8"
+          ]
+        },
+        {
+          "area": "Speed",
+          "now": 3,
+          "note": "Homepage 7.1 MB in 165 requests; largest paint about 10.8 seconds (lab, fresh browser). Category pages are about 4.5 MB, and every page loads the image-heavy mega menu.",
+          "future": 7,
+          "tasks": [
+            "p1-8",
+            "p1-9"
+          ]
+        },
+        {
+          "area": "Trust and compliance",
+          "now": 6,
+          "note": "21+ gate, FDA and THC warnings in the footer, a Testing Results page. But the gate can be skipped with ×, its buttons are default gray, and the 404 page has no message.",
+          "future": 8,
+          "tasks": [
+            "ux-1",
+            "ux-4",
+            "p2-6"
+          ]
+        },
+        {
+          "area": "Visual consistency",
+          "now": 7,
+          "note": "Cohesive brand system across page types. Off-brand age-gate buttons, a \"LESS THEN 5G CARBS\" typo, and shop column headings that are cut off at the bottom.",
+          "future": 8.5,
+          "tasks": [
+            "ux-1",
+            "ux-10"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "file": "desktop-home.jpg",
+          "label": "Homepage · desktop",
+          "caption": "No H1. At 1280px, Contact wraps onto a second menu row.",
+          "alt": "You Betcha homepage at desktop width with the checkout-paused banner and a hero reading Day Time or Night Time You Betcha!"
+        },
+        {
+          "file": "mobile-home.jpg",
+          "label": "Homepage · mobile",
+          "caption": "The banner takes 3 lines; the hero photo starts below the fold.",
+          "alt": "You Betcha homepage on a phone"
+        },
+        {
+          "file": "desktop-age-gate.jpg",
+          "label": "Age gate · first visit",
+          "caption": "Default gray buttons; × hides the gate without setting the cookie.",
+          "alt": "Age gate popup asking Are you 21 or older with You Betcha and No, Not Yet buttons and a close button"
+        },
+        {
+          "file": "mobile-menu.jpg",
+          "label": "Mobile menu · open",
+          "caption": "Only shop filters; no About, News, FAQ or Contact.",
+          "alt": "Open mobile menu showing Beverages, Gummies, Day Time, Any Time, Night Time, Strength and Additional Benefits"
+        },
+        {
+          "file": "desktop-shop.jpg",
+          "label": "Shop · /all-products/",
+          "caption": "Column headings cut off; Chocolates still for sale (its button leads to a 404); \"LESS THEN\".",
+          "alt": "Shop page with three illustrated columns for Beverages, Gummies and Chocolates"
+        },
+        {
+          "file": "desktop-product-drink.jpg",
+          "label": "Product · desktop",
+          "caption": "Name and price below the fold; pale description text on orange.",
+          "alt": "Blood Orange Lime product page with flavor picker, can image and description panel"
+        },
+        {
+          "file": "mobile-product-drink.jpg",
+          "label": "Product · mobile",
+          "caption": "The can fills the first screen; the name, price and Add to Cart come after the flavor grid.",
+          "alt": "Blood Orange Lime product page on a phone showing the can image"
+        },
+        {
+          "file": "desktop-faq.jpg",
+          "label": "FAQ · desktop",
+          "caption": "The page name is inside a full-screen logo image; content starts below the fold.",
+          "alt": "FAQ page hero with the You Betcha Cannabis Co logo and the word FAQ over a photo"
+        },
+        {
+          "file": "mobile-post.jpg",
+          "label": "Blog post · mobile",
+          "caption": "The title appears twice: in the hero and as a body H1.",
+          "alt": "Blog post How Long Do THC Drinks Take To Kick-In on a phone with the title repeated below the hero"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "label": "Empty cart",
+          "caption": "Large hero; \"Return to shop\" is pinned bottom-left, away from the notice.",
+          "alt": "Empty cart page with a large hero and a Return to shop button at the bottom left"
+        },
+        {
+          "file": "desktop-404.jpg",
+          "label": "404 page",
+          "caption": "No \"page not found\" message or links; only the newsletter form.",
+          "alt": "404 page showing only a newsletter signup form"
+        },
+        {
+          "file": "mobile-age-gate.jpg",
+          "label": "Age gate · mobile",
+          "caption": "The same gate on a phone.",
+          "alt": "Age gate popup on a phone"
+        }
+      ],
+      "pages": [
+        {
+          "page": "Homepage",
+          "path": "/",
+          "now": "Strong brand look and Day / Night positioning, but no H1 or text value statement above the fold. 7.1 MB, 165 requests, largest paint about 10.8 seconds (lab).",
+          "fix": "Add an H1 and a one-line offer; cut page weight.",
+          "tasks": [
+            "q-5",
+            "p1-8"
+          ]
+        },
+        {
+          "page": "Shop",
+          "path": "/all-products/",
+          "now": "Three illustrated columns. The column headings are cut off at the bottom, \"Shop Chocolates\" leads to a 404, and the copy says \"LESS THEN 5G CARBS\".",
+          "fix": "Drop Chocolates, fix the cut-off headings and the typo, add an H1.",
+          "tasks": [
+            "q-10",
+            "ux-10",
+            "q-5"
+          ]
+        },
+        {
+          "page": "Category (THC Drinks)",
+          "path": "/all-products/thc-drinks/",
+          "now": "Product grid with badges and Sold Out states; no H1; about 4.5 MB.",
+          "fix": "Add an H1 and a short keyword-led intro.",
+          "tasks": [
+            "q-5",
+            "p2-13"
+          ]
+        },
+        {
+          "page": "Product",
+          "path": "/product/blood-orange-lime/",
+          "now": "The flavor picker, can art and fact tables are strong. The name and price sit below the fold on desktop and after the image and flavor grid on mobile; description text and inactive tabs are low contrast.",
+          "fix": "Move the name, price and Add to Cart up; raise the contrast.",
+          "tasks": [
+            "ux-6",
+            "q-5"
+          ]
+        },
+        {
+          "page": "Blog post",
+          "path": "/how-long-do-thc-drinks-take-to-kick-in/",
+          "now": "Hero with category, date and author. The title shows twice (hero and body H1), so the page has 2 H1s.",
+          "fix": "Keep one title and one H1.",
+          "tasks": [
+            "q-5",
+            "ux-10"
+          ]
+        },
+        {
+          "page": "FAQ and About",
+          "path": "/faq/, /about-us/",
+          "now": "Full-screen hero with the page name inside a logo image; content starts below the fold; no H1. FAQ questions aren't headings.",
+          "fix": "Shorter hero with a real H1; questions as H3s with FAQ schema.",
+          "tasks": [
+            "ux-7",
+            "q-5",
+            "p1-1"
+          ]
+        },
+        {
+          "page": "Cart (empty)",
+          "path": "/cart/",
+          "now": "Full hero for a utility page. \"Return to shop\" is pinned far from the notice, and the mini-cart's \"Start shopping\" goes to /products-old/.",
+          "fix": "Shorter hero; both buttons point at /all-products/.",
+          "tasks": [
+            "ux-7",
+            "q-1"
+          ]
+        },
+        {
+          "page": "Contact",
+          "path": "/contact-us/",
+          "now": "H1 \"Contact\"; email only. A forms-plugin script chunk fails to load (ChunkLoadError) in the browser console.",
+          "fix": "Confirm the form submits; fix the chunk.",
+          "tasks": [
+            "ux-11"
+          ]
+        },
+        {
+          "page": "404",
+          "path": "(any missing URL)",
+          "now": "No message, search or links: just the newsletter form and the footer.",
+          "fix": "Add a not-found message and helpful links.",
+          "tasks": [
+            "ux-4"
+          ]
+        },
+        {
+          "page": "Mobile menu",
+          "path": "(390px)",
+          "now": "Shop filters only (Beverages, Gummies, Day / Any / Night Time, Strength, Benefits); no About, News, FAQ or Contact.",
+          "fix": "Add the four content links.",
+          "tasks": [
+            "ux-2"
+          ]
+        }
+      ],
+      "ageGate": [
+        {
+          "check": "Shown on first visit",
+          "result": "Yes, at both viewports (Popup Maker, 21+). Escape does not close it; focus starts on \"You Betcha!\"; aria-modal is true.",
+          "fix": "",
+          "tasks": []
+        },
+        {
+          "check": "Close (×) button",
+          "result": "Clicking × hides the gate for that page without setting the age cookie, and it comes back on the next page load. Anyone can skip the question.",
+          "fix": "Remove × so the only choices are Enter and Exit.",
+          "tasks": [
+            "ux-1"
+          ]
+        },
+        {
+          "check": "\"No, Not Yet\" destination",
+          "result": "The exit URL is set to \"youbetchacannabis.com/sorry/\" with no https://, so the browser goes to /youbetchacannabis.com/sorry/ and WordPress redirects it to /sorry/.",
+          "fix": "Use /sorry/ directly, and noindex /sorry/.",
+          "tasks": [
+            "ux-1",
+            "q-3"
+          ]
+        },
+        {
+          "check": "Crest image",
+          "result": "No alt attribute.",
+          "fix": "Add alt text.",
+          "tasks": [
+            "ux-1"
+          ]
+        },
+        {
+          "check": "Styling",
+          "result": "Default gray browser buttons, which look off-brand next to the crest.",
+          "fix": "Brand button styles.",
+          "tasks": [
+            "ux-1"
+          ]
+        },
+        {
+          "check": "Verification method",
+          "result": "Self-attestation only. Whether Minnesota's online-sale rules require ID-based verification is a legal question outside this audit; it is tracked with the separate age-verification work.",
+          "fix": "",
+          "tasks": []
+        }
+      ],
+      "accessibility": {
+        "viewport": "Dec 28, fresh browser",
+        "columns": [
+          "Home · desktop",
+          "Home · mobile",
+          "Product · mobile",
+          "FAQ · mobile",
+          "Post · mobile"
+        ],
+        "rows": [
+          {
+            "check": "H1 on the page",
+            "values": [
+              "None",
+              "None",
+              "None",
+              "None",
+              "2"
+            ],
+            "future": {
+              "value": "Exactly 1",
+              "tasks": [
+                "q-5"
+              ]
+            }
+          },
+          {
+            "check": "First heading",
+            "values": [
+              "H2 \"Beverages\" (menu)",
+              "H2 \"Beverages\" (menu)",
+              "H2 \"Beverages\" (menu)",
+              "H2 \"Beverages\" (menu)",
+              "H2 \"Beverages\" (menu)"
+            ],
+            "future": {
+              "value": "The page's H1",
+              "tasks": [
+                "ux-5"
+              ]
+            }
+          },
+          {
+            "check": "Images with empty or no alt",
+            "values": [
+              "34 of 87",
+              "34 of 87",
+              "36 of 45",
+              "8 of 9",
+              "7 of 11"
+            ],
+            "future": {
+              "value": "Decorative images only",
+              "tasks": [
+                "q-9"
+              ]
+            }
+          },
+          {
+            "check": "Links or buttons with no name",
+            "values": [
+              "4 (+1 hidden)",
+              "4 (+1 hidden)",
+              "4 (+1 hidden)",
+              "4 (+1 hidden)",
+              "4 (+1 hidden)"
+            ],
+            "future": {
+              "value": "0",
+              "tasks": [
+                "q-9"
+              ]
+            }
+          },
+          {
+            "check": "Tap targets under 24px",
+            "values": [
+              "65 of 161",
+              "48 of 128",
+              "51 of 81",
+              "57 of 120",
+              "56 of 79"
+            ],
+            "future": {
+              "value": "Footer and inline links only",
+              "tasks": [
+                "ux-8"
+              ]
+            }
+          },
+          {
+            "check": "Form fields without a label",
+            "values": [
+              "1 of 6",
+              "1 of 6",
+              "1 of 3",
+              "1 of 1",
+              "1 of 1"
+            ],
+            "future": {
+              "value": "0",
+              "tasks": [
+                "ux-9"
+              ]
+            }
+          },
+          {
+            "check": "Skip link",
+            "values": [
+              "No",
+              "No",
+              "Yes",
+              "No",
+              "Yes"
+            ],
+            "future": {
+              "value": "Yes",
+              "tasks": [
+                "ux-9"
+              ]
+            }
+          },
+          {
+            "check": "Horizontal overflow",
+            "values": [
+              "No",
+              "No",
+              "No",
+              "No",
+              "No"
+            ],
+            "future": {
+              "value": "No",
+              "tasks": []
+            }
+          },
+          {
+            "check": "Page weight / requests",
+            "values": [
+              "7.1 MB / 165",
+              "6.9 MB / 153",
+              "2.7 MB / 140",
+              "2.3 MB / 127",
+              "2.3 MB / 125"
+            ],
+            "future": {
+              "value": "Home under 3 MB",
+              "tasks": [
+                "p1-8"
+              ]
+            }
+          },
+          {
+            "check": "Largest paint (lab, cold cache)",
+            "values": [
+              "10.8 s",
+              "10.4 s",
+              "Not comparable (warm cache)",
+              "Not comparable (warm cache)",
+              "Not comparable (warm cache)"
+            ],
+            "future": {
+              "value": "Under 2.5 s on mobile",
+              "tasks": [
+                "p1-8",
+                "p1-9"
+              ]
+            }
+          }
+        ],
+        "notCovered": "Color-contrast measurement (noted visually only), screen readers, keyboard-only use beyond the age gate, real devices, field Core Web Vitals, and checkout (it is paused)."
+      },
+      "fixes": [
+        {
+          "id": "ux-1",
+          "task": "ux-1",
+          "when": "First two weeks"
+        },
+        {
+          "id": "ux-2",
+          "task": "ux-2",
+          "when": "First two weeks"
+        },
+        {
+          "id": "ux-3",
+          "task": "ux-3",
+          "when": "First two weeks"
+        },
+        {
+          "id": "ux-4",
+          "task": "ux-4",
+          "when": "First two weeks"
+        },
+        {
+          "id": "ux-5",
+          "task": "ux-5",
+          "when": "First two weeks"
+        },
+        {
+          "id": "ux-6",
+          "task": "ux-6",
+          "when": "First two weeks"
+        },
+        {
+          "id": "ux-sp",
+          "task": "q-1",
+          "when": "This week"
+        },
+        {
+          "id": "ux-ch",
+          "task": "q-10",
+          "when": "This week"
+        },
+        {
+          "id": "ux-h1",
+          "task": "q-5",
+          "when": "This week"
+        },
+        {
+          "id": "ux-alt",
+          "task": "q-9",
+          "when": "This week"
+        },
+        {
+          "id": "ux-speed",
+          "task": "p1-8",
+          "when": "Month 1"
+        },
+        {
+          "id": "ux-7",
+          "task": "ux-7",
+          "when": "Months 2 to 3"
+        },
+        {
+          "id": "ux-8",
+          "task": "ux-8",
+          "when": "Months 2 to 3"
+        },
+        {
+          "id": "ux-9",
+          "task": "ux-9",
+          "when": "Months 2 to 3"
+        },
+        {
+          "id": "ux-10",
+          "task": "ux-10",
+          "when": "Months 2 to 3"
+        },
+        {
+          "id": "ux-11",
+          "task": "ux-11",
+          "when": "Months 2 to 3"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "SEO (Search Engine Optimization)",
+      "text": "Making pages easy for Google and Bing to crawl, understand and rank in classic search results."
+    },
+    {
+      "term": "GEO (Generative Engine Optimization)",
+      "text": "Making the brand and its content easy for AI search tools (ChatGPT Search, Perplexity, Google AI Overviews, Gemini) to recognize, trust and cite."
+    },
+    {
+      "term": "AEO (Answer Engine Optimization)",
+      "text": "Structuring content so a search engine or voice assistant can lift a short, direct answer from it, such as a featured snippet or a People Also Ask result."
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-28",
+      "text": "Tracker published. The live site was re-crawled (391 sitemap URLs, 68 pages opened); nearly all Nov 23 findings are still open. UI/UX audit added (11 page types, desktop and mobile), with 11 new ux- tasks plus q-10 (Shop Chocolates 404)."
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Gummy product slugs renamed to flavor names; old slugs 301."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Federal hemp limits took effect: 0.4 mg total THC per container."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "/policies/ now 301s to /privacy-policy/ (shipped with the Terms of Service checkbox at checkout)."
+    },
+    {
+      "date": "2026-11-23",
+      "text": "SEO / GEO / AEO audits of the old site (youbetchastg) and the live site, plus keyword, competitor and action-plan research."
+    },
+    {
+      "date": "2026-09-16",
+      "text": "SEO proposal: discovery audit, then technical, content and authority phases."
+    }
+  ]
+}

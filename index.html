@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>You Betcha! SEO Tracker: Audits and the Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Inter:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--green:#417360;--green-deep:#2c5243;--cream:#F6F1DF;--yellow:#FFDF4F;--orange:#F37021;--taupe:#D8C5B0;--white:#fff;--ink:#1f2d27;--olive:#5d6f63;--red:#c2553d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--green-deep);color:var(--white);font:15px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--yellow);color:var(--ink);padding:8px 12px;border-radius:8px;z-index:10}
+.skip:focus{left:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px 96px}
+header{padding:48px 0 24px}
+.eyebrow{font:12px 'DM Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--yellow)}
+h1{font:800 clamp(34px,6vw,60px)/1.02 Poppins,sans-serif;letter-spacing:-.02em;margin:10px 0}
+h1 span{color:var(--yellow)}
+.tag{font:13px 'DM Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--taupe)}
+.lede{max-width:760px;color:rgba(255,255,255,.88);font-size:16px}
+.meta{font:11px 'DM Mono',monospace;letter-spacing:.08em;color:rgba(255,255,255,.65);margin-top:14px}
+.meta a{color:var(--yellow)}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--green-deep);display:flex;gap:6px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid rgba(216,197,176,.35);margin-bottom:28px}
+nav.tabs button{font:12px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--white);border:1px solid rgba(216,197,176,.45);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:36px}
+nav.tabs button[aria-selected=true]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+section[hidden]{display:none}
+h2{font:800 clamp(22px,3vw,30px)/1.15 Poppins,sans-serif;margin:0 0 6px}
+.sub{color:rgba(255,255,255,.82);margin:0 0 20px;max-width:800px}
+.sub a:not(.chip),.callout a:not(.chip){color:var(--yellow)}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g3,.g4{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--white);color:var(--ink);border-radius:18px;border:1px solid rgba(44,82,67,.12);box-shadow:0 24px 50px -28px rgba(0,0,0,.55);overflow:hidden}
+.card-h{gap:12px;background:var(--green);color:var(--cream);padding:12px 18px;border-bottom:3px solid var(--yellow);display:flex;justify-content:space-between;align-items:center;font:11px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+.card-b{padding:18px}
+.score{display:flex;gap:18px;align-items:flex-start}
+.score div{flex:1}
+.score .n{font:800 32px/1 Poppins,sans-serif}
+.score .l{font:10px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--olive);margin-top:4px}
+.bar{height:8px;background:#e3e6e4;border-radius:999px;overflow:hidden;margin-top:12px;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--green);border-radius:999px}
+.bar b{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--orange)}
+.kpi .n{font:800 38px/1 Poppins,sans-serif;color:var(--green)}
+.kpi .l{font:10.5px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--olive);margin-top:6px}
+.badge{display:inline-block;border-radius:999px;padding:3px 9px;font:10.5px 'DM Mono',monospace;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.s-good,.s-done,.s-fixed{background:#d9ecb1;color:#24411a}
+.s-doing{background:var(--yellow);color:var(--ink)}
+.s-warn{background:#f6e0b8;color:#6b4a12}
+.s-bad,.s-blocked{background:#f3cfc5;color:#7a2a17}
+.s-todo{background:#e7eae8;color:#4c5a51}
+.s-client{background:#e4dcf0;color:#46306b}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font:10.5px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--olive);padding:10px 12px;border-bottom:1px solid rgba(44,82,67,.18);background:#f3f1ea;position:sticky;top:0}
+td{padding:10px 12px;border-bottom:1px solid rgba(44,82,67,.08);vertical-align:top}
+td.mono,.mono{font:12px 'DM Mono',monospace}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.note{color:#4c5a51;font-size:12.5px}
+.scroll{max-height:660px;overflow:auto}
+.xscroll{overflow-x:auto}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.controls input,.controls select{font:13px Inter,sans-serif;padding:8px 10px;border-radius:8px;border:1px solid rgba(216,197,176,.55);background:#22443a;color:var(--white);min-height:38px}
+.phase{margin-bottom:22px}
+.phase .card-h{font-size:12px}
+.prog{display:flex;align-items:center;gap:10px;min-width:200px}
+.prog .bar{flex:1;margin:0;background:rgba(255,255,255,.25)}
+.prog .bar i{background:var(--yellow)}
+.goal{color:#36473d;margin:0 0 12px}
+.grp h4{font:11px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#8a6a3f;padding-bottom:6px;border-bottom:1px solid rgba(170,136,91,.4);margin:16px 0 4px}
+.task{display:grid;grid-template-columns:104px 1fr auto;gap:12px;padding:9px 0;border-bottom:1px solid rgba(44,82,67,.07);align-items:start;scroll-margin-top:90px}
+.task .who{font:11px 'DM Mono',monospace;color:var(--olive);white-space:nowrap;text-align:right}
+.task.done .txt{color:#5a6a60}
+.task .id{font:10.5px 'DM Mono',monospace;color:var(--olive);margin-right:6px}
+.task.flash{background:#fdf6cf;border-radius:8px;transition:background .6s}
+@media(max-width:640px){nav.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}nav.tabs button{flex:none}.task{grid-template-columns:1fr}.task .who{white-space:normal;text-align:left}}
+.callout{background:#22443a;border:1px solid var(--taupe);border-left:5px solid var(--yellow);border-radius:14px;padding:18px 20px;margin:0 0 22px}
+.callout .t{font:11px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:6px}
+.callout strong{color:var(--cream)}
+.callout ol{margin:6px 0 0;padding-left:20px}.callout li{margin:4px 0}
+.log li{margin:0 0 8px}
+.log .d{font:12px 'DM Mono',monospace;color:var(--yellow);margin-right:8px}
+.legend{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.s-a-good{background:#d9ecb1;color:#24411a}
+.s-a-attention{background:#f6e0b8;color:#6b4a12}
+.s-a-critical{background:#f3cfc5;color:#7a2a17}
+.s-a-missing{background:var(--white);color:#7a2a17;border:1px dashed #c2553d;padding:2px 8px}
+.audit table{min-width:960px}
+.audit td{width:28%}.audit td:first-child{width:16%}
+.audit .f{display:block;margin-top:5px;color:#36473d}
+.audit .now{background:#fbf8ee}
+.audit .none{color:#8e918f}
+.audit .fut{background:#eef3fb}
+.dims td{width:33%}.dims td:first-child{width:12%}.dims td:last-child{width:22%}
+.total{font:800 42px/1 Poppins,sans-serif;color:var(--green)}
+.total small{font-size:18px;color:var(--olive)}
+.uix table{min-width:860px}
+.uix td{width:auto}.uix td:first-child{width:18%}
+.uix .tot td{font-weight:600;background:#f3f1ea}
+.fixes a{color:var(--green);font-weight:500}
+a.chip{text-decoration:none;margin:4px 4px 0 0;cursor:pointer;text-transform:none;letter-spacing:.02em}
+a.chip:hover{outline:1px solid var(--green)}
+.chips{display:block;margin-top:6px}
+.prog-note{display:block;margin-top:4px;font:10.5px 'DM Mono',monospace;letter-spacing:.06em;color:var(--olive)}
+.prog-note.ok{color:#2f6b1f;font-weight:500}
+.est{font:10px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#8a6a3f}
+.s-tag{background:#efe7d6;color:#6b5330;margin-left:6px;text-transform:none;letter-spacing:0}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.shots figure{margin:0;background:var(--white);border-radius:14px;overflow:hidden;color:var(--ink)}
+.shots img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;border-bottom:1px solid #e6e2d6}
+.shots figcaption{padding:10px 12px;font-size:12.5px;color:#36473d}
+.shots figcaption b{display:block;font:10.5px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--olive);margin-bottom:2px}
+.pill-row{display:flex;gap:6px;flex-wrap:wrap}
+.strength td:first-child{width:24%;font-weight:600}
+footer{margin-top:48px;font:11px 'DM Mono',monospace;color:rgba(255,255,255,.6);letter-spacing:.06em}
+footer dl{margin:12px 0 0;max-width:820px}footer dt{color:var(--yellow);margin-top:8px}footer dd{margin:2px 0 0;font:12px Inter,sans-serif;letter-spacing:0;color:rgba(255,255,255,.75)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header>
+  <div class="eyebrow">You Betcha! Cannabis Co · youbetchacannabis.com</div>
+  <h1>SEO <span>tracker</span></h1>
+  <div class="tag">Old site vs new site · SEO / GEO / AEO audit · UI/UX audit · Plan</div>
+  <p class="lede">Where the live site stands, what the Nov 23 audits found, what a Dec 28 re-check shows, and how far the plan has come. Everything on this page comes from <code>data.json</code>; change a status there and the page updates.</p>
+  <div class="meta" id="meta"></div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+  <button role="tab" data-tab="compare">Old vs new site</button>
+  <button role="tab" data-tab="seo-audit">SEO audit</button>
+  <button role="tab" data-tab="uiux-audit">UI/UX audit</button>
+  <button role="tab" data-tab="keywords">Keywords &amp; competitors</button>
+  <button role="tab" data-tab="pages">Pages</button>
+  <button role="tab" data-tab="plan">Plan</button>
+  <button role="tab" data-tab="content">Content</button>
+  <button role="tab" data-tab="log">Changelog</button>
+</nav>
+
+<main id="main">
+<section id="overview" role="tabpanel"></section>
+<section id="compare" role="tabpanel" hidden></section>
+<section id="seo-audit" role="tabpanel" hidden></section>
+<section id="uiux-audit" role="tabpanel" hidden></section>
+<section id="keywords" role="tabpanel" hidden></section>
+<section id="pages" role="tabpanel" hidden></section>
+<section id="plan" role="tabpanel" hidden></section>
+<section id="content" role="tabpanel" hidden></section>
+<section id="log" role="tabpanel" hidden></section>
+</main>
+
+<footer id="foot"></footer>
+</div>
+
+<script>
+const LABEL={"a-good":"Good","a-attention":"Needs attention","a-critical":"Critical","a-missing":"Missing",done:"Done",doing:"In progress",todo:"Not started",blocked:"Blocked",client:"Waiting on client",good:"Better on new site",fixed:"Fixed since Nov 23",warn:"Needs work",bad:"Still an issue"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const badge=s=>`<span class="badge s-${s}">${LABEL[s]||s}</span>`;
+const fmtDate=d=>d?new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}):"";
+const pct=(a,b)=>b?Math.round(a/b*100):0;
+let TASKS={};
+const chips=ids=>(ids||[]).length?`<span class="chips">${ids.map(id=>{const t=TASKS[id];return `<a class="badge chip s-${t?t.status:"todo"}" href="#task-${esc(id)}" title="${esc(t?t.text+" ("+(LABEL[t.status]||t.status)+")":"Not in the plan")}">${esc(id)}</a>`;}).join("")}</span>`:"";
+const progress=ids=>{if(!(ids||[]).length) return "";const n=ids.filter(id=>TASKS[id]?.status==="done").length;
+  return n===ids.length?`<span class="prog-note ok">Reached: all ${ids.length} linked task${ids.length>1?"s":""} done</span>`:`<span class="prog-note">${n} of ${ids.length} linked task${ids.length>1?"s":""} done</span>`;};
+const taskStatus=id=>TASKS[id]?badge(TASKS[id].status):"";
+
+function tasksOf(d){return d.plan.flatMap(p=>p.groups.flatMap(g=>g.tasks));}
+function counts(list){const c={done:0,doing:0,todo:0,blocked:0,client:0};list.forEach(t=>c[t.status]=(c[t.status]||0)+1);return c;}
+
+function renderOverview(d){
+  const all=tasksOf(d), c=counts(all);
+  const quick=d.plan[0].groups.flatMap(g=>g.tasks), qc=counts(quick);
+  const red=d.redirects.filter(r=>r.confirmed301).length;
+  const gaps=d.contentGaps.filter(g=>TASKS[g.task]?.status==="done").length;
+  const card=s=>`<div class="card"><div class="card-h"><span>${esc(s.dim)}</span><span>${s.target!=null?`target ${s.target}/10`:"out of 10"}</span></div><div class="card-b">
+      <div class="score">${s.old!=null?`<div><div class="n" style="color:#9aa39d">${s.old}</div><div class="l">Old site</div></div>`:""}<div><div class="n">${s.now}</div><div class="l">Live now</div></div>${s.target!=null?`<div><div class="n" style="color:var(--olive)">${s.target}</div><div class="l">Target</div></div>`:""}</div>
+      <div class="bar" title="Live now${s.target!=null?" vs target":""}"><i style="width:${s.now*10}%"></i>${s.target!=null?`<b style="left:${s.target*10}%"></b>`:""}</div>
+      ${s.note?`<p class="note" style="margin:10px 0 0">${esc(s.note)}</p>`:""}
+    </div></div>`;
+  return `
+  <h2>Overview</h2><p class="sub">${esc(d.overview.intro)}</p>
+  <div class="grid g4" style="margin-bottom:16px">${d.scores.map(card).join("")}</div>
+  <div class="grid g4" style="margin-bottom:24px">
+    <div class="card"><div class="card-b kpi"><div class="n">${pct(c.done,all.length)}%</div><div class="l">Plan tasks done (${c.done} of ${all.length})</div></div></div>
+    <div class="card"><div class="card-b kpi"><div class="n">${qc.done} / ${quick.length}</div><div class="l">Quick wins done</div></div></div>
+    <div class="card"><div class="card-b kpi"><div class="n">${red} / ${d.redirects.length}</div><div class="l">Old URLs redirected (301 confirmed)</div></div></div>
+    <div class="card"><div class="card-b kpi"><div class="n">${gaps} / ${d.contentGaps.length}</div><div class="l">Content gaps filled</div></div></div>
+  </div>
+  <div class="callout"><div class="t">Top priorities</div><ol>
+    ${d.overview.priorities.map(p=>`<li><strong>${esc(p.title)}</strong> ${esc(p.text)} ${chips(p.tasks)}</li>`).join("")}</ol></div>
+  <div class="callout"><div class="t">Context</div>
+    ${d.overview.context.map(x=>`<div style="margin:6px 0">${esc(x)}</div>`).join("")}</div>
+  <div class="callout"><div class="t">Still open on the live site (Dec 28 re-check)</div>
+    ${d.comparison.filter(x=>x.status==="bad").map(i=>`<div style="margin:5px 0">${badge(i.status)} <strong>${esc(i.signal)}</strong>: ${esc(i.now)}</div>`).join("")}
+  </div>`;
+}
+
+function renderCompare(d){
+  return `<h2>Old site vs new site</h2><p class="sub">The old site (${esc(new URL(d.meta.old).host)}) as audited on ${fmtDate(d.meta.auditDate)}, the new site on the same day, and the new site at the last crawl (${fmtDate(d.meta.lastCrawl)}). The old site now answers with a Cloudflare 403, so its column is a frozen snapshot. The "Now" column of the crawl-derived rows is rewritten by <code>npm run crawl</code>.</p>
+  <div class="legend">${["good","fixed","warn","bad"].map(badge).join("")}</div>
+  <div class="card"><div class="scroll xscroll"><table style="min-width:900px">
+  <thead><tr><th>Signal</th><th>Old site · ${fmtDate(d.meta.auditDate)}</th><th>New site · ${fmtDate(d.meta.auditDate)}</th><th>New site · now</th><th>Status</th></tr></thead>
+  <tbody>${d.comparison.map(r=>`<tr><td><strong>${esc(r.signal)}</strong>${r.note?`<div class="note">${esc(r.note)}</div>`:""}</td><td>${esc(r.old)}</td><td>${esc(r.nov)}</td><td>${esc(r.now)}</td><td>${badge(r.status)}</td></tr>`).join("")}</tbody></table></div></div>
+  <h2 style="margin-top:32px">Old URLs to redirect</h2><p class="sub">Public old-site URLs that 404 (or redirect to the wrong place) on the live domain, with the suggested 301 target. <code>confirmed301</code> flips to true when the crawl sees a 301 to the target. ${chips(["q-2"])}</p>
+  <div class="card"><div class="xscroll"><table style="min-width:640px"><thead><tr><th>Old URL</th><th>Suggested target</th><th>Live result (last crawl)</th><th>301 confirmed</th></tr></thead>
+  <tbody>${d.redirects.map(r=>`<tr><td class="mono">${esc(r.from)}</td><td class="mono">${esc(r.to)}</td><td class="mono">${esc(r.now||"")}</td><td>${badge(r.confirmed301?"done":"todo")}</td></tr>`).join("")}</tbody></table></div></div>
+  <h2 style="margin-top:32px">Pages that should not be public</h2><p class="sub">Design, test, error and thank-you pages the sitemap still lists. Target: unpublished or noindex, and out of the sitemap. ${chips(["q-3"])}</p>
+  <div class="card"><table><thead><tr><th>URL</th><th>Live result (last crawl)</th><th>Note</th></tr></thead>
+  <tbody>${Object.entries(d.checks?.status||{}).map(([p,s])=>`<tr><td class="mono">${esc(p)}</td><td class="mono">${esc(s)}</td><td class="note">${esc(d.checkNotes?.[p]||"")}</td></tr>`).join("")}</tbody></table></div>`;
+}
+
+function renderSeoAudit(a,d){
+  const S=a.sites, dims=Object.keys(S.live.scores), sum=o=>Object.values(o).reduce((x,y)=>x+y,0);
+  const cell=(c,cls="")=>`<td class="${cls}">${c&&c.s?badge("a-"+c.s):""}<span class="f${c&&c.t?"":" none"}">${c&&c.t?esc(c.t):""}</span></td>`;
+  const site=k=>`<div class="card"><div class="card-h"><span>${esc(S[k].label)}</span><span>${esc(S[k].pages)}</span></div><div class="card-b">
+    <div class="score"><div><div class="total">${sum(S[k].scores)}<small>/30</small></div><div class="l">Combined</div></div>${dims.map(x=>`<div><div class="n">${S[k].scores[x]}</div><div class="l">${x}</div></div>`).join("")}</div>
+    ${S[k].scoreNote?`<p class="prog-note" style="margin-top:10px;letter-spacing:.02em">${esc(S[k].scoreNote)}</p>`:""}
+    <p class="note" style="margin:14px 0 0">${esc(S[k].summary)}</p></div></div>`;
+  const open=r=>!!(r.live&&r.live.s&&r.live.s!=="good");
+  const left=r=>!!(r.future&&r.future.tasks.some(id=>TASKS[id]?.status!=="done"));
+  const fcell=f=>`<td class="fut">${f&&f.s?badge("a-"+f.s):""}<span class="f">${f?esc(f.t):""}</span>${f?chips(f.tasks)+progress(f.tasks):""}</td>`;
+  const tgt=Object.fromEntries((d.scores||[]).filter(x=>x.target!=null).map(x=>[x.dim,x.target]));
+  const planCard=`<div class="card"><div class="card-h"><span>Live site after the plan</span><span>targets</span></div><div class="card-b">
+    <div class="score"><div><div class="total">${dims.reduce((n,x)=>n+(tgt[x]??0),0)}<small>/30</small></div><div class="l">Combined</div></div>${dims.map(x=>`<div><div class="n">${tgt[x]??""}</div><div class="l">${x}</div></div>`).join("")}</div>
+    <p class="note" style="margin:14px 0 0">${esc(a.targetNote)}</p></div></div>`;
+  return `<h2>${esc(a.title)}</h2><p class="sub">${fmtDate(a.date)} audit of both sites, re-checked on the live site ${fmtDate(a.recheck)}. ${esc(a.method)} "After the plan" is where the live site should end up once the linked plan tasks are done; click a task to open it in the Plan.</p>
+  <div class="grid g3" style="margin-bottom:16px">${site("old")}${site("live")}${planCard}</div>
+  <div class="card audit dims" style="margin-bottom:24px"><div class="xscroll"><table><thead><tr><th>Dimension</th><th>Old site</th><th>Live site</th><th>After the plan</th></tr></thead><tbody>
+  ${a.dimensions.map(x=>`<tr><td><strong>${x.dim}</strong></td><td><strong>${S.old.scores[x.dim]}/10</strong><span class="f">${esc(x.old)}</span></td><td><strong>${S.live.scores[x.dim]}/10</strong><span class="f">${esc(x.live)}</span></td><td class="fut"><strong>${tgt[x.dim]??""}/10</strong><span class="f">${esc(x.future||"")}</span></td></tr>`).join("")}</tbody></table></div></div>
+  <div class="controls"><select id="af" aria-label="Show signals"><option value="">All ${a.sections.reduce((n,s)=>n+s.rows.length,0)} signals</option><option value="open">Still open on the live site</option><option value="left">Plan work left</option></select></div>
+  <div class="legend">${["a-good","a-attention","a-critical","a-missing"].map(badge).join("")}</div>
+  <div id="arows">${a.sections.map((sec,i)=>`<div class="card audit" data-sec="${i}" style="margin-bottom:18px"><div class="card-h"><span>${esc(sec.title)}</span><span></span></div><div class="xscroll"><table>
+    <thead><tr><th>Signal</th><th>Old site · ${fmtDate(a.date)}</th><th>Live site · ${fmtDate(a.recheck)}</th><th>After the plan</th></tr></thead><tbody>
+    ${sec.rows.map(r=>`<tr data-open="${open(r)}" data-left="${left(r)}"><td><strong>${esc(r.signal)}</strong></td>${cell(r.old)}${cell(r.live,"now")}${fcell(r.future)}</tr>`).join("")}
+    </tbody></table></div></div>`).join("")}</div>
+  <div class="grid g2" style="margin-top:24px">
+    <div class="card strength"><div class="card-h"><span>What's working well</span><span></span></div><table><tbody>${a.strengths.map(s=>`<tr><td>${esc(s.s)}</td><td class="note">${esc(s.e)}</td></tr>`).join("")}</tbody></table></div>
+    <div class="card"><div class="card-h"><span>Not assessed</span><span></span></div><div class="card-b"><ul style="margin:0;padding-left:18px">${a.notAssessed.map(x=>`<li class="note" style="margin:0 0 6px">${esc(x)}</li>`).join("")}</ul></div></div>
+  </div>`;
+}
+
+function renderUxAudit(a){
+  const fixes=a.fixes.map(f=>{const t=TASKS[f.task];
+    return `<tr><td class="mono">${esc(f.id)}</td><td>${esc(f.when)}</td><td>${t?`<a href="#task-${esc(t.id)}">${esc(t.text)}</a>${t.id!==f.id?`<div class="note">Tracked as ${esc(t.id)} from the SEO audit</div>`:""}`:`<span class="note">Task ${esc(f.task)} not found in the plan</span>`}</td><td>${t?badge(t.status):""}</td></tr>`;}).join("");
+  const done=a.fixes.filter(f=>TASKS[f.task]?.status==="done").length;
+  return `<h2>${esc(a.title)}</h2><p class="sub">${fmtDate(a.date)} · ${esc(a.method)} The old site could not be reviewed (it now returns a Cloudflare 403), so this audit scores the live site only. "After the plan" scores are estimates of where each area lands once its linked tasks are done; the overall is their average.</p>
+  <div class="card" style="margin-bottom:16px"><div class="card-h"><span>UI/UX audit · ${fmtDate(a.date)}</span><span>out of 10</span></div><div class="card-b">
+    <div class="score" style="max-width:520px"><div><div class="total">${a.overall.now}<small>/10</small></div><div class="l">Live site now</div></div><div><div class="total" style="color:var(--olive)">${a.overall.future}<small>/10</small></div><div class="l">After the plan <span class="est">estimate</span></div></div></div>
+    <p class="note" style="margin:14px 0 0;max-width:900px">${esc(a.summary)}</p></div></div>
+  <div class="card audit uix" style="margin-bottom:24px"><div class="card-h"><span>Scorecard</span><span>${a.scores.length} areas</span></div><div class="xscroll"><table>
+    <thead><tr><th>Area</th><th class="num">Now</th><th>What we saw</th><th class="num">After the plan</th><th>Plan tasks</th></tr></thead><tbody>
+    ${a.scores.map(x=>`<tr><td><strong>${esc(x.area)}</strong></td><td class="num">${x.now}</td><td class="note">${esc(x.note)}</td><td class="num fut">${x.future??""}</td><td class="fut">${(x.tasks||[]).length?chips(x.tasks)+progress(x.tasks):`<span class="note">No change planned</span>`}</td></tr>`).join("")}
+    <tr class="tot"><td>Overall</td><td class="num">${a.overall.now}</td><td></td><td class="num fut">${a.overall.future}</td><td class="fut"><span class="note">Average of the areas</span></td></tr>
+    </tbody></table></div></div>
+  <h2 style="font-size:22px">Screenshots</h2><p class="sub">Above the fold at 1280×800 (desktop) and 390×844 (mobile), first visit unless noted. Click to open full size.</p>
+  <div class="shots" style="margin-bottom:28px">${a.shots.map(s=>`<figure><a href="img/${esc(s.file)}" target="_blank" rel="noopener"><img src="img/${esc(s.file)}" alt="${esc(s.alt)}" loading="lazy"></a><figcaption><b>${esc(s.label)}</b>${esc(s.caption)}</figcaption></figure>`).join("")}</div>
+  <div class="card audit uix" style="margin-bottom:24px"><div class="card-h"><span>Page by page</span><span>${a.pages.length} page types</span></div><div class="xscroll"><table>
+    <thead><tr><th>Page</th><th>Live site now</th><th>Fix, in the plan</th></tr></thead><tbody>
+    ${a.pages.map(x=>`<tr><td><strong>${esc(x.page)}</strong><div class="mono note">${esc(x.path||"")}</div></td><td>${esc(x.now)}</td><td class="fut">${esc(x.fix)}${x.tasks&&x.tasks.length?chips(x.tasks)+progress(x.tasks):""}</td></tr>`).join("")}
+    </tbody></table></div></div>
+  <div class="card audit uix" style="margin-bottom:24px"><div class="card-h"><span>Age gate</span><span>first visit, both viewports</span></div><div class="xscroll"><table>
+    <thead><tr><th>Check</th><th>Result</th><th>Fix, in the plan</th></tr></thead><tbody>
+    ${a.ageGate.map(x=>`<tr><td><strong>${esc(x.check)}</strong></td><td>${esc(x.result)}</td><td class="fut">${esc(x.fix||"")}${chips(x.tasks)}</td></tr>`).join("")}
+    </tbody></table></div></div>
+  <div class="card audit uix" style="margin-bottom:24px"><div class="card-h"><span>Accessibility and performance checks</span><span>${esc(a.accessibility.viewport)}</span></div><div class="xscroll"><table>
+    <thead><tr><th>Check</th>${a.accessibility.columns.map(c=>`<th>${esc(c)}</th>`).join("")}<th>After the plan</th></tr></thead><tbody>
+    ${a.accessibility.rows.map(r=>`<tr><td><strong>${esc(r.check)}</strong></td>${r.values.map(v=>`<td>${esc(v)}</td>`).join("")}<td class="fut">${esc(r.future?.value??"")}${chips(r.future?.tasks)}</td></tr>`).join("")}
+    </tbody></table></div><div class="card-b note" style="padding-top:10px">Not covered: ${esc(a.accessibility.notCovered)}</div></div>
+  <div class="card audit uix fixes"><div class="card-h"><span>Fixes, tracked in the plan</span><span>${done} of ${a.fixes.length} done</span></div><div class="xscroll"><table>
+    <thead><tr><th>Fix</th><th>When</th><th>Plan task</th><th>Status</th></tr></thead><tbody>${fixes}</tbody></table></div></div>`;
+}
+function filterAudits(){
+  const v=document.getElementById("af").value;
+  document.querySelectorAll("#arows .card").forEach(card=>{let shown=0;
+    card.querySelectorAll("tbody tr").forEach(tr=>{const ok=!v||tr.dataset[v]==="true";tr.hidden=!ok;shown+=ok;});
+    card.hidden=!shown;});
+}
+
+function renderKeywords(d){
+  const k=d.keywords, c=d.competitors;
+  return `<h2>Keyword opportunities</h2><p class="sub">${esc(k.intro)}</p>
+  <div class="card" style="margin-bottom:28px"><div class="scroll xscroll"><table style="min-width:980px"><thead><tr><th>Keyword</th><th>Est. difficulty</th><th>Opportunity</th><th>Covered today by</th><th>Intent</th><th>Recommended content</th><th>Task</th></tr></thead>
+  <tbody>${k.rows.map(r=>`<tr><td><strong>${esc(r.kw)}</strong></td><td>${esc(r.difficulty)}</td><td><span class="badge s-${r.opportunity==="High"?"good":r.opportunity==="Medium"?"warn":"todo"}">${esc(r.opportunity)}</span></td><td class="note">${esc(r.coverage)}</td><td>${esc(r.intent)}</td><td>${esc(r.action)}</td><td>${chips(r.tasks)}</td></tr>`).join("")}</tbody></table></div></div>
+  <h2>Competitors</h2><p class="sub">${esc(c.intro)}</p>
+  <div class="card"><div class="xscroll"><table style="min-width:760px"><thead><tr><th>Dimension</th>${c.columns.map(x=>`<th>${esc(x)}</th>`).join("")}<th>Leader</th></tr></thead>
+  <tbody>${c.rows.map(r=>`<tr><td><strong>${esc(r.dim)}</strong></td>${r.values.map(v=>`<td>${esc(v)}</td>`).join("")}<td>${esc(r.winner)}</td></tr>`).join("")}</tbody></table></div><div class="card-b note">${esc(c.note)}</div></div>`;
+}
+
+function renderPages(d){
+  const types=[...new Set(d.pages.map(p=>p.type))];
+  const sc=d.sitemapCounts||{};
+  return `<h2>Pages</h2><p class="sub">Every URL in the live sitemap except the tag and category archives (${["post_tag","product_cat","product_tag","commission_cat"].map(k=>`${sc[k]??0} ${k.replace("_"," ")}`).join(", ")}; a sample of each was crawled). Words are visible text in the main content area. Last crawl ${fmtDate(d.meta.lastCrawl)}.</p>
+  <div class="controls"><input id="pq" placeholder="Filter by URL" aria-label="Filter pages"><select id="pt" aria-label="Page type"><option value="">All types</option>${types.map(t=>`<option>${esc(t)}</option>`).join("")}</select>
+  <select id="ps" aria-label="Problem"><option value="">All pages</option><option value="noh1">No H1</option><option value="multih1">2+ H1s</option><option value="err">Not 200</option><option value="note">Has a note</option></select></div>
+  <div class="card"><div class="scroll xscroll"><table style="min-width:760px"><thead><tr><th>URL</th><th>Type</th><th class="num">Status</th><th class="num">Words</th><th class="num">H1s</th><th class="num">Images w/o alt</th><th>Note</th></tr></thead><tbody id="pbody"></tbody></table></div></div>`;
+}
+function fillPages(d){
+  const q=document.getElementById("pq").value.toLowerCase(), t=document.getElementById("pt").value, s=document.getElementById("ps").value;
+  const rows=d.pages.filter(p=>(!q||p.path.includes(q))&&(!t||p.type===t)&&(!s||(s==="noh1"&&p.h1===0)||(s==="multih1"&&p.h1>1)||(s==="err"&&p.status!==200)||(s==="note"&&p.note)));
+  document.getElementById("pbody").innerHTML=rows.map(p=>`<tr><td class="mono"><a href="${d.meta.live}${p.path}" target="_blank" rel="noopener">${esc(p.path)}</a></td><td>${esc(p.type)}</td><td class="num">${p.status===200?p.status:`<span class="badge s-bad">${esc(p.status??"timeout")}</span>`}</td><td class="num">${p.words??""}</td><td class="num">${p.h1===0||p.h1>1?`<span class="badge s-warn">${p.h1}</span>`:p.h1??""}</td><td class="num">${p.missingAlt??""}</td><td class="note">${esc(p.note||"")}</td></tr>`).join("");
+}
+
+function renderPlan(d){
+  return `<h2>The plan</h2><p class="sub">${esc(d.planIntro)} Statuses: ${["done","doing","todo","client","blocked"].map(badge).join(" ")}</p>
+  ${d.plan.map(p=>{const ts=p.groups.flatMap(g=>g.tasks), c=counts(ts);
+   return `<div class="card phase"><div class="card-h"><span>${esc(p.title)}</span><span class="prog"><span>${c.done}/${ts.length}</span><span class="bar"><i style="width:${pct(c.done,ts.length)}%"></i></span></span></div><div class="card-b">
+   <p class="goal">${esc(p.goal)}</p>
+   ${p.groups.map(g=>`<div class="grp"><h4>${esc(g.name)}</h4>${g.tasks.map(t=>`<div class="task ${t.status}" id="task-${esc(t.id)}"><div>${badge(t.status)}</div><div class="txt"><span class="id">${esc(t.id)}</span>${esc(t.text)}${(t.tags||[]).map(x=>`<span class="badge s-tag">${esc(x)}</span>`).join("")}${t.note?`<div class="note">${esc(t.note)}</div>`:""}</div><div class="who">${esc([t.effort,t.impact&&("impact "+t.impact.toLowerCase())].filter(Boolean).join(" · "))}${t.owner?`<br>${esc(t.owner)}`:""}</div></div>`).join("")}</div>`).join("")}
+   </div></div>`}).join("")}
+  <div class="card" style="margin-top:8px"><div class="card-h"><span>Client input needed: shipping and return policy markup</span><span>${chips(["p1-6"]).replace('class="chips"','')}</span></div><div class="card-b"><p class="goal">${esc(d.clientInput.intro)}</p></div>
+  <table><thead><tr><th>Field group</th><th>What we need from North Star Hemp</th></tr></thead><tbody>${d.clientInput.rows.map(r=>`<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table></div>
+  <div class="card" style="margin-top:22px"><div class="card-h"><span>KPIs and reporting</span><span></span></div><div class="card-b"><ul style="margin:0;padding-left:18px">${d.kpis.map(x=>`<li style="margin:0 0 6px">${esc(x)}</li>`).join("")}</ul></div></div>`;
+}
+
+function renderContent(d){
+  return `<h2>Content gaps</h2><p class="sub">${esc(d.contentIntro)}</p>
+  <div class="card"><div class="xscroll"><table style="min-width:900px"><thead><tr><th>Topic</th><th>Why it matters</th><th>Format</th><th>Priority</th><th>Effort</th><th>Status</th></tr></thead>
+  <tbody>${d.contentGaps.map(g=>`<tr><td><strong>${esc(g.topic)}</strong>${chips([g.task])}</td><td class="note">${esc(g.why)}</td><td>${esc(g.format)}</td><td>${esc(g.priority)}</td><td>${esc(g.effort)}</td><td>${taskStatus(g.task)}</td></tr>`).join("")}</tbody></table></div></div>`;
+}
+
+function renderLog(d){
+  return `<h2>Changelog</h2><p class="sub">Add a line to <code>changelog</code> in data.json each time something ships.</p>
+  <ul class="log">${d.changelog.map(e=>`<li><span class="d">${fmtDate(e.date)}</span>${esc(e.text)}</li>`).join("")}</ul>`;
+}
+
+function tabs(){
+  document.querySelectorAll("nav.tabs button").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll("nav.tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));
+    document.querySelectorAll("main section").forEach(s=>s.hidden=s.id!==b.dataset.tab);
+    history.replaceState(null,"","#"+b.dataset.tab);
+  }));
+  const ALIAS={audits:"seo-audit",seo:"seo-audit",uiux:"uiux-audit",competitors:"keywords"};
+  const go=()=>{let h=location.hash.slice(1); h=ALIAS[h]||h;
+    if(h.startsWith("task-")){const el=document.getElementById(h); if(!el) return;
+      document.querySelector('nav.tabs button[data-tab="plan"]').click();
+      el.scrollIntoView({block:"center"}); el.classList.add("flash"); setTimeout(()=>el.classList.remove("flash"),2000); return;}
+    const b=document.querySelector(`nav.tabs button[data-tab="${h}"]`); if(b){b.click(); window.scrollTo(0,0);}};
+  window.addEventListener("hashchange",go); go();
+}
+
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  TASKS=Object.fromEntries(tasksOf(d).map(t=>[t.id,t]));
+  const seo=d.audits.find(a=>a.kind==="seo"), ux=d.audits.find(a=>a.kind==="uiux");
+  document.getElementById("meta").innerHTML=`Audit ${fmtDate(d.meta.auditDate)} · Last crawl ${fmtDate(d.meta.lastCrawl)} · Updated ${fmtDate(d.meta.lastUpdated)} · <a href="${d.meta.live}">live site</a> · Prepared by ${esc(d.meta.preparedBy)} for ${esc(d.meta.client)}`;
+  const set=(id,html)=>document.getElementById(id).innerHTML=html;
+  set("overview",renderOverview(d)); set("compare",renderCompare(d));
+  set("seo-audit",seo?renderSeoAudit(seo,d):"<p>No SEO audit in data.json.</p>");
+  set("uiux-audit",ux?renderUxAudit(ux):"<p>No UI/UX audit in data.json.</p>");
+  set("keywords",renderKeywords(d)); set("pages",renderPages(d)); set("plan",renderPlan(d)); set("content",renderContent(d)); set("log",renderLog(d));
+  set("foot",`Not indexed by search engines (robots noindex). Update <code>data.json</code> to change anything on this page.<dl>${(d.glossary||[]).map(g=>`<dt>${esc(g.term)}</dt><dd>${esc(g.text)}</dd>`).join("")}</dl>`);
+  ["pq","pt","ps"].forEach(id=>document.getElementById(id).addEventListener("input",()=>fillPages(d)));
+  document.getElementById("af")?.addEventListener("input",filterAudits);
+  fillPages(d); tabs();
+}).catch(e=>{document.getElementById("overview").innerHTML=`<p>Could not load data.json: ${esc(e.message)}</p>`});
+</script>
+</body>
+</html>
