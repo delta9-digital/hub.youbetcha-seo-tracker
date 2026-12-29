@@ -8,8 +8,8 @@
 // redirects[].confirmed301 / redirects[].now, and the `now` text of the comparison rows in
 // COMPARISON_ROWS. Everything else (scores, audits, plan, content, statuses, notes) is left alone.
 //
-// The old site (youbetchastg.wpenginepowered.com) is no longer reachable (Cloudflare 403 since
-// December 2026), so its column is a frozen Nov 23, 2026 snapshot and is never crawled.
+// The old site (youbetchastg.wpenginepowered.com) answered 403 in early Dec 2026 but was reachable
+// again on Dec 28; `node scripts/crawl.mjs --old` crawls it into crawls/old-YYYY-MM-DD.json.
 //
 // Read-only: GET requests only, one at a time. Analytics/ads requests are blocked in the
 // browser so the crawl doesn't show up as traffic in the client's analytics.
@@ -35,6 +35,9 @@ const args = process.argv.slice(2);
 const LIMIT = args.includes("--limit") ? Number(args[args.indexOf("--limit") + 1]) : 0;
 const DRY = LIMIT > 0 || args.includes("--dry-run");
 const FROM = args.includes("--from") ? args[args.indexOf("--from") + 1] : null;
+// --old: crawl the old site (meta.old) instead, save crawls/old-YYYY-MM-DD.json, print it beside
+// the latest live crawl, and leave data.json alone.
+const OLD = args.includes("--old");
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let crawlDate = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
@@ -273,6 +276,38 @@ function guessType(p, sitemap) {
 // ---------- Main ----------
 const raw = await readFile(DATA, "utf8");
 const data = JSON.parse(raw);
+if (OLD) {
+  const base = data.meta.old.replace(/\/+$/, "");
+  const browser = await chromium.launch();
+  let oldSite;
+  try {
+    oldSite = await crawlSite(browser, base);
+  } catch (e) {
+    console.error(`Old-site crawl failed: ${e.message}. Nothing written.`);
+    await browser.close();
+    process.exit(1);
+  }
+  await browser.close();
+  const toCheck = [...new Set([...data.redirects.map((r) => r.from), ...EXTRA_STATUS_CHECKS, "/products/", "/about-us/", "/faq/", "/all-products/"])];
+  log(`\n== Old-site status checks (${toCheck.length})`);
+  const oldChecks = await checkStatus(base, toCheck);
+  const oldSum = summarize(oldSite, oldChecks);
+  let liveSum = {};
+  const liveFile = path.join(ROOT, "crawls", `${data.meta.lastCrawl}.json`);
+  try {
+    const saved = JSON.parse(await readFile(liveFile, "utf8"));
+    liveSum = summarize(saved.site, saved.statusChecks);
+  } catch {}
+  log(`\n== Old (${crawlDate}) vs live (${data.meta.lastCrawl})`);
+  for (const k of Object.keys(oldSum)) log(`  ${k}\n    old:  ${oldSum[k]}\n    live: ${liveSum[k] ?? "-"}`);
+  if (!DRY) {
+    await mkdir(path.join(ROOT, "crawls"), { recursive: true });
+    const out = path.join(ROOT, "crawls", `old-${crawlDate}.json`);
+    await writeFile(out, JSON.stringify({ date: crawlDate, site: oldSite, statusChecks: oldChecks, summary: oldSum }, null, 2) + "\n");
+    log(`\nWrote ${path.relative(ROOT, out)} (data.json untouched)`);
+  }
+  process.exit(0);
+}
 let site = null;
 let statusChecks = null;
 if (FROM) {

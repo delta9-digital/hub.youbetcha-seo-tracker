@@ -1,0 +1,2606 @@
+{
+  "date": "2026-12-28",
+  "site": {
+    "base": "https://youbetchastg.wpenginepowered.com",
+    "robotsTxt": "User-agent: *\nDisallow: /\n",
+    "sitemaps": [
+      "https://youbetchastg.wpenginepowered.com/post-sitemap.xml",
+      "https://youbetchastg.wpenginepowered.com/page-sitemap.xml",
+      "https://youbetchastg.wpenginepowered.com/product-sitemap.xml",
+      "https://youbetchastg.wpenginepowered.com/category-sitemap.xml",
+      "https://youbetchastg.wpenginepowered.com/wholesale_user_roles-sitemap.xml",
+      "https://youbetchastg.wpenginepowered.com/product_cat-sitemap.xml",
+      "https://youbetchastg.wpenginepowered.com/commission_cat-sitemap.xml",
+      "https://youbetchastg.wpenginepowered.com/author-sitemap.xml"
+    ],
+    "sitemapCounts": {
+      "post": 3,
+      "page": 15,
+      "product": 22,
+      "category": 2,
+      "wholesale_user_roles": 1,
+      "product_cat": 4,
+      "commission_cat": 2,
+      "author": 2
+    },
+    "urlCount": 51,
+    "entries": [
+      {
+        "path": "/next-steps-for-cbd-in-minnesota/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/the-abcs-of-cbd-and-thc/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/boost-your-wellness-with-the-power-of-functional-mushrooms-you-betcha/",
+        "sitemap": "post"
+      },
+      {
+        "path": "/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/cart/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/checkout/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/my-account/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/merchandise/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/disclaimer/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/sorry/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/wholesale-registration/thanks/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/wholesale-registration/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/news-resources/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/products/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/contact/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/testing-results/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/policies/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/agent-details-dashboard/",
+        "sitemap": "page"
+      },
+      {
+        "path": "/products/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/betcha-bar-coffee-crisp-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/betcha-bar-coffee-crisp/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/day-time/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/day-time-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/night-time-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/night-time/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/any-time/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/any-time-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/night-time-gummies-sweet-cherry-sour-pink-lemonade/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/betcha-bar-cranberry-hibiscus-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/day-time-gummies-strawberry-kiwi-pineapple-habanero/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/day-time-gummies-strawberry-kiwi-pineapple-habanero-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/you-betcha-bar/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/you-betcha-bar-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/betcha-bar-cranberry-hibiscus/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/day-time-beverage-2/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/any-time-herbal-tea-beverage/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/any-time-beverage-2/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/night-time-beverage-2/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/product/day-time-green-tea-beverage/",
+        "sitemap": "product"
+      },
+      {
+        "path": "/category/news/",
+        "sitemap": "category"
+      },
+      {
+        "path": "/category/resources/",
+        "sitemap": "category"
+      },
+      {
+        "path": "/wholesale_user_roles/default_wholesaler/",
+        "sitemap": "wholesale_user_roles"
+      },
+      {
+        "path": "/product-category/beverages/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/chocolate-bars/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/gummies/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/product-category/wholesale/",
+        "sitemap": "product_cat"
+      },
+      {
+        "path": "/agent/50-per-box/",
+        "sitemap": "commission_cat"
+      },
+      {
+        "path": "/agent/no-commission/",
+        "sitemap": "commission_cat"
+      },
+      {
+        "path": "/author/northstarhemp/",
+        "sitemap": "author"
+      },
+      {
+        "path": "/author/clay/",
+        "sitemap": "author"
+      }
+    ],
+    "pages": [
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/next-steps-for-cbd-in-minnesota/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/next-steps-for-cbd-in-minnesota/",
+        "title": "Next Steps for Hemp in Minnesota? - You Betcha Cannabis",
+        "titleLength": 55,
+        "descriptionLength": 159,
+        "canonical": "https://youbetchastg.wpenginepowered.com/next-steps-for-cbd-in-minnesota/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Next Steps for Hemp in Minnesota?"
+        ],
+        "words": 659,
+        "images": 4,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Clay Johnston"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2023-05-31T18:53:27+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/next-steps-for-cbd-in-minnesota/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/the-abcs-of-cbd-and-thc/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/the-abcs-of-cbd-and-thc/",
+        "title": "The ABCs of CBD and THC - You Betcha Cannabis",
+        "titleLength": 45,
+        "descriptionLength": 160,
+        "canonical": "https://youbetchastg.wpenginepowered.com/the-abcs-of-cbd-and-thc/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "The ABCs of CBD and THC"
+        ],
+        "words": 679,
+        "images": 4,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Clay Johnston"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-12-06T18:44:44+00:00",
+        "shopHref": null,
+        "questionHeadings": 1,
+        "path": "/the-abcs-of-cbd-and-thc/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/boost-your-wellness-with-the-power-of-functional-mushrooms-you-betcha/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/boost-your-wellness-with-the-power-of-functional-mushrooms-you-betcha/",
+        "title": "Boost Your Wellness with the Power of Functional Mushrooms & You Betcha! - You Betcha Cannabis",
+        "titleLength": 94,
+        "descriptionLength": 156,
+        "canonical": "https://youbetchastg.wpenginepowered.com/boost-your-wellness-with-the-power-of-functional-mushrooms-you-betcha/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Boost Your Wellness with the Power of Functional Mushrooms & You Betcha!",
+          "Boost Your Wellness with the Power of Functional Mushrooms & You Betcha!"
+        ],
+        "words": 1201,
+        "images": 5,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 4,
+        "jsonLdTypes": [
+          "Article",
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "northstarhemp"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2024-12-13T21:57:43+00:00",
+        "shopHref": null,
+        "questionHeadings": 1,
+        "path": "/boost-your-wellness-with-the-power-of-functional-mushrooms-you-betcha/",
+        "sitemap": "post"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/",
+        "title": "Home - You Betcha Cannabis",
+        "titleLength": 26,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 82,
+        "images": 17,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2016-01-19T22:19:40+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/cart/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/cart/",
+        "title": "Cart - You Betcha Cannabis",
+        "titleLength": 26,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/cart/",
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Cart"
+        ],
+        "words": 12,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-18T21:24:51+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/cart/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/checkout/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/cart/",
+        "title": "Cart - You Betcha Cannabis",
+        "titleLength": 26,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/cart/",
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Cart"
+        ],
+        "words": 12,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-18T21:24:51+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/checkout/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/my-account/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/my-account/",
+        "title": "My account - You Betcha Cannabis",
+        "titleLength": 32,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/my-account/",
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "My account"
+        ],
+        "words": 23,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-18T21:24:51+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/my-account/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/merchandise/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/merchandise/",
+        "title": "Merchandise - You Betcha Cannabis",
+        "titleLength": 33,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/merchandise/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Merchandise"
+        ],
+        "words": 4,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:20:41+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/merchandise/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/disclaimer/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/disclaimer/",
+        "title": "Disclaimer - You Betcha Cannabis",
+        "titleLength": 32,
+        "descriptionLength": 160,
+        "canonical": "https://youbetchastg.wpenginepowered.com/disclaimer/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Disclaimer"
+        ],
+        "words": 99,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T18:31:09+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/disclaimer/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/sorry/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/sorry/",
+        "title": "Sorry - You Betcha Cannabis",
+        "titleLength": 27,
+        "descriptionLength": 46,
+        "canonical": "https://youbetchastg.wpenginepowered.com/sorry/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 10,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 0,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-18T21:08:37+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/sorry/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/wholesale-registration/thanks/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/wholesale-registration/thanks/",
+        "title": "Thanks! - You Betcha Cannabis",
+        "titleLength": 29,
+        "descriptionLength": 95,
+        "canonical": "https://youbetchastg.wpenginepowered.com/wholesale-registration/thanks/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Thanks!"
+        ],
+        "words": 23,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-09-27T16:37:31+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/wholesale-registration/thanks/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/wholesale-registration/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/wholesale-registration/",
+        "title": "Wholesale Registration - You Betcha Cannabis",
+        "titleLength": 44,
+        "descriptionLength": 84,
+        "canonical": "https://youbetchastg.wpenginepowered.com/wholesale-registration/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Wholesale Registration"
+        ],
+        "words": 313,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-09-27T16:36:26+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/wholesale-registration/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/news-resources/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/news-resources/",
+        "title": "News & Resources - You Betcha Cannabis",
+        "titleLength": 38,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/news-resources/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "News & Resources"
+        ],
+        "words": 78,
+        "images": 6,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-12-06T18:47:07+00:00",
+        "shopHref": null,
+        "questionHeadings": 1,
+        "path": "/news-resources/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/products/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/products/",
+        "title": "Products - You Betcha Cannabis",
+        "titleLength": 30,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/products/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Products"
+        ],
+        "words": 90,
+        "images": 16,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:18:33+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/products/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/contact/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/contact/",
+        "title": "Contact - You Betcha Cannabis",
+        "titleLength": 29,
+        "descriptionLength": 114,
+        "canonical": "https://youbetchastg.wpenginepowered.com/contact/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Contact"
+        ],
+        "words": 36,
+        "images": 4,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:18:43+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/contact/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/testing-results/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/testing-results/",
+        "title": "Testing Results - You Betcha Cannabis",
+        "titleLength": 37,
+        "descriptionLength": 160,
+        "canonical": "https://youbetchastg.wpenginepowered.com/testing-results/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Testing Results"
+        ],
+        "words": 195,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:22:18+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/testing-results/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/policies/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/policies/",
+        "title": "Policies - You Betcha Cannabis",
+        "titleLength": 30,
+        "descriptionLength": 156,
+        "canonical": "https://youbetchastg.wpenginepowered.com/policies/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Policies"
+        ],
+        "words": 3693,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:20:50+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/policies/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/agent-details-dashboard/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/agent-details-dashboard/",
+        "title": "Agent Dashboard - You Betcha Cannabis",
+        "titleLength": 37,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/agent-details-dashboard/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 18,
+        "images": 1,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2026-03-23T20:41:10+00:00",
+        "shopHref": null,
+        "questionHeadings": 1,
+        "path": "/agent-details-dashboard/",
+        "sitemap": "page"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/products/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/products/",
+        "title": "Products - You Betcha Cannabis",
+        "titleLength": 30,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/products/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Products"
+        ],
+        "words": 90,
+        "images": 16,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T16:18:33+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/products/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-coffee-crisp-box-of-10/",
+        "status": 404,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-coffee-crisp-box-of-10/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Error 404",
+          "Sorry, this page could not be found."
+        ],
+        "words": 31,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/betcha-bar-coffee-crisp-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-coffee-crisp/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-coffee-crisp/",
+        "title": "Betcha Bar Coffee Crisp - You Betcha Cannabis",
+        "titleLength": 45,
+        "descriptionLength": 117,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-coffee-crisp/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Betcha Bar Coffee Crisp"
+        ],
+        "words": 185,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Betcha Bar Coffee Crisp",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2023-12-03T23:56:54+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/betcha-bar-coffee-crisp/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/day-time/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/day-time/",
+        "title": "Day Time Gummies: Strawberry Watermelon Sour-Lime - You Betcha Cannabis",
+        "titleLength": 71,
+        "descriptionLength": 105,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/day-time/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Day Time Gummies: Strawberry Watermelon Sour-Lime"
+        ],
+        "words": 148,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Day Time Gummies: Strawberry Watermelon Sour-Lime",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T17:17:59+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/day-time/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/day-time-box-of-10/",
+        "status": 404,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/day-time-box-of-10/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Error 404",
+          "Sorry, this page could not be found."
+        ],
+        "words": 31,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/day-time-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/night-time-box-of-10/",
+        "status": 404,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/night-time-box-of-10/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Error 404",
+          "Sorry, this page could not be found."
+        ],
+        "words": 31,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/night-time-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/night-time/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/night-time/",
+        "title": "Night Time Gummies: Strawberry Watermelon Blueberry - You Betcha Cannabis",
+        "titleLength": 73,
+        "descriptionLength": 138,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/night-time/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Night Time Gummies: Strawberry Watermelon Blueberry"
+        ],
+        "words": 128,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Night Time Gummies: Strawberry Watermelon Blueberry",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T18:11:17+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/night-time/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/any-time/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/any-time/",
+        "title": "Any Time Gummies - You Betcha Cannabis",
+        "titleLength": 38,
+        "descriptionLength": 81,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/any-time/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Any Time Gummies"
+        ],
+        "words": 64,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Any Time Gummies",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2022-08-19T18:15:46+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/any-time/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/any-time-box-of-10/",
+        "status": 404,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/any-time-box-of-10/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Error 404",
+          "Sorry, this page could not be found."
+        ],
+        "words": 31,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/any-time-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "title": "Night Time Gummies: Sweet-Cherry Sour-Pink-Lemonade - You Betcha Cannabis",
+        "titleLength": 73,
+        "descriptionLength": 143,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Night Time Gummies: Sweet-Cherry Sour-Pink-Lemonade"
+        ],
+        "words": 197,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Night Time Gummies: Sweet-Cherry Sour-Pink-Lemonade",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2024-02-15T17:36:50+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/night-time-sour-cherry-sour-pink-lemonade/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/night-time-gummies-sweet-cherry-sour-pink-lemonade/",
+        "status": 404,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/night-time-gummies-sweet-cherry-sour-pink-lemonade/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Error 404",
+          "Sorry, this page could not be found."
+        ],
+        "words": 31,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/night-time-gummies-sweet-cherry-sour-pink-lemonade/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-cranberry-hibiscus-box-of-10/",
+        "status": 404,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-cranberry-hibiscus-box-of-10/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Error 404",
+          "Sorry, this page could not be found."
+        ],
+        "words": 31,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/betcha-bar-cranberry-hibiscus-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/day-time-gummies-strawberry-kiwi-pineapple-habanero/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/day-time-gummies-strawberry-kiwi-pineapple-habanero/",
+        "title": "Day Time Gummies: Strawberry-Kiwi Pineapple-Habanero - You Betcha Cannabis",
+        "titleLength": 74,
+        "descriptionLength": 146,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/day-time-gummies-strawberry-kiwi-pineapple-habanero/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Day Time Gummies: Strawberry-Kiwi Pineapple-Habanero"
+        ],
+        "words": 221,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Day Time Gummies: Strawberry-Kiwi Pineapple-Habanero",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2024-02-15T16:33:30+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/day-time-gummies-strawberry-kiwi-pineapple-habanero/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/day-time-gummies-strawberry-kiwi-pineapple-habanero-box-of-10/",
+        "status": 404,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/day-time-gummies-strawberry-kiwi-pineapple-habanero-box-of-10/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Error 404",
+          "Sorry, this page could not be found."
+        ],
+        "words": 31,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/day-time-gummies-strawberry-kiwi-pineapple-habanero-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/you-betcha-bar/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/you-betcha-bar/",
+        "title": "Betcha Bar Lemon Ginger - You Betcha Cannabis",
+        "titleLength": 45,
+        "descriptionLength": 412,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/you-betcha-bar/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Betcha Bar Lemon Ginger"
+        ],
+        "words": 191,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Betcha Bar Lemon Ginger",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/OutOfStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2023-06-21T16:16:30+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/you-betcha-bar/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/you-betcha-bar-box-of-10/",
+        "status": 404,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/you-betcha-bar-box-of-10/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Error 404",
+          "Sorry, this page could not be found."
+        ],
+        "words": 31,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/you-betcha-bar-box-of-10/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-cranberry-hibiscus/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-cranberry-hibiscus/",
+        "title": "Betcha Bar Cranberry Hibiscus - You Betcha Cannabis",
+        "titleLength": 51,
+        "descriptionLength": 133,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/betcha-bar-cranberry-hibiscus/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Betcha Bar Cranberry Hibiscus"
+        ],
+        "words": 171,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Betcha Bar Cranberry Hibiscus",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2023-12-04T00:16:28+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/betcha-bar-cranberry-hibiscus/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/day-time-beverage-2/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/day-time-beverage-2/",
+        "title": "Day Time Seltzer - 4 pack - You Betcha Cannabis",
+        "titleLength": 47,
+        "descriptionLength": 100,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/day-time-beverage-2/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Day Time Seltzer – 4 pack"
+        ],
+        "words": 221,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Day Time Seltzer - 4 pack",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2025-01-08T05:00:15+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/day-time-beverage-2/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/any-time-herbal-tea-beverage/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/any-time-herbal-tea-beverage/",
+        "title": "Any Time Herbal Tea - 4 pack - You Betcha Cannabis",
+        "titleLength": 50,
+        "descriptionLength": 112,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/any-time-herbal-tea-beverage/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Any Time Herbal Tea – 4 pack"
+        ],
+        "words": 149,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Any Time Herbal Tea - 4 pack",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2024-06-27T17:12:58+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/any-time-herbal-tea-beverage/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/any-time-beverage-2/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/any-time-beverage-2/",
+        "title": "Any Time Seltzer - 4 pack - You Betcha Cannabis",
+        "titleLength": 47,
+        "descriptionLength": 112,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/any-time-beverage-2/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Any Time Seltzer – 4 pack"
+        ],
+        "words": 183,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Any Time Seltzer - 4 pack",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2025-01-08T04:59:45+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/any-time-beverage-2/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/night-time-beverage-2/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/night-time-beverage-2/",
+        "title": "Night Time Seltzer - 4 pack - You Betcha Cannabis",
+        "titleLength": 49,
+        "descriptionLength": 155,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/night-time-beverage-2/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Night Time Seltzer – 4 pack"
+        ],
+        "words": 210,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Night Time Seltzer - 4 pack",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2025-01-08T05:00:36+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/night-time-beverage-2/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product/day-time-green-tea-beverage/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product/day-time-green-tea-beverage/",
+        "title": "Day Time Green Tea - 4 pack - You Betcha Cannabis",
+        "titleLength": 49,
+        "descriptionLength": 100,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product/day-time-green-tea-beverage/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Day Time Green Tea – 4 pack"
+        ],
+        "words": 143,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "UnitPriceSpecification",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [
+          {
+            "name": "Day Time Green Tea - 4 pack",
+            "brand": false,
+            "rating": false,
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "jsonLdParseErrors": 0,
+        "published": "2024-06-27T17:12:30+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product/day-time-green-tea-beverage/",
+        "sitemap": "product"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/category/news/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/category/news/",
+        "title": "News Archives - You Betcha Cannabis",
+        "titleLength": 35,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/category/news/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "News"
+        ],
+        "words": 53,
+        "images": 4,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 1,
+        "path": "/category/news/",
+        "sitemap": "category"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/category/resources/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/category/resources/",
+        "title": "Resources Archives - You Betcha Cannabis",
+        "titleLength": 40,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/category/resources/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Resources"
+        ],
+        "words": 114,
+        "images": 6,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 1,
+        "path": "/category/resources/",
+        "sitemap": "category"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/wholesale_user_roles/default_wholesaler/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/wholesale_user_roles/default_wholesaler/",
+        "title": "Wholesaler Archives - You Betcha Cannabis",
+        "titleLength": 41,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/wholesale_user_roles/default_wholesaler/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Wholesaler"
+        ],
+        "words": 7,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/wholesale_user_roles/default_wholesaler/",
+        "sitemap": "wholesale_user_roles"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product-category/beverages/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product-category/beverages/",
+        "title": "Beverages Archives - You Betcha Cannabis",
+        "titleLength": 40,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product-category/beverages/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Beverages"
+        ],
+        "words": 41,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product-category/beverages/",
+        "sitemap": "product_cat"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product-category/chocolate-bars/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product-category/chocolate-bars/",
+        "title": "Chocolate Bars Archives - You Betcha Cannabis",
+        "titleLength": 45,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product-category/chocolate-bars/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Chocolate Bars"
+        ],
+        "words": 21,
+        "images": 6,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product-category/chocolate-bars/",
+        "sitemap": "product_cat"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product-category/gummies/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product-category/gummies/",
+        "title": "Gummies Archives - You Betcha Cannabis",
+        "titleLength": 38,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product-category/gummies/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Gummies"
+        ],
+        "words": 34,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product-category/gummies/",
+        "sitemap": "product_cat"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product-category/wholesale/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product-category/wholesale/",
+        "title": "Wholesale Archives - You Betcha Cannabis",
+        "titleLength": 40,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/product-category/wholesale/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [
+          "Wholesale"
+        ],
+        "words": 11,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product-category/wholesale/",
+        "sitemap": "product_cat"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/agent/50-per-box/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/",
+        "title": "Home - You Betcha Cannabis",
+        "titleLength": 26,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 82,
+        "images": 17,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2016-01-19T22:19:40+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/agent/50-per-box/",
+        "sitemap": "commission_cat"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/agent/no-commission/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/",
+        "title": "Home - You Betcha Cannabis",
+        "titleLength": 26,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": false,
+        "h1": [],
+        "words": 82,
+        "images": 17,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebPage",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": "2016-01-19T22:19:40+00:00",
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/agent/no-commission/",
+        "sitemap": "commission_cat"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/author/northstarhemp/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/author/northstarhemp/",
+        "title": "northstarhemp, Author at You Betcha Cannabis",
+        "titleLength": 44,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/author/northstarhemp/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "northstarhemp"
+        ],
+        "words": 26,
+        "images": 4,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "ProfilePage",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "northstarhemp"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/author/northstarhemp/",
+        "sitemap": "author"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/author/clay/",
+        "status": 200,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/author/clay/",
+        "title": "Clay Johnston, Author at You Betcha Cannabis",
+        "titleLength": 44,
+        "descriptionLength": 0,
+        "canonical": "https://youbetchastg.wpenginepowered.com/author/clay/",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "ogImage": true,
+        "h1": [
+          "Clay Johnston"
+        ],
+        "words": 110,
+        "images": 5,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "EntryPoint",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "ProfilePage",
+          "PropertyValueSpecification",
+          "ReadAction",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [
+          "Clay Johnston"
+        ],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 1,
+        "path": "/author/clay/",
+        "sitemap": "author"
+      },
+      {
+        "url": "https://youbetchastg.wpenginepowered.com/product-category/ingredients/hops/relaxing-hops/",
+        "status": 404,
+        "finalUrl": "https://youbetchastg.wpenginepowered.com/product-category/ingredients/hops/relaxing-hops/",
+        "title": "Page not found - You Betcha Cannabis",
+        "titleLength": 36,
+        "descriptionLength": 0,
+        "canonical": null,
+        "robots": "noindex, follow",
+        "ogImage": false,
+        "h1": [
+          "Error 404",
+          "Sorry, this page could not be found."
+        ],
+        "words": 31,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "imagesEmptyAlt": 2,
+        "jsonLdTypes": [
+          "EntryPoint",
+          "ImageObject",
+          "Organization",
+          "PropertyValueSpecification",
+          "SearchAction",
+          "WebSite"
+        ],
+        "sameAs": [],
+        "parentOrganization": false,
+        "personNames": [],
+        "products": [],
+        "jsonLdParseErrors": 0,
+        "published": null,
+        "shopHref": null,
+        "questionHeadings": 0,
+        "path": "/product-category/ingredients/hops/relaxing-hops/",
+        "sitemap": "sample"
+      }
+    ],
+    "emptyCartHref": "https://youbetchastg.wpenginepowered.com/products/"
+  },
+  "statusChecks": [
+    {
+      "from": "/products/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/merchandise/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/policies/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product-category/beverages/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product-category/wholesale/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/night-time-beverage-2/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/any-time-beverage-2/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/day-time-beverage-2/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/day-time-green-tea-beverage/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/any-time-herbal-tea-beverage/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/you-betcha-bar/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/betcha-bar-coffee-crisp/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/product/betcha-bar-cranberry-hibiscus/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/llms.txt",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/1447-2/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/products-old/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/style-guide/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/color-palette/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/icons/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/single-product/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/sorry/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/agent-details-dashboard/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/wholesale-registration/thanks/",
+      "status": 200,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/where-to-buy/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/store-locator/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/about-us/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/faq/",
+      "status": 404,
+      "location": null,
+      "to": null
+    },
+    {
+      "from": "/all-products/",
+      "status": 404,
+      "location": null,
+      "to": null
+    }
+  ],
+  "summary": {
+    "URLs in sitemap": "51 (15 pages, 3 posts, 22 products, 6 tag/category archives)",
+    "Broken URLs in sitemap": "404 /product/betcha-bar-coffee-crisp-box-of-10/, 404 /product/day-time-box-of-10/, 404 /product/night-time-box-of-10/, 404 /product/any-time-box-of-10/, 404 /product/night-time-gummies-sweet-cherry-sour-pink-lemonade/, 404 /product/betcha-bar-cranberry-hibiscus-box-of-10/, 404 /product/day-time-gummies-strawberry-kiwi-pineapple-habanero-box-of-10/, 404 /product/you-betcha-bar-box-of-10/, 404 /product-category/ingredients/hops/relaxing-hops/",
+    "H1 on key pages": "3 pages with no H1 (incl. /; 0 of 14 products); 1 with 2+",
+    "Header Shop link": "Not found",
+    "Image alt text": "90 of 242 images have empty or no alt across 37 pages (0 with no alt attribute)",
+    "Long titles (60+ chars)": "5 (longest 94)",
+    "Missing meta descriptions": "11: /, /merchandise/, /news-resources/, /products/, /agent-details-dashboard/, /products/ ...",
+    "FAQ / HowTo schema": "FAQPage on 0, HowTo on 0 of 37 pages",
+    "Organization sameAs": "None; no parentOrganization",
+    "Product schema": "14 products; 13 without brand; 0 with \"&amp;amp;\" in the name",
+    "llms.txt": "404",
+    "robots.txt Crawl-delay": "None"
+  }
+}
