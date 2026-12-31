@@ -4,7 +4,7 @@
     "live": "https://youbetchacannabis.com",
     "old": "https://youbetchastg.wpenginepowered.com",
     "lastCrawl": "2026-12-28",
-    "lastUpdated": "2026-12-28",
+    "lastUpdated": "2026-12-29",
     "auditDate": "2026-11-23",
     "preparedBy": "D9D (Delta 9 Digital)",
     "client": "North Star Hemp",
@@ -822,7 +822,7 @@
     "context": [
       "Checkout is paused: a banner on every page sends orders to info@northstarhemp.com. Product schema still says InStock.",
       "Federal hemp limits took effect December 11, 2026: 0.4 mg total THC per container. The 5 mg and 10 mg products ended December 10. Product-page keyword work waits for the new lineup. Until then the plan favors work that keeps its value either way: brand, education content and technical health.",
-      "Ahrefs and Semrush returned no site data (insufficient plan / no API units), so search volume, rankings, traffic and backlinks are not measured yet. Domain Rating (Ahrefs free checker): You Betcha 15, Minny Grown 21, BR\u0112Z 61.",
+      "Ahrefs and Semrush returned no site data (insufficient plan / no API units), so search volume, rankings, traffic and backlinks are not measured yet. Domain Rating (Ahrefs free checker): You Betcha 15, Minny Grown 21, BRĒZ 61.",
       "The old site (youbetchastg.wpenginepowered.com) now returns a Cloudflare 403, so its columns are the Nov 23 snapshot."
     ]
   },
@@ -1046,7 +1046,7 @@
           "tasks": [
             {
               "id": "ux-1",
-              "text": "Age gate: remove the \u00d7 button (it skips the question without setting the cookie); point \"No, Not Yet\" straight to /sorry/; style the buttons in brand colors; add alt text to the crest",
+              "text": "Age gate: remove the × button (it skips the question without setting the cookie); point \"No, Not Yet\" straight to /sorry/; style the buttons in brand colors; add alt text to the crest",
               "status": "todo",
               "effort": "1 hour",
               "impact": "High",
@@ -1645,11 +1645,11 @@
     ]
   },
   "competitors": {
-    "intro": "You Betcha publishes more content than both competitors but has less authority than either. Minny Grown is a Minnesota hemp-gummy brand. BR\u0112Z is a national THC drink brand built on functional mushrooms, the closest match to You Betcha's positioning. Both homepages and sitemaps were checked November 23, 2026.",
+    "intro": "You Betcha publishes more content than both competitors but has less authority than either. Minny Grown is a Minnesota hemp-gummy brand. BRĒZ is a national THC drink brand built on functional mushrooms, the closest match to You Betcha's positioning. Both homepages and sitemaps were checked November 23, 2026.",
     "columns": [
       "You Betcha",
       "Minny Grown",
-      "BR\u0112Z"
+      "BRĒZ"
     ],
     "rows": [
       {
@@ -1659,7 +1659,7 @@
           "21",
           "61"
         ],
-        "winner": "BR\u0112Z"
+        "winner": "BRĒZ"
       },
       {
         "dim": "Content depth",
@@ -1831,7 +1831,7 @@
       "targetNote": "90-day targets. SEO reaches 8 when the indexing, H1 and redirect fixes are done, and AEO when FAQ and HowTo schema ship. GEO needs bios, citations and outside links, so it moves more slowly.",
       "sites": {
         "old": {
-          "label": "Old site \u00b7 youbetchastg (Nov 23)",
+          "label": "Old site · youbetchastg (Nov 23)",
           "pages": "50 URLs",
           "scores": {
             "SEO": 3,
@@ -1841,7 +1841,7 @@
           "summary": "Thin. The homepage title was \"Home - You Betcha Cannabis\", with about 82 words and no description. There was no About or FAQ page and only 3 blog posts. Products ran 64 to 221 words, and 8 of 22 product URLs already returned 404. It did two things the new site lost: one H1 per page, and small alt-text gaps."
         },
         "live": {
-          "label": "Live site \u00b7 youbetchacannabis.com",
+          "label": "Live site · youbetchacannabis.com",
           "pages": "391 URLs, 68 crawled",
           "scores": {
             "SEO": 5,
@@ -2514,13 +2514,14 @@
     {
       "id": "uiux-2026-12-28",
       "kind": "uiux",
-      "title": "UI/UX audit: live site",
+      "title": "UI/UX audit: old site vs live site",
       "date": "2026-12-28",
-      "method": "11 page types screenshotted at 1280\u00d7800 and 390\u00d7844, plus automated checks of headings, alt text, link names, tap-target size, form labels, skip links, overflow, page weight and largest paint. The age gate was tested on a first visit. Read-only: nothing was submitted and the cart was never touched.",
-      "summary": "The live site scores about 5 out of 10. The brand system is strong: illustrated cans, the Day / Any / Night Time color code, script type and real farm photography. The flavor picker and fact tables make product pages genuinely useful. Plumbing and accessibility hold it back. The homepage weighs 7.1 MB, with a largest paint near 11 seconds in a fresh browser. No key template has an H1. The age gate can be skipped with its \u00d7 button. The mobile menu has no About, FAQ or Contact. On product pages, the name, price and Add to Cart sit below the fold.",
+      "method": "11 page types screenshotted at 1280×800 and 390×844, plus automated checks of headings, alt text, link names, tap-target size, form labels, skip links, overflow, page weight and largest paint. The age gate was tested on a first visit. Read-only: nothing was submitted and the cart was never touched.",
+      "summary": "The live site scores about 5 out of 10. The brand system is strong: illustrated cans, the Day / Any / Night Time color code, script type and real farm photography. The flavor picker and fact tables make product pages genuinely useful. Plumbing and accessibility hold it back. The homepage weighs 7.1 MB, with a largest paint near 11 seconds in a fresh browser. No key template has an H1. The age gate can be skipped with its × button. The mobile menu has no About, FAQ or Contact. On product pages, the name, price and Add to Cart sit below the fold. The old site (youbetchastg, checked Dec 29 with the same method) scores 5.2: plainer and much faster (under 2 MB a page, skip links, H1s on inner pages, a complete mobile menu, Add to cart above the fold), but with almost no content (82-word homepage, no About or FAQ, 3 posts) and the same age-gate flaws. The new site wins on content and brand; it gave back speed, headings and navigation.",
       "overall": {
         "now": 5.1,
-        "future": 8
+        "future": 8,
+        "old": 5.2
       },
       "scores": [
         {
@@ -2531,7 +2532,9 @@
           "tasks": [
             "q-5",
             "p1-8"
-          ]
+          ],
+          "old": 4,
+          "oldNote": "A logo badge over a product grid: 82 words, no H1, nothing saying what the products are or who they are for. The yellow free-shipping bar is friendly."
         },
         {
           "area": "Navigation",
@@ -2542,7 +2545,9 @@
             "ux-2",
             "q-1",
             "ux-3"
-          ]
+          ],
+          "old": 7,
+          "oldNote": "Five plain items (Home, Products, News & Resources, Contact, My Account) plus the cart, and breadcrumbs on inner pages. The mobile menu lists everything, plus search."
         },
         {
           "area": "Shopping path",
@@ -2553,7 +2558,9 @@
             "q-1",
             "q-10",
             "ux-6"
-          ]
+          ],
+          "old": 6,
+          "oldNote": "One Products page grouped into gummies, bars and drinks. On product pages, the name, price and Add to cart sit above the fold. But 8 of the 22 products in the sitemap were 404s."
         },
         {
           "area": "Product pages",
@@ -2563,7 +2570,9 @@
           "tasks": [
             "ux-6",
             "q-5"
-          ]
+          ],
+          "old": 4,
+          "oldNote": "64 to 221 words, nutrition facts only as an image, no cannabinoid or ingredient table; Day / Any / Night Time explained only by the can art."
         },
         {
           "area": "Content and readability",
@@ -2573,7 +2582,9 @@
           "tasks": [
             "ux-7",
             "ux-10"
-          ]
+          ],
+          "old": 2,
+          "oldNote": "3 blog posts (last updated Dec 2024) and no About or FAQ page. What text there is reads cleanly."
         },
         {
           "area": "Mobile",
@@ -2585,7 +2596,9 @@
             "ux-8",
             "ux-10",
             "ux-2"
-          ]
+          ],
+          "old": 6,
+          "oldNote": "Full menu with search and no horizontal overflow. On product pages, the price and Add to cart come after the can image and gallery."
         },
         {
           "area": "Accessibility",
@@ -2598,7 +2611,9 @@
             "q-9",
             "ux-9",
             "ux-8"
-          ]
+          ],
+          "old": 6,
+          "oldNote": "Skip link on every page, one H1 on most pages (none on the homepage), only 2 or 3 images per page without alt, 2 unnamed controls on product pages."
         },
         {
           "area": "Speed",
@@ -2608,18 +2623,22 @@
           "tasks": [
             "p1-8",
             "p1-9"
-          ]
+          ],
+          "old": 8,
+          "oldNote": "0.8 to 2 MB and about 70 to 80 requests per page; largest paint 0.3 to 2.7 seconds (lab, Dec 29)."
         },
         {
           "area": "Trust and compliance",
           "now": 6,
-          "note": "21+ gate, FDA and THC warnings in the footer, a Testing Results page. But the gate can be skipped with \u00d7, its buttons are default gray, and the 404 page has no message.",
+          "note": "21+ gate, FDA and THC warnings in the footer, a Testing Results page. But the gate can be skipped with ×, its buttons are default gray, and the 404 page has no message.",
           "future": 8,
           "tasks": [
             "ux-1",
             "ux-4",
             "p2-6"
-          ]
+          ],
+          "old": 4,
+          "oldNote": "The same Popup Maker 21+ gate, with the same × button and an exit URL with no https://. Testing Results and Policies pages, but no FAQ or warnings beyond the can art."
         },
         {
           "area": "Visual consistency",
@@ -2629,61 +2648,63 @@
           "tasks": [
             "ux-1",
             "ux-10"
-          ]
+          ],
+          "old": 5,
+          "oldNote": "Clean but generic Total / WPBakery theme; the packaging carries the brand. Default gray gate buttons and gallery arrows."
         }
       ],
       "shots": [
         {
           "file": "desktop-home.jpg",
-          "label": "Homepage \u00b7 desktop",
+          "label": "Homepage · desktop",
           "caption": "No H1. At 1280px, Contact wraps onto a second menu row.",
           "alt": "You Betcha homepage at desktop width with the checkout-paused banner and a hero reading Day Time or Night Time You Betcha!"
         },
         {
           "file": "mobile-home.jpg",
-          "label": "Homepage \u00b7 mobile",
+          "label": "Homepage · mobile",
           "caption": "The banner takes 3 lines; the hero photo starts below the fold.",
           "alt": "You Betcha homepage on a phone"
         },
         {
           "file": "desktop-age-gate.jpg",
-          "label": "Age gate \u00b7 first visit",
-          "caption": "Default gray buttons; \u00d7 hides the gate without setting the cookie.",
+          "label": "Age gate · first visit",
+          "caption": "Default gray buttons; × hides the gate without setting the cookie.",
           "alt": "Age gate popup asking Are you 21 or older with You Betcha and No, Not Yet buttons and a close button"
         },
         {
           "file": "mobile-menu.jpg",
-          "label": "Mobile menu \u00b7 open",
+          "label": "Mobile menu · open",
           "caption": "Only shop filters; no About, News, FAQ or Contact.",
           "alt": "Open mobile menu showing Beverages, Gummies, Day Time, Any Time, Night Time, Strength and Additional Benefits"
         },
         {
           "file": "desktop-shop.jpg",
-          "label": "Shop \u00b7 /all-products/",
+          "label": "Shop · /all-products/",
           "caption": "Column headings cut off; Chocolates still for sale (its button leads to a 404); \"LESS THEN\".",
           "alt": "Shop page with three illustrated columns for Beverages, Gummies and Chocolates"
         },
         {
           "file": "desktop-product-drink.jpg",
-          "label": "Product \u00b7 desktop",
+          "label": "Product · desktop",
           "caption": "Name and price below the fold; pale description text on orange.",
           "alt": "Blood Orange Lime product page with flavor picker, can image and description panel"
         },
         {
           "file": "mobile-product-drink.jpg",
-          "label": "Product \u00b7 mobile",
+          "label": "Product · mobile",
           "caption": "The can fills the first screen; the name, price and Add to Cart come after the flavor grid.",
           "alt": "Blood Orange Lime product page on a phone showing the can image"
         },
         {
           "file": "desktop-faq.jpg",
-          "label": "FAQ \u00b7 desktop",
+          "label": "FAQ · desktop",
           "caption": "The page name is inside a full-screen logo image; content starts below the fold.",
           "alt": "FAQ page hero with the You Betcha Cannabis Co logo and the word FAQ over a photo"
         },
         {
           "file": "mobile-post.jpg",
-          "label": "Blog post \u00b7 mobile",
+          "label": "Blog post · mobile",
           "caption": "The title appears twice: in the hero and as a body H1.",
           "alt": "Blog post How Long Do THC Drinks Take To Kick-In on a phone with the title repeated below the hero"
         },
@@ -2701,7 +2722,7 @@
         },
         {
           "file": "mobile-age-gate.jpg",
-          "label": "Age gate \u00b7 mobile",
+          "label": "Age gate · mobile",
           "caption": "The same gate on a phone.",
           "alt": "Age gate popup on a phone"
         }
@@ -2715,7 +2736,8 @@
           "tasks": [
             "q-5",
             "p1-8"
-          ]
+          ],
+          "old": "Logo badge and a 3-column product grid; 82 words, no H1. 1.7 MB, 81 requests, largest paint about 0.3 s."
         },
         {
           "page": "Shop",
@@ -2726,7 +2748,8 @@
             "q-10",
             "ux-10",
             "q-5"
-          ]
+          ],
+          "old": "/products/: H1 \"Products\", breadcrumb, grouped into Gummies, Bars and Beverages. 90 words."
         },
         {
           "page": "Category (THC Drinks)",
@@ -2736,7 +2759,8 @@
           "tasks": [
             "q-5",
             "p2-13"
-          ]
+          ],
+          "old": "/product-category/beverages/: plain WooCommerce archive with an H1; 1.4 MB."
         },
         {
           "page": "Product",
@@ -2746,7 +2770,8 @@
           "tasks": [
             "ux-6",
             "q-5"
-          ]
+          ],
+          "old": "/product/day-time-beverage-2/: name, price, short description and Add to cart above the fold on desktop; 221 words; nutrition panel as an image."
         },
         {
           "page": "Blog post",
@@ -2756,7 +2781,8 @@
           "tasks": [
             "q-5",
             "ux-10"
-          ]
+          ],
+          "old": "/the-abcs-of-cbd-and-thc/: one H1, readable; 3 posts in total."
         },
         {
           "page": "FAQ and About",
@@ -2767,7 +2793,8 @@
             "ux-7",
             "q-5",
             "p1-1"
-          ]
+          ],
+          "old": "Did not exist."
         },
         {
           "page": "Cart (empty)",
@@ -2777,7 +2804,8 @@
           "tasks": [
             "ux-7",
             "q-1"
-          ]
+          ],
+          "old": "Standard WooCommerce empty cart with an H1."
         },
         {
           "page": "Contact",
@@ -2786,7 +2814,8 @@
           "fix": "Confirm the form submits; fix the chunk.",
           "tasks": [
             "ux-11"
-          ]
+          ],
+          "old": "/contact/: 36 words and an H1; no form fields detected."
         },
         {
           "page": "404",
@@ -2795,7 +2824,8 @@
           "fix": "Add a not-found message and helpful links.",
           "tasks": [
             "ux-4"
-          ]
+          ],
+          "old": "\"Error 404\" heading (the page has 2 H1s), skip link, 0.8 MB. Only a few links back into the site."
         },
         {
           "page": "Mobile menu",
@@ -2804,7 +2834,8 @@
           "fix": "Add the four content links.",
           "tasks": [
             "ux-2"
-          ]
+          ],
+          "old": "All five items (Home, Products, News & Resources, Contact, My Account) plus search."
         }
       ],
       "ageGate": [
@@ -2815,9 +2846,9 @@
           "tasks": []
         },
         {
-          "check": "Close (\u00d7) button",
-          "result": "Clicking \u00d7 hides the gate for that page without setting the age cookie, and it comes back on the next page load. Anyone can skip the question.",
-          "fix": "Remove \u00d7 so the only choices are Enter and Exit.",
+          "check": "Close (×) button",
+          "result": "Clicking × hides the gate for that page without setting the age cookie, and it comes back on the next page load. Anyone can skip the question.",
+          "fix": "Remove × so the only choices are Enter and Exit.",
           "tasks": [
             "ux-1"
           ]
@@ -2857,11 +2888,11 @@
       "accessibility": {
         "viewport": "Dec 28, fresh browser",
         "columns": [
-          "Home \u00b7 desktop",
-          "Home \u00b7 mobile",
-          "Product \u00b7 mobile",
-          "FAQ \u00b7 mobile",
-          "Post \u00b7 mobile"
+          "Home · desktop",
+          "Home · mobile",
+          "Product · mobile",
+          "FAQ · mobile",
+          "Post · mobile"
         ],
         "rows": [
           {
@@ -3107,6 +3138,139 @@
           "task": "ux-11",
           "when": "Months 2 to 3"
         }
+      ],
+      "oldAccessibility": {
+        "viewport": "Dec 29, fresh browser · youbetchastg.wpenginepowered.com",
+        "columns": [
+          "Home · desktop",
+          "Home · mobile",
+          "Product · mobile",
+          "Post · mobile"
+        ],
+        "rows": [
+          {
+            "check": "H1 on the page",
+            "values": [
+              "None",
+              "None",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "check": "Images with empty or no alt",
+            "values": [
+              "3 of 17",
+              "3 of 17",
+              "3 of 8",
+              "3 of 4"
+            ]
+          },
+          {
+            "check": "Links or buttons with no name",
+            "values": [
+              "0",
+              "0",
+              "2",
+              "0"
+            ]
+          },
+          {
+            "check": "Tap targets under 24px",
+            "values": [
+              "24 of 39",
+              "25 of 34",
+              "7 of 20",
+              "5 of 15"
+            ]
+          },
+          {
+            "check": "Skip link",
+            "values": [
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes"
+            ]
+          },
+          {
+            "check": "Horizontal overflow",
+            "values": [
+              "No",
+              "No",
+              "No",
+              "No"
+            ]
+          },
+          {
+            "check": "Page weight / requests",
+            "values": [
+              "1.7 MB / 81",
+              "1.6 MB / 75",
+              "1.5 MB / 80",
+              "0.8 MB / 68"
+            ]
+          },
+          {
+            "check": "Largest paint (lab)",
+            "values": [
+              "0.3 s",
+              "0.4 s",
+              "1.5 s",
+              "2.2 s"
+            ]
+          }
+        ]
+      },
+      "oldShots": [
+        {
+          "file": "old-desktop-home.jpg",
+          "label": "Old homepage · desktop",
+          "caption": "Logo badge, then products. No headline or text.",
+          "alt": "Old You Betcha homepage at desktop width: yellow shipping bar, green header with five menu items, and a large Minnesota Grown logo badge"
+        },
+        {
+          "file": "old-mobile-home.jpg",
+          "label": "Old homepage · mobile",
+          "caption": "The logo badge fills the first screen.",
+          "alt": "Old You Betcha homepage on a phone with the logo badge filling the screen"
+        },
+        {
+          "file": "old-desktop-shop.jpg",
+          "label": "Old Products page · desktop",
+          "caption": "H1 and breadcrumb; products grouped by type.",
+          "alt": "Old Products page with a Products heading, breadcrumb and a Gummies row of three pouches"
+        },
+        {
+          "file": "old-desktop-product-drink.jpg",
+          "label": "Old product · desktop",
+          "caption": "Name, price and Add to cart above the fold.",
+          "alt": "Old Day Time Seltzer product page with the can on the left and name, price, description and Add to cart on the right"
+        },
+        {
+          "file": "old-mobile-product-drink.jpg",
+          "label": "Old product · mobile",
+          "caption": "Price and Add to cart fall below the can and gallery.",
+          "alt": "Old Day Time Seltzer product page on a phone with the can image filling the screen"
+        },
+        {
+          "file": "old-mobile-menu.jpg",
+          "label": "Old mobile menu",
+          "caption": "Every page, plus cart and search.",
+          "alt": "Old site mobile menu panel listing Home, Products, News and Resources, Contact, My Account, cart and search"
+        },
+        {
+          "file": "old-desktop-age-gate.jpg",
+          "label": "Old age gate · desktop",
+          "caption": "Same plugin, × button and gray buttons as today.",
+          "alt": "Old site age gate asking Are you 21 or older with You Betcha and No, Not Yet buttons and a close button"
+        },
+        {
+          "file": "old-desktop-post.jpg",
+          "label": "Old blog post · desktop",
+          "caption": "One H1; 3 posts in total.",
+          "alt": "Old blog post The ABCs of CBD and THC at desktop width"
+        }
       ]
     }
   ],
@@ -3125,6 +3289,10 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": "UI/UX audit of the old site added (same checks and viewports): old 5.2 vs live 5.1. Old column in the scorecard and page-by-page tables, old screenshots and an old-site checks table. The age-gate × and missing-https exit URL were already on the old site."
+    },
     {
       "date": "2026-12-28",
       "text": "Crawled the old site (youbetchastg, reachable again): the old column now uses measured values. Every old URL that loaded is either live, already redirected, or listed in the redirect table."

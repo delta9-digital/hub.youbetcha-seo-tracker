@@ -3,6 +3,8 @@
 //
 //   npm run uiux                 writes crawls/uiux-YYYY-MM-DD.json and screenshots to shots/
 //   SHOTS=img npm run uiux       write the screenshots the page shows (img/) instead
+//   OLD=1 npm run uiux           the old site (youbetchastg) instead: same checks on its equivalent
+//                                pages; writes crawls/uiux-old-YYYY-MM-DD.json and old-* screenshots
 //
 // Read-only: GET requests only; the age gate is answered "yes" in the browser (cookie only),
 // the cart is never touched. Analytics/ads requests are blocked.
@@ -13,11 +15,25 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const BASE = "https://youbetchacannabis.com";
+const OLD = !!process.env.OLD;
+const BASE = OLD ? "https://youbetchastg.wpenginepowered.com" : "https://youbetchacannabis.com";
+const PREFIX = OLD ? "old-" : "";
 const SHOTS = path.join(ROOT, process.env.SHOTS || "shots");
 const BLOCK_HOSTS =
   /(googletagmanager|google-analytics|analytics\.google|doubleclick|googleadservices|facebook\.net|connect\.facebook|clarity\.ms|hotjar|klaviyo|hs-analytics|hs-scripts)/i;
-const PAGES = [
+// The old site's equivalent of each page type (it has no FAQ or About page).
+const OLD_PAGES = [
+  ["home", "/"],
+  ["shop", "/products/"],
+  ["drinks", "/product-category/beverages/"],
+  ["product-drink", "/product/day-time-beverage-2/"],
+  ["product-gummy", "/product/day-time/"],
+  ["post", "/the-abcs-of-cbd-and-thc/"],
+  ["contact", "/contact/"],
+  ["cart", "/cart/"],
+  ["404", "/this-page-does-not-exist/"],
+];
+const LIVE_PAGES = [
   ["home", "/"],
   ["shop", "/all-products/"],
   ["drinks", "/all-products/thc-drinks/"],
@@ -30,6 +46,7 @@ const PAGES = [
   ["cart", "/cart/"],
   ["404", "/this-page-does-not-exist/"],
 ];
+const PAGES = OLD ? OLD_PAGES : LIVE_PAGES;
 const VIEWPORTS = { desktop: { width: 1280, height: 800 }, mobile: { width: 390, height: 844 } };
 const day = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
 
@@ -132,7 +149,7 @@ for (const [vp, size] of Object.entries(VIEWPORTS)) {
       exitLabel: p?.querySelector(".pum-age-exit")?.textContent.trim() ?? null,
     };
   });
-  await page.screenshot({ path: path.join(SHOTS, `${vp}-age-gate.jpg`), type: "jpeg", quality: 70 });
+  await page.screenshot({ path: path.join(SHOTS, `${PREFIX}${vp}-age-gate.jpg`), type: "jpeg", quality: 70 });
   // Where does "No, Not Yet" send people? Resolve the exit URL the way the browser would.
   gate.exitResolves = gate.exitUrl ? new URL(gate.exitUrl, BASE + "/").href : null;
   if (gate.exitResolves) {
@@ -158,9 +175,9 @@ for (const [vp, size] of Object.entries(VIEWPORTS)) {
     const c = await page.evaluate(checks);
     c.status = res instanceof Error ? null : res.status();
     c.pageErrors = [...errors];
-    await page.screenshot({ path: path.join(SHOTS, `${vp}-${key}.jpg`), type: "jpeg", quality: 70 });
+    await page.screenshot({ path: path.join(SHOTS, `${PREFIX}${vp}-${key}.jpg`), type: "jpeg", quality: 70 });
     if (vp === "desktop" && ["home", "product-drink", "faq"].includes(key))
-      await page.screenshot({ path: path.join(SHOTS, `${vp}-${key}-full.jpg`), type: "jpeg", quality: 55, fullPage: true });
+      await page.screenshot({ path: path.join(SHOTS, `${PREFIX}${vp}-${key}-full.jpg`), type: "jpeg", quality: 55, fullPage: true });
     (out.pages[key] ||= { path: p })[vp] = c;
     console.log(`${vp.padEnd(7)} ${key.padEnd(14)} ${c.status} h1:${c.h1Count}${c.h1Visible ? "" : "(not visible)"} fields:${c.unlabeledFields}/${c.fields} small:${c.smallTargets}/${c.targets} nameless:${c.namelessTargets} skips:${c.headingSkips} overflow:${c.overflowX} img:${c.imagesNoAlt}/${c.images} ${c.transferKB}KB ${c.requests}req lcp:${c.lcpMs}`);
     await new Promise((r) => setTimeout(r, 500));
@@ -170,17 +187,17 @@ for (const [vp, size] of Object.entries(VIEWPORTS)) {
     await page.goto(BASE + "/", { waitUntil: "load" });
     await page.waitForTimeout(1200);
     const opened = await page
-      .locator(".yb-mnav-burger:visible, .wp-block-navigation__responsive-container-open:visible").first().click({ timeout: 4000 })
+      .locator(".yb-mnav-burger:visible, .wp-block-navigation__responsive-container-open:visible, .mobile-menu-toggle:visible, .wpex-mobile-menu-toggle:visible").first().click({ timeout: 4000 })
       .then(() => true)
       .catch(() => false);
     await page.waitForTimeout(800);
     out.mobileMenu = { opened };
-    if (opened) await page.screenshot({ path: path.join(SHOTS, `mobile-menu.jpg`), type: "jpeg", quality: 70 });
+    if (opened) await page.screenshot({ path: path.join(SHOTS, `${PREFIX}mobile-menu.jpg`), type: "jpeg", quality: 70 });
   }
   await ctx.close();
 }
 await browser.close();
 await mkdir(path.join(ROOT, "crawls"), { recursive: true });
-await writeFile(path.join(ROOT, "crawls", `uiux-${day}.json`), JSON.stringify(out, null, 2) + "\n");
+await writeFile(path.join(ROOT, "crawls", `uiux-${PREFIX}${day}.json`), JSON.stringify(out, null, 2) + "\n");
 console.log(JSON.stringify(out.ageGate, null, 1));
-console.log(`Wrote crawls/uiux-${day}.json`);
+console.log(`Wrote crawls/uiux-${PREFIX}${day}.json`);
