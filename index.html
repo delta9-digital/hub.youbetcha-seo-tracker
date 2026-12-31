@@ -24,6 +24,10 @@ h1 span{color:var(--yellow)}
 .lede{max-width:760px;color:rgba(255,255,255,.88);font-size:16px}
 .meta{font:11px 'DM Mono',monospace;letter-spacing:.08em;color:rgba(255,255,255,.65);margin-top:14px}
 .meta a{color:var(--yellow)}
+.sites{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.sites a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:13px Inter,sans-serif;color:var(--white);border:1px solid rgba(216,197,176,.5);border-radius:999px;padding:7px 14px;min-height:36px}
+.sites a:hover{border-color:var(--yellow)}
+.sites b{font:10.5px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);font-weight:500}
 nav.tabs{position:sticky;top:0;z-index:5;background:var(--green-deep);display:flex;gap:6px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid rgba(216,197,176,.35);margin-bottom:28px}
 nav.tabs button{font:12px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--white);border:1px solid rgba(216,197,176,.45);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:36px}
 nav.tabs button[aria-selected=true]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
@@ -128,6 +132,7 @@ footer dl{margin:12px 0 0;max-width:820px}footer dt{color:var(--yellow);margin-t
   <div class="tag">Old site vs new site · SEO / GEO / AEO audit · UI/UX audit · Plan</div>
   <p class="lede">Where the live site stands, what the Nov 23 audits found, what a Dec 28 re-check shows, and how far the plan has come. Everything on this page comes from <code>data.json</code>; change a status there and the page updates.</p>
   <div class="meta" id="meta"></div>
+  <div class="sites" id="sites"></div>
 </header>
 
 <nav class="tabs" role="tablist" aria-label="Sections">
@@ -346,7 +351,8 @@ function tabs(){
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   TASKS=Object.fromEntries(tasksOf(d).map(t=>[t.id,t]));
   const seo=d.audits.find(a=>a.kind==="seo"), ux=d.audits.find(a=>a.kind==="uiux");
-  document.getElementById("meta").innerHTML=`Audit ${fmtDate(d.meta.auditDate)} · Last crawl ${fmtDate(d.meta.lastCrawl)} · Updated ${fmtDate(d.meta.lastUpdated)} · <a href="${d.meta.live}">live site</a> · Prepared by ${esc(d.meta.preparedBy)} for ${esc(d.meta.client)}`;
+  document.getElementById("meta").innerHTML=`Audit ${fmtDate(d.meta.auditDate)} · Last crawl ${fmtDate(d.meta.lastCrawl)} · Updated ${fmtDate(d.meta.lastUpdated)} · Prepared by ${esc(d.meta.preparedBy)} for ${esc(d.meta.client)}`;
+  document.getElementById("sites").innerHTML=[["New site (live)",d.meta.live],["Old site",d.meta.old]].map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener"><b>${l}</b>${esc(new URL(u).host)} ↗</a>`).join("");
   const set=(id,html)=>document.getElementById(id).innerHTML=html;
   set("overview",renderOverview(d)); set("compare",renderCompare(d));
   set("seo-audit",seo?renderSeoAudit(seo,d):"<p>No SEO audit in data.json.</p>");
