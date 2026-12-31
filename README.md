@@ -12,6 +12,7 @@ Prepared by D9D (Delta 9 Digital) for North Star Hemp.
 | Old vs new site | `#compare` | Old site (Nov 23), new site (Nov 23) and new site now; the 13 redirects; pages that should not be public |
 | SEO audit | `#seo-audit` | The Nov 23 SEO / GEO / AEO audit, re-checked Dec 28, with an "after the plan" column |
 | UI/UX audit | `#uiux-audit` | The Dec 28 UI/UX audit: scorecard, screenshots, page by page, age gate, accessibility checks |
+| Catch-up plan | `#catchup` | The Dec 30 plan for the four areas where the new site trails the old one (speed, shopping path, mobile, accessibility): causes, targets and fixes in order. Data: `catchup` in data.json, measurements in `crawls/catchup-2026-12-30.json` |
 | Keywords & competitors | `#keywords` | Keyword opportunities and the Minny Grown / BRĒZ comparison |
 | Pages | `#pages` | Every sitemap URL except tag/category archives, with status, words, H1 count and missing alt |
 | Plan | `#plan` | Phase 0 quick wins to Phase 3 authority, plus client inputs and KPIs |

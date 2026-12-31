@@ -1,0 +1,2288 @@
+{
+ "date": "2026-12-30",
+ "note": "Lab measurements behind the catch-up plan. Fresh browser, analytics blocked, age gate pre-answered. Mobile 390x844, desktop 1280x800. One test item was added to the cart and removed again; no order was submitted.",
+ "weight": {
+  "home-mobile": {
+   "by": {
+    "css": {
+     "n": 24,
+     "kb": 141
+    },
+    "other": {
+     "n": 4,
+     "kb": 2
+    },
+    "js": {
+     "n": 90,
+     "kb": 1340
+    },
+    "image": {
+     "n": 27,
+     "kb": 4500
+    },
+    "font": {
+     "n": 5,
+     "kb": 415
+    },
+    "video": {
+     "n": 2,
+     "kb": 38
+    }
+   },
+   "totalKB": 6922,
+   "htmlKB": 488,
+   "htmlDecodedKB": 2771,
+   "ttfb": 315,
+   "dcl": 1664,
+   "load": 2137,
+   "lcp": {
+    "t": 7304,
+    "tag": "IMG",
+    "src": "IMG_3303-scaled.jpg",
+    "size": 141229,
+    "cls": "wp-image-2035 not-transparent"
+   },
+   "cls": 0.05679563728820857,
+   "top": [
+    {
+     "kb": 1607,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/Carpe-Diem-Unrestricted-Marketing-177.webp"
+    },
+    {
+     "kb": 1124,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/11/188.jpg"
+    },
+    {
+     "kb": 448,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/04/IMG_3303-scaled.jpg"
+    },
+    {
+     "kb": 359,
+     "k": "js",
+     "u": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js"
+    },
+    {
+     "kb": 267,
+     "k": "js",
+     "u": "/wp-includes/js/dist/components.min.js?ver=9b751f17060211272a5c"
+    },
+    {
+     "kb": 260,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/group.avif"
+    },
+    {
+     "kb": 253,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/04/NSH_YouBetcha_HempBeverage_Lifestyle_Yard_3.jpg"
+    },
+    {
+     "kb": 208,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/group2.avif"
+    },
+    {
+     "kb": 155,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Regular.ttf"
+    },
+    {
+     "kb": 151,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Bold.ttf"
+    },
+    {
+     "kb": 135,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/07/footer-background.png"
+    },
+    {
+     "kb": 132,
+     "k": "image",
+     "u": "/wp-content/uploads/2026/05/yb_crest_green-scaled.webp"
+    },
+    {
+     "kb": 100,
+     "k": "image",
+     "u": "/wp-content/uploads/2026/04/YB_SpringFun_3-1.webp"
+    },
+    {
+     "kb": 72,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/gummy-beverage.avif"
+    },
+    {
+     "kb": 63,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js?ver=37f8d3e434382630fd6"
+    },
+    {
+     "kb": 61,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/DDCHardware-Regular.otf"
+    },
+    {
+     "kb": 57,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-forms/public/applicationBlocksFrontend.js?ver=7.1.5"
+    },
+    {
+     "kb": 48,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/BeverlyDriveRight-Bold.otf"
+    }
+   ],
+   "imgInfo": {
+    "total": 87,
+    "lazy": 38,
+    "eager": 49,
+    "inHeader": 3,
+    "headerEager": 3,
+    "inViewport": 5,
+    "noDims": 46,
+    "oversized": 16,
+    "nonModern": 2,
+    "noSrcset": 34
+   },
+   "blockingCss": 23,
+   "blockingJs": 6,
+   "scripts": 82,
+   "inlineStyleKB": 266,
+   "fonts": [
+    "Inter-VariableFont_slnt,wght.woff2 0kb",
+    "Poppins-Bold.ttf 151kb",
+    "DDCHardware-Regular.otf 61kb",
+    "BeverlyDriveRight-Bold.otf 48kb",
+    "Poppins-Regular.ttf 155kb"
+   ],
+   "preloads": [],
+   "third": {
+    "fonts.googleapis.com": {
+     "n": 1,
+     "kb": 1
+    },
+    "cdnjs.cloudflare.com": {
+     "n": 1,
+     "kb": 19
+    },
+    "www.googletagmanager.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "static.klaviyo.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.google.com": {
+     "n": 2,
+     "kb": 0
+    },
+    "youbetchacannabis.delta9.digital": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.gstatic.com": {
+     "n": 1,
+     "kb": 359
+    },
+    "s.w.org": {
+     "n": 9,
+     "kb": 0
+    }
+   },
+   "domNodes": 4439,
+   "headerNodes": 175,
+   "cache": {
+    "long": 139,
+    "short": 2,
+    "day+": 1
+   },
+   "uncompressedText": 3,
+   "layout": {
+    "vh": 844,
+    "bannerH": 23224,
+    "headerBottom": 142,
+    "headerSticky": "sticky/sticky",
+    "titleY": null,
+    "priceY": 1777,
+    "addToCartY": 1901,
+    "addToCartText": "ADD TO CART",
+    "pageH": 23224
+   },
+   "footer": {
+    "links": 46,
+    "under24": 41,
+    "heights": [
+     17,
+     20,
+     21,
+     28,
+     33,
+     36,
+     121
+    ],
+    "fontSizes": [
+     "12px",
+     "14.3752px",
+     "36px",
+     "14.1253px",
+     "16.1253px"
+    ]
+   }
+  },
+  "product-mobile": {
+   "by": {
+    "css": {
+     "n": 24,
+     "kb": 140
+    },
+    "other": {
+     "n": 4,
+     "kb": 2
+    },
+    "js": {
+     "n": 92,
+     "kb": 1334
+    },
+    "image": {
+     "n": 15,
+     "kb": 437
+    },
+    "font": {
+     "n": 5,
+     "kb": 415
+    }
+   },
+   "totalKB": 2661,
+   "htmlKB": 334,
+   "htmlDecodedKB": 1845,
+   "ttfb": 2397,
+   "dcl": 3493,
+   "load": 3833,
+   "lcp": {
+    "t": 3416,
+    "tag": "IMG",
+    "src": "yb_can_mockup_blood_orange-2-1.webp",
+    "size": 84925,
+    "cls": ""
+   },
+   "cls": 0.333778770994846,
+   "top": [
+    {
+     "kb": 359,
+     "k": "js",
+     "u": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js"
+    },
+    {
+     "kb": 267,
+     "k": "js",
+     "u": "/wp-includes/js/dist/components.min.js?ver=9b751f17060211272a5c"
+    },
+    {
+     "kb": 155,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Regular.ttf"
+    },
+    {
+     "kb": 151,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Bold.ttf"
+    },
+    {
+     "kb": 135,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/07/footer-background.png"
+    },
+    {
+     "kb": 132,
+     "k": "image",
+     "u": "/wp-content/uploads/2026/05/yb_crest_green-scaled.webp"
+    },
+    {
+     "kb": 63,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js?ver=37f8d3e434382630fd6"
+    },
+    {
+     "kb": 61,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/DDCHardware-Regular.otf"
+    },
+    {
+     "kb": 57,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-forms/public/applicationBlocksFrontend.js?ver=7.1.5"
+    },
+    {
+     "kb": 55,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/11/YBBloodOrangeLime-2048x2048-1.webp"
+    },
+    {
+     "kb": 48,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/BeverlyDriveRight-Bold.otf"
+    },
+    {
+     "kb": 43,
+     "k": "js",
+     "u": "/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1"
+    },
+    {
+     "kb": 41,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js?ver=24604b4774874814"
+    },
+    {
+     "kb": 37,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-blocks-plugin/public/applicationBlocksFrontend-726b902ff165dfff5c1b.js?ver="
+    },
+    {
+     "kb": 31,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce-wholesale-pricing/public/js/jquery.dataTables.min.js?ver=1.1.0"
+    },
+    {
+     "kb": 30,
+     "k": "js",
+     "u": "/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+    },
+    {
+     "kb": 25,
+     "k": "js",
+     "u": "/wp-includes/js/dist/date.min.js?ver=8173fc0fc12b7bb7eaf0"
+    },
+    {
+     "kb": 24,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js?ver=ddd31930662f1a5ed7aa"
+    }
+   ],
+   "imgInfo": {
+    "total": 45,
+    "lazy": 29,
+    "eager": 16,
+    "inHeader": 3,
+    "headerEager": 1,
+    "inViewport": 7,
+    "noDims": 15,
+    "oversized": 5,
+    "nonModern": 0,
+    "noSrcset": 12
+   },
+   "blockingCss": 23,
+   "blockingJs": 6,
+   "scripts": 86,
+   "inlineStyleKB": 156,
+   "fonts": [
+    "Poppins-Regular.ttf 155kb",
+    "Inter-VariableFont_slnt,wght.woff2 0kb",
+    "DDCHardware-Regular.otf 61kb",
+    "Poppins-Bold.ttf 151kb",
+    "BeverlyDriveRight-Bold.otf 48kb"
+   ],
+   "preloads": [],
+   "third": {
+    "fonts.googleapis.com": {
+     "n": 1,
+     "kb": 1
+    },
+    "cdnjs.cloudflare.com": {
+     "n": 1,
+     "kb": 19
+    },
+    "www.googletagmanager.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "static.klaviyo.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.google.com": {
+     "n": 2,
+     "kb": 0
+    },
+    "youbetchacannabis.delta9.digital": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.gstatic.com": {
+     "n": 1,
+     "kb": 359
+    },
+    "s.w.org": {
+     "n": 3,
+     "kb": 0
+    }
+   },
+   "domNodes": 1836,
+   "headerNodes": 175,
+   "cache": {
+    "long": 131,
+    "short": 2,
+    "day+": 1
+   },
+   "uncompressedText": 2,
+   "layout": {
+    "vh": 844,
+    "bannerH": 142,
+    "headerBottom": 142,
+    "headerSticky": "sticky/sticky",
+    "titleY": 1922,
+    "titleText": "Blood Orange Lime",
+    "priceY": 1977,
+    "addToCartY": 2122,
+    "addToCartText": "Add To Cart",
+    "pageH": 11684
+   },
+   "contrast": {
+    "desc": {
+     "r": 1.72,
+     "fg": "rgb(211, 229, 173)",
+     "bg": "rgb(246,145,84)",
+     "size": "14px",
+     "weight": "600"
+    },
+    "tabInactive": {
+     "r": 1.39,
+     "fg": "rgb(211, 229, 173)",
+     "bg": "rgb(241,175,136)",
+     "size": "14px",
+     "weight": "600"
+    },
+    "tabInactive2": {
+     "r": 1.39,
+     "fg": "rgb(211, 229, 173)",
+     "bg": "rgb(241,175,136)",
+     "size": "14px",
+     "weight": "600"
+    },
+    "tabActive": {
+     "r": 2.18,
+     "fg": "rgb(243, 112, 33)",
+     "bg": "rgb(211,229,173)",
+     "size": "14px",
+     "weight": "600"
+    },
+    "price": {
+     "r": 5.46,
+     "fg": "rgb(65, 115, 96)",
+     "bg": "rgb(255,255,255)",
+     "size": "30px",
+     "weight": "700"
+    },
+    "addToCart": {
+     "r": 5.46,
+     "fg": "rgb(255, 255, 255)",
+     "bg": "rgb(65,115,96)",
+     "size": "16px",
+     "weight": "700"
+    },
+    "footerLink": {
+     "r": 4.54,
+     "fg": "rgb(65, 115, 96)",
+     "bg": "rgb(234,234,234)",
+     "size": "12px",
+     "weight": "400"
+    }
+   }
+  },
+  "drinks-mobile": {
+   "by": {
+    "css": {
+     "n": 24,
+     "kb": 141
+    },
+    "other": {
+     "n": 4,
+     "kb": 2
+    },
+    "js": {
+     "n": 88,
+     "kb": 1311
+    },
+    "image": {
+     "n": 25,
+     "kb": 2119
+    },
+    "font": {
+     "n": 5,
+     "kb": 415
+    },
+    "video": {
+     "n": 2,
+     "kb": 38
+    }
+   },
+   "totalKB": 4387,
+   "htmlKB": 363,
+   "htmlDecodedKB": 1995,
+   "ttfb": 4107,
+   "dcl": 5311,
+   "load": 5697,
+   "lcp": {
+    "t": 4520,
+    "tag": "IMG",
+    "src": "Frame-3.svg",
+    "size": 120250,
+    "cls": "wp-image-1637"
+   },
+   "cls": 0.0002899563044722773,
+   "top": [
+    {
+     "kb": 1607,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/Carpe-Diem-Unrestricted-Marketing-177.webp"
+    },
+    {
+     "kb": 359,
+     "k": "js",
+     "u": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js"
+    },
+    {
+     "kb": 267,
+     "k": "js",
+     "u": "/wp-includes/js/dist/components.min.js?ver=9b751f17060211272a5c"
+    },
+    {
+     "kb": 155,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Regular.ttf"
+    },
+    {
+     "kb": 151,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Bold.ttf"
+    },
+    {
+     "kb": 135,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/07/footer-background.png"
+    },
+    {
+     "kb": 132,
+     "k": "image",
+     "u": "/wp-content/uploads/2026/05/yb_crest_green-scaled.webp"
+    },
+    {
+     "kb": 91,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/04/NSH_YouBetcha_HempBeverage_Lifestyle_Yard_4.jpg"
+    },
+    {
+     "kb": 63,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js?ver=37f8d3e434382630fd6"
+    },
+    {
+     "kb": 61,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/DDCHardware-Regular.otf"
+    },
+    {
+     "kb": 57,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-forms/public/applicationBlocksFrontend.js?ver=7.1.5"
+    },
+    {
+     "kb": 50,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/12/grown-in-minnesota.svg"
+    },
+    {
+     "kb": 48,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/BeverlyDriveRight-Bold.otf"
+    },
+    {
+     "kb": 43,
+     "k": "js",
+     "u": "/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1"
+    },
+    {
+     "kb": 41,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js?ver=24604b4774874814"
+    },
+    {
+     "kb": 37,
+     "k": "video",
+     "u": "/wp-content/uploads/2025/03/For-Fun.mp4"
+    },
+    {
+     "kb": 37,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-blocks-plugin/public/applicationBlocksFrontend-726b902ff165dfff5c1b.js?ver="
+    },
+    {
+     "kb": 31,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce-wholesale-pricing/public/js/jquery.dataTables.min.js?ver=1.1.0"
+    }
+   ],
+   "imgInfo": {
+    "total": 96,
+    "lazy": 48,
+    "eager": 48,
+    "inHeader": 3,
+    "headerEager": 3,
+    "inViewport": 7,
+    "noDims": 45,
+    "oversized": 33,
+    "nonModern": 1,
+    "noSrcset": 33
+   },
+   "blockingCss": 23,
+   "blockingJs": 6,
+   "scripts": 82,
+   "inlineStyleKB": 190,
+   "fonts": [
+    "Inter-VariableFont_slnt,wght.woff2 0kb",
+    "Poppins-Bold.ttf 151kb",
+    "BeverlyDriveRight-Bold.otf 48kb",
+    "DDCHardware-Regular.otf 61kb",
+    "Poppins-Regular.ttf 155kb"
+   ],
+   "preloads": [],
+   "third": {
+    "fonts.googleapis.com": {
+     "n": 1,
+     "kb": 1
+    },
+    "cdnjs.cloudflare.com": {
+     "n": 1,
+     "kb": 19
+    },
+    "www.googletagmanager.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "static.klaviyo.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.google.com": {
+     "n": 2,
+     "kb": 0
+    },
+    "youbetchacannabis.delta9.digital": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.gstatic.com": {
+     "n": 1,
+     "kb": 359
+    },
+    "s.w.org": {
+     "n": 9,
+     "kb": 0
+    }
+   },
+   "domNodes": 2882,
+   "headerNodes": 175,
+   "cache": {
+    "long": 138,
+    "short": 2,
+    "day+": 1
+   },
+   "uncompressedText": 3
+  },
+  "home-desktop": {
+   "by": {
+    "css": {
+     "n": 24,
+     "kb": 141
+    },
+    "other": {
+     "n": 4,
+     "kb": 2
+    },
+    "js": {
+     "n": 90,
+     "kb": 1340
+    },
+    "image": {
+     "n": 39,
+     "kb": 4693
+    },
+    "font": {
+     "n": 5,
+     "kb": 415
+    },
+    "video": {
+     "n": 2,
+     "kb": 38
+    }
+   },
+   "totalKB": 7116,
+   "htmlKB": 488,
+   "htmlDecodedKB": 2771,
+   "ttfb": 247,
+   "dcl": 1627,
+   "load": 2052,
+   "lcp": {
+    "t": 7352,
+    "tag": "IMG",
+    "src": "IMG_3303-scaled.jpg",
+    "size": 350445,
+    "cls": "wp-image-2035 not-transparent"
+   },
+   "cls": 0.0068970754861831665,
+   "top": [
+    {
+     "kb": 1607,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/Carpe-Diem-Unrestricted-Marketing-177.webp"
+    },
+    {
+     "kb": 1124,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/11/188.jpg"
+    },
+    {
+     "kb": 448,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/04/IMG_3303-scaled.jpg"
+    },
+    {
+     "kb": 359,
+     "k": "js",
+     "u": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js"
+    },
+    {
+     "kb": 267,
+     "k": "js",
+     "u": "/wp-includes/js/dist/components.min.js?ver=9b751f17060211272a5c"
+    },
+    {
+     "kb": 260,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/group.avif"
+    },
+    {
+     "kb": 253,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/04/NSH_YouBetcha_HempBeverage_Lifestyle_Yard_3.jpg"
+    },
+    {
+     "kb": 208,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/group2.avif"
+    },
+    {
+     "kb": 155,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Regular.ttf"
+    },
+    {
+     "kb": 151,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Bold.ttf"
+    },
+    {
+     "kb": 135,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/07/footer-background.png"
+    },
+    {
+     "kb": 132,
+     "k": "image",
+     "u": "/wp-content/uploads/2026/05/yb_crest_green-scaled.webp"
+    },
+    {
+     "kb": 100,
+     "k": "image",
+     "u": "/wp-content/uploads/2026/04/YB_SpringFun_3-1.webp"
+    },
+    {
+     "kb": 72,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/gummy-beverage.avif"
+    },
+    {
+     "kb": 63,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js?ver=37f8d3e434382630fd6"
+    },
+    {
+     "kb": 61,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/DDCHardware-Regular.otf"
+    },
+    {
+     "kb": 57,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-forms/public/applicationBlocksFrontend.js?ver=7.1.5"
+    },
+    {
+     "kb": 48,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/BeverlyDriveRight-Bold.otf"
+    }
+   ],
+   "imgInfo": {
+    "total": 87,
+    "lazy": 38,
+    "eager": 49,
+    "inHeader": 3,
+    "headerEager": 3,
+    "inViewport": 5,
+    "noDims": 46,
+    "oversized": 14,
+    "nonModern": 2,
+    "noSrcset": 34
+   },
+   "blockingCss": 23,
+   "blockingJs": 6,
+   "scripts": 82,
+   "inlineStyleKB": 266,
+   "fonts": [
+    "Poppins-Bold.ttf 151kb",
+    "Poppins-Regular.ttf 155kb",
+    "DDCHardware-Regular.otf 61kb",
+    "BeverlyDriveRight-Bold.otf 48kb",
+    "Inter-VariableFont_slnt,wght.woff2 0kb"
+   ],
+   "preloads": [],
+   "third": {
+    "fonts.googleapis.com": {
+     "n": 1,
+     "kb": 1
+    },
+    "cdnjs.cloudflare.com": {
+     "n": 1,
+     "kb": 19
+    },
+    "www.googletagmanager.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "static.klaviyo.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.google.com": {
+     "n": 2,
+     "kb": 0
+    },
+    "youbetchacannabis.delta9.digital": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.gstatic.com": {
+     "n": 1,
+     "kb": 359
+    },
+    "s.w.org": {
+     "n": 9,
+     "kb": 0
+    }
+   },
+   "domNodes": 4439,
+   "headerNodes": 175,
+   "cache": {
+    "long": 151,
+    "short": 2,
+    "day+": 1
+   },
+   "uncompressedText": 3,
+   "layout": {
+    "vh": 800,
+    "bannerH": 14392,
+    "headerBottom": 142,
+    "headerSticky": "sticky/sticky",
+    "titleY": null,
+    "priceY": 1686,
+    "addToCartY": 1812,
+    "addToCartText": "ADD TO CART",
+    "pageH": 14392
+   }
+  },
+  "product-desktop": {
+   "by": {
+    "css": {
+     "n": 24,
+     "kb": 140
+    },
+    "other": {
+     "n": 4,
+     "kb": 2
+    },
+    "js": {
+     "n": 91,
+     "kb": 1331
+    },
+    "image": {
+     "n": 24,
+     "kb": 517
+    },
+    "font": {
+     "n": 5,
+     "kb": 415
+    }
+   },
+   "totalKB": 2738,
+   "htmlKB": 334,
+   "htmlDecodedKB": 1845,
+   "ttfb": 362,
+   "dcl": 1503,
+   "load": 1897,
+   "lcp": {
+    "t": 828,
+    "tag": "P",
+    "src": "",
+    "size": 105986,
+    "cls": ""
+   },
+   "cls": 0.0009309104919433594,
+   "top": [
+    {
+     "kb": 359,
+     "k": "js",
+     "u": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js"
+    },
+    {
+     "kb": 267,
+     "k": "js",
+     "u": "/wp-includes/js/dist/components.min.js?ver=9b751f17060211272a5c"
+    },
+    {
+     "kb": 155,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Regular.ttf"
+    },
+    {
+     "kb": 151,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Bold.ttf"
+    },
+    {
+     "kb": 135,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/07/footer-background.png"
+    },
+    {
+     "kb": 132,
+     "k": "image",
+     "u": "/wp-content/uploads/2026/05/yb_crest_green-scaled.webp"
+    },
+    {
+     "kb": 63,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js?ver=37f8d3e434382630fd6"
+    },
+    {
+     "kb": 61,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/DDCHardware-Regular.otf"
+    },
+    {
+     "kb": 57,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-forms/public/applicationBlocksFrontend.js?ver=7.1.5"
+    },
+    {
+     "kb": 50,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/12/grown-in-minnesota.svg"
+    },
+    {
+     "kb": 48,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/BeverlyDriveRight-Bold.otf"
+    },
+    {
+     "kb": 43,
+     "k": "js",
+     "u": "/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1"
+    },
+    {
+     "kb": 41,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js?ver=24604b4774874814"
+    },
+    {
+     "kb": 37,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-blocks-plugin/public/applicationBlocksFrontend-726b902ff165dfff5c1b.js?ver="
+    },
+    {
+     "kb": 31,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce-wholesale-pricing/public/js/jquery.dataTables.min.js?ver=1.1.0"
+    },
+    {
+     "kb": 30,
+     "k": "js",
+     "u": "/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+    },
+    {
+     "kb": 25,
+     "k": "js",
+     "u": "/wp-includes/js/dist/date.min.js?ver=8173fc0fc12b7bb7eaf0"
+    },
+    {
+     "kb": 24,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js?ver=ddd31930662f1a5ed7aa"
+    }
+   ],
+   "imgInfo": {
+    "total": 45,
+    "lazy": 29,
+    "eager": 16,
+    "inHeader": 3,
+    "headerEager": 1,
+    "inViewport": 9,
+    "noDims": 15,
+    "oversized": 4,
+    "nonModern": 0,
+    "noSrcset": 12
+   },
+   "blockingCss": 23,
+   "blockingJs": 6,
+   "scripts": 86,
+   "inlineStyleKB": 156,
+   "fonts": [
+    "Inter-VariableFont_slnt,wght.woff2 0kb",
+    "Poppins-Regular.ttf 155kb",
+    "Poppins-Bold.ttf 151kb",
+    "BeverlyDriveRight-Bold.otf 48kb",
+    "DDCHardware-Regular.otf 61kb"
+   ],
+   "preloads": [],
+   "third": {
+    "fonts.googleapis.com": {
+     "n": 1,
+     "kb": 1
+    },
+    "cdnjs.cloudflare.com": {
+     "n": 1,
+     "kb": 19
+    },
+    "www.googletagmanager.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "static.klaviyo.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.google.com": {
+     "n": 2,
+     "kb": 0
+    },
+    "youbetchacannabis.delta9.digital": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.gstatic.com": {
+     "n": 1,
+     "kb": 359
+    },
+    "s.w.org": {
+     "n": 3,
+     "kb": 0
+    }
+   },
+   "domNodes": 1835,
+   "headerNodes": 175,
+   "cache": {
+    "long": 139,
+    "short": 2,
+    "day+": 1
+   },
+   "uncompressedText": 2,
+   "layout": {
+    "vh": 800,
+    "bannerH": 142,
+    "headerBottom": 142,
+    "headerSticky": "sticky/sticky",
+    "titleY": 773,
+    "titleText": "Blood Orange Lime",
+    "priceY": 773,
+    "addToCartY": 918,
+    "addToCartText": "Add To Cart",
+    "pageH": 6673
+   },
+   "contrast": {
+    "desc": {
+     "r": 1.72,
+     "fg": "rgb(211, 229, 173)",
+     "bg": "rgb(246,145,84)",
+     "size": "14px",
+     "weight": "600"
+    },
+    "tabInactive": {
+     "r": 1.39,
+     "fg": "rgb(211, 229, 173)",
+     "bg": "rgb(241,175,136)",
+     "size": "14px",
+     "weight": "600"
+    },
+    "tabInactive2": {
+     "r": 1.39,
+     "fg": "rgb(211, 229, 173)",
+     "bg": "rgb(241,175,136)",
+     "size": "14px",
+     "weight": "600"
+    },
+    "tabActive": {
+     "r": 2.18,
+     "fg": "rgb(243, 112, 33)",
+     "bg": "rgb(211,229,173)",
+     "size": "14px",
+     "weight": "600"
+    },
+    "price": {
+     "r": 5.46,
+     "fg": "rgb(65, 115, 96)",
+     "bg": "rgb(255,255,255)",
+     "size": "30px",
+     "weight": "700"
+    },
+    "addToCart": {
+     "r": 5.46,
+     "fg": "rgb(255, 255, 255)",
+     "bg": "rgb(65,115,96)",
+     "size": "16px",
+     "weight": "700"
+    },
+    "navLink": {
+     "r": 3.21,
+     "fg": "rgb(255, 255, 255)",
+     "bg": "rgb(114,151,137)",
+     "size": "15.7184px",
+     "weight": "600"
+    },
+    "footerLink": {
+     "r": 4.54,
+     "fg": "rgb(65, 115, 96)",
+     "bg": "rgb(234,234,234)",
+     "size": "12px",
+     "weight": "400"
+    }
+   }
+  },
+  "drinks-desktop": {
+   "by": {
+    "css": {
+     "n": 24,
+     "kb": 141
+    },
+    "other": {
+     "n": 4,
+     "kb": 2
+    },
+    "js": {
+     "n": 88,
+     "kb": 1311
+    },
+    "image": {
+     "n": 34,
+     "kb": 2248
+    },
+    "font": {
+     "n": 5,
+     "kb": 415
+    },
+    "video": {
+     "n": 2,
+     "kb": 38
+    }
+   },
+   "totalKB": 4516,
+   "htmlKB": 363,
+   "htmlDecodedKB": 1995,
+   "ttfb": 240,
+   "dcl": 1452,
+   "load": 1867,
+   "lcp": {
+    "t": 676,
+    "tag": "IMG",
+    "src": "NSH_YouBetcha_HempBeverage_Lifestyle_Yard_4.jpg",
+    "size": 295104,
+    "cls": "wp-block-cover__image-background wp-image-2107 size-full not"
+   },
+   "cls": 0.006258593606948852,
+   "top": [
+    {
+     "kb": 1607,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/05/Carpe-Diem-Unrestricted-Marketing-177.webp"
+    },
+    {
+     "kb": 359,
+     "k": "js",
+     "u": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js"
+    },
+    {
+     "kb": 267,
+     "k": "js",
+     "u": "/wp-includes/js/dist/components.min.js?ver=9b751f17060211272a5c"
+    },
+    {
+     "kb": 155,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Regular.ttf"
+    },
+    {
+     "kb": 151,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/Poppins/Poppins-Bold.ttf"
+    },
+    {
+     "kb": 135,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/07/footer-background.png"
+    },
+    {
+     "kb": 132,
+     "k": "image",
+     "u": "/wp-content/uploads/2026/05/yb_crest_green-scaled.webp"
+    },
+    {
+     "kb": 91,
+     "k": "image",
+     "u": "/wp-content/uploads/2025/04/NSH_YouBetcha_HempBeverage_Lifestyle_Yard_4.jpg"
+    },
+    {
+     "kb": 63,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js?ver=37f8d3e434382630fd6"
+    },
+    {
+     "kb": 61,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/DDCHardware-Regular.otf"
+    },
+    {
+     "kb": 57,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-forms/public/applicationBlocksFrontend.js?ver=7.1.5"
+    },
+    {
+     "kb": 50,
+     "k": "image",
+     "u": "/wp-content/uploads/2024/12/grown-in-minnesota.svg"
+    },
+    {
+     "kb": 48,
+     "k": "font",
+     "u": "/wp-content/themes/youbetcha-blocks-theme/assets/fonts/BeverlyDriveRight-Bold.otf"
+    },
+    {
+     "kb": 43,
+     "k": "js",
+     "u": "/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1"
+    },
+    {
+     "kb": 41,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js?ver=24604b4774874814"
+    },
+    {
+     "kb": 37,
+     "k": "video",
+     "u": "/wp-content/uploads/2025/03/For-Fun.mp4"
+    },
+    {
+     "kb": 37,
+     "k": "js",
+     "u": "/wp-content/plugins/delta9-digital-blocks-plugin/public/applicationBlocksFrontend-726b902ff165dfff5c1b.js?ver="
+    },
+    {
+     "kb": 31,
+     "k": "js",
+     "u": "/wp-content/plugins/woocommerce-wholesale-pricing/public/js/jquery.dataTables.min.js?ver=1.1.0"
+    }
+   ],
+   "imgInfo": {
+    "total": 96,
+    "lazy": 48,
+    "eager": 48,
+    "inHeader": 3,
+    "headerEager": 3,
+    "inViewport": 9,
+    "noDims": 45,
+    "oversized": 13,
+    "nonModern": 1,
+    "noSrcset": 33
+   },
+   "blockingCss": 23,
+   "blockingJs": 6,
+   "scripts": 82,
+   "inlineStyleKB": 190,
+   "fonts": [
+    "Inter-VariableFont_slnt,wght.woff2 0kb",
+    "DDCHardware-Regular.otf 61kb",
+    "BeverlyDriveRight-Bold.otf 48kb",
+    "Poppins-Bold.ttf 151kb",
+    "Poppins-Regular.ttf 155kb"
+   ],
+   "preloads": [],
+   "third": {
+    "fonts.googleapis.com": {
+     "n": 1,
+     "kb": 1
+    },
+    "cdnjs.cloudflare.com": {
+     "n": 1,
+     "kb": 19
+    },
+    "www.googletagmanager.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "static.klaviyo.com": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.google.com": {
+     "n": 2,
+     "kb": 0
+    },
+    "youbetchacannabis.delta9.digital": {
+     "n": 1,
+     "kb": 0
+    },
+    "www.gstatic.com": {
+     "n": 1,
+     "kb": 359
+    },
+    "s.w.org": {
+     "n": 9,
+     "kb": 0
+    }
+   },
+   "domNodes": 2882,
+   "headerNodes": 175,
+   "cache": {
+    "long": 147,
+    "short": 2,
+    "day+": 1
+   },
+   "uncompressedText": 3
+  }
+ },
+ "path": {
+  "home": {
+   "viewport": "width=device-width, initial-scale=1",
+   "lang": "en-US",
+   "header": [
+    {
+     "cls": "wp-block-group alignfull has-global-padding is-lay",
+     "h": 142,
+     "top": 0,
+     "pos": "sticky",
+     "text": "Checkout is Temporarily PAUSED. Need to order? Email info@northstarhem"
+    },
+    {
+     "cls": "wp-block-group alignfull has-white-color has-prima",
+     "h": 78,
+     "top": 0,
+     "pos": "static",
+     "text": "Checkout is Temporarily PAUSED. Need to order? Email info@northstarhem"
+    },
+    {
+     "cls": "wp-block-group alignfull wc-blocks-pattern-header-",
+     "h": 64,
+     "top": 78,
+     "pos": "relative",
+     "text": "Award Winning | Beverages | Yummy | Gummies |  | Day Time |  | Any Time |  | Night Time | "
+    }
+   ],
+   "firstLinks": [],
+   "bg": [
+    {
+     "tag": "DIV",
+     "cls": "wp-block-cover__image-background wp-image-103479 size-full h",
+     "y": 20071,
+     "inHeader": false,
+     "img": "Carpe-Diem-Unrestricted-Marketing-177.webp"
+    },
+    {
+     "tag": "DIV",
+     "cls": "wp-block-group has-white-color has-primary-background-color ",
+     "y": 21895,
+     "inHeader": false,
+     "img": "footer-background.png"
+    }
+   ],
+   "imgs": [
+    {
+     "src": "IMG_3303-scaled.jpg",
+     "nat": "1948x2560",
+     "shown": "376x376",
+     "loading": "auto",
+     "fp": "auto",
+     "y": 468,
+     "inHeader": false,
+     "visible": true,
+     "parent": "block-carousel-item-group js-block-carousel-item-group block-carousel-"
+    },
+    {
+     "src": "188.jpg",
+     "nat": "1441x828",
+     "shown": "390x1056",
+     "loading": "auto",
+     "fp": "auto",
+     "y": 18191,
+     "inHeader": false,
+     "visible": true,
+     "parent": ""
+    },
+    {
+     "src": "yb_crest_white-300x148.webp",
+     "nat": "0x0",
+     "shown": "246x121",
+     "loading": "lazy",
+     "fp": "auto",
+     "y": 21936,
+     "inHeader": false,
+     "visible": true,
+     "parent": "wp-block-template-part"
+    },
+    {
+     "src": "yb_crest_green-scaled.webp",
+     "nat": "2560x1263",
+     "shown": "0x0",
+     "loading": "auto",
+     "fp": "auto",
+     "y": 0,
+     "inHeader": false,
+     "visible": false,
+     "parent": ""
+    }
+   ],
+   "vids": [
+    {
+     "src": "For-Fun.mp4",
+     "autoplay": true,
+     "loop": true,
+     "controls": false,
+     "muted": true,
+     "preload": "metadata",
+     "y": 5483
+    }
+   ],
+   "textUnder12": 0,
+   "inputs": [
+    {
+     "type": "select-one",
+     "name": "",
+     "fs": "20px",
+     "h": 54
+    },
+    {
+     "type": "select-one",
+     "name": "",
+     "fs": "20px",
+     "h": 54
+    },
+    {
+     "type": "select-one",
+     "name": "",
+     "fs": "20px",
+     "h": 54
+    },
+    {
+     "type": "select-one",
+     "name": "",
+     "fs": "20px",
+     "h": 54
+    },
+    {
+     "type": "select-one",
+     "name": "",
+     "fs": "20px",
+     "h": 54
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "fs": "14.1253px",
+     "h": 48
+    }
+   ],
+   "burger": "44x44",
+   "cartIcon": "36x36",
+   "landmarks": {
+    "main": 0,
+    "nav": 1,
+    "navLabelled": 1,
+    "footer": 1
+   },
+   "reducedMotionRules": 30,
+   "animated": 0
+  },
+  "homeAxe": [
+   {
+    "id": "aria-hidden-focus",
+    "impact": "serious",
+    "n": 1,
+    "help": "ARIA hidden element must not be focusable or contain focusable elements",
+    "ex": [
+     ".wc-block-mini-cart__drawer"
+    ]
+   },
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 7,
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "ex": [
+     ".post-1850 > .wp-container-core-group-is-layout-f77ec21e.is-content-justification-stretch.",
+     "div[data-id=\"d28b3210\"] > .wrapper__inner > .block-product-category.product-categories-con"
+    ]
+   },
+   {
+    "id": "link-name",
+    "impact": "serious",
+    "n": 6,
+    "help": "Links must have discernible text",
+    "ex": [
+     ".wp-duotone-ffffff-ffffff-1 > a[href$=\"youbetchacannabis.com/\"]",
+     ".wp-duotone-ffffff-ffffff-3 > a"
+    ]
+   }
+  ],
+  "focus": {
+   "tested": 58,
+   "noIndicator": 0,
+   "ex": []
+  },
+  "menu": [
+   {
+    "t": "info@northstarhemp.com",
+    "href": "mailto:info@northstarhemp.com",
+    "h": 17
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/",
+    "h": 43
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/my-account/",
+    "h": 36
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/all-products/beverages/",
+    "h": 76
+   },
+   {
+    "t": "Award Winning",
+    "href": "https://youbetchacannabis.com/all-products/beverages/",
+    "h": 17
+   },
+   {
+    "t": "Beverages",
+    "href": "https://youbetchacannabis.com/all-products/thc-drinks/",
+    "h": 40
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/all-products/gummies/",
+    "h": 76
+   },
+   {
+    "t": "Yummy",
+    "href": "https://youbetchacannabis.com/all-products/gummies/",
+    "h": 17
+   },
+   {
+    "t": "Gummies",
+    "href": "https://youbetchacannabis.com/all-products/gummies/",
+    "h": 40
+   },
+   {
+    "t": "Day Time",
+    "href": "https://youbetchacannabis.com/product-category/mood/daytime/",
+    "h": 21
+   },
+   {
+    "t": "Any Time",
+    "href": "https://youbetchacannabis.com/product-category/mood/anytime/",
+    "h": 21
+   },
+   {
+    "t": "Night Time",
+    "href": "https://youbetchacannabis.com/product-category/mood/nighttime/",
+    "h": 21
+   },
+   {
+    "t": "SHOP BEVERAGES",
+    "href": "https://youbetchacannabis.com/all-products/thc-drinks/",
+    "h": 41
+   },
+   {
+    "t": "SHOP GUMMIES",
+    "href": "https://youbetchacannabis.com/all-products/thc-gummies/",
+    "h": 41
+   },
+   {
+    "t": "SHOP ALL THC BEVERAGES",
+    "href": "https://youbetchacannabis.com/all-products/thc-drinks/",
+    "h": 60
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/night-time-beverage/",
+    "h": 490
+   },
+   {
+    "t": "Blackberry Lemon",
+    "href": "https://youbetchacannabis.com/product/night-time-beverage/",
+    "h": 37
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/blood-orange-lime/",
+    "h": 490
+   },
+   {
+    "t": "Blood Orange Lime",
+    "href": "https://youbetchacannabis.com/product/blood-orange-lime/",
+    "h": 37
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/hibiscus-mint/",
+    "h": 490
+   },
+   {
+    "t": "Hibiscus Mint",
+    "href": "https://youbetchacannabis.com/product/hibiscus-mint/",
+    "h": 37
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/jasmine-lemon/",
+    "h": 490
+   },
+   {
+    "t": "Jasmine Lemon",
+    "href": "https://youbetchacannabis.com/product/jasmine-lemon/",
+    "h": 37
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/any-time-beverage/",
+    "h": 490
+   },
+   {
+    "t": "Kiwi Strawberry",
+    "href": "https://youbetchacannabis.com/product/any-time-beverage/",
+    "h": 37
+   },
+   {
+    "t": "SHOP ALL THC Gummies",
+    "href": "https://youbetchacannabis.com/all-products/thc-gummies/",
+    "h": 60
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/night-time-sour-cherry-sour-pink-lemonade/",
+    "h": 490
+   },
+   {
+    "t": "Sweet-Cherry Sour-Pink-Lemonad",
+    "href": "https://youbetchacannabis.com/product/night-time-sour-cherry-sour-pink-lemonade/",
+    "h": 73
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-kiwi-sourgreenapple/",
+    "h": 490
+   },
+   {
+    "t": "Strawberry Kiwi & Sour Green A",
+    "href": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-kiwi-sourgreenapple/",
+    "h": 73
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/any-time-gummies-strawberry-watermelon/",
+    "h": 490
+   },
+   {
+    "t": "Strawberry & Watermelon",
+    "href": "https://youbetchacannabis.com/product/any-time-gummies-strawberry-watermelon/",
+    "h": 37
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/night-time-gummies-strawberry-watermelon/",
+    "h": 490
+   },
+   {
+    "t": "Strawberry & Watermelon",
+    "href": "https://youbetchacannabis.com/product/night-time-gummies-strawberry-watermelon/",
+    "h": 37
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-watermelon/",
+    "h": 490
+   },
+   {
+    "t": "Strawberry & Watermelon",
+    "href": "https://youbetchacannabis.com/product/day-time-gummies-strawberry-watermelon/",
+    "h": 37
+   },
+   {
+    "t": "SHOP ALL BEVERAGES",
+    "href": "https://youbetchacannabis.com/all-products/thc-drinks/",
+    "h": 60
+   },
+   {
+    "t": "info@northstarhemp.com",
+    "href": "mailto:info@northstarhemp.com",
+    "h": 20
+   },
+   {
+    "t": "Contact",
+    "href": "https://youbetchacannabis.com/contact-us/",
+    "h": 41
+   },
+   {
+    "t": "Privacy Policy",
+    "href": "https://policies.google.com/privacy",
+    "h": 33
+   },
+   {
+    "t": "Terms of Service",
+    "href": "https://policies.google.com/terms",
+    "h": 17
+   },
+   {
+    "t": "",
+    "href": "https://youbetchacannabis.com/",
+    "h": 121
+   },
+   {
+    "t": "Instagram",
+    "href": "https://www.instagram.com/youbetchaproducts",
+    "h": 36
+   },
+   {
+    "t": "Facebook",
+    "href": "https://www.facebook.com/profile.php?id=100084482901875",
+    "h": 36
+   },
+   {
+    "t": "info@northstarhemp.com",
+    "href": "mailto:info@northstarhemp.com",
+    "h": 20
+   },
+   {
+    "t": "Testing Results",
+    "href": "https://youbetchacannabis.com/testing-results/",
+    "h": 20
+   },
+   {
+    "t": "Wholesale Registration",
+    "href": "https://youbetchacannabis.com/wholesale-registration/",
+    "h": 20
+   },
+   {
+    "t": "Day Time",
+    "href": "https://youbetchacannabis.com/product-category/mood/daytime/",
+    "h": 21
+   },
+   {
+    "t": "Productivity",
+    "href": "/product-category/mood/daytime/productivity/",
+    "h": 20
+   },
+   {
+    "t": "Energizing",
+    "href": "/product-category/mood/daytime/energizing/",
+    "h": 20
+   },
+   {
+    "t": "Uplifting",
+    "href": "/product-category/mood/daytime/uplifting-daytime/",
+    "h": 20
+   },
+   {
+    "t": "Focus",
+    "href": "/product-category/mood/daytime/focus/",
+    "h": 20
+   },
+   {
+    "t": "Social",
+    "href": "/product-category/mood/daytime/social/",
+    "h": 20
+   },
+   {
+    "t": "Active",
+    "href": "/product-category/mood/daytime/active/",
+    "h": 20
+   },
+   {
+    "t": "Any Time",
+    "href": "https://youbetchacannabis.com/product-category/mood/anytime/",
+    "h": 21
+   },
+   {
+    "t": "Easygoing",
+    "href": "/product-category/mood/anytime/easygoing/",
+    "h": 20
+   },
+   {
+    "t": "Social",
+    "href": "/product-category/mood/anytime/social-anytime/",
+    "h": 20
+   },
+   {
+    "t": "Uplifting",
+    "href": "/product-category/mood/anytime/uplifting/",
+    "h": 20
+   },
+   {
+    "t": "Night Time",
+    "href": "https://youbetchacannabis.com/product-category/mood/nighttime/",
+    "h": 21
+   },
+   {
+    "t": "Sleep",
+    "href": "/product-category/mood/nighttime/sleep/",
+    "h": 20
+   },
+   {
+    "t": "Calming",
+    "href": "/product-category/mood/nighttime/calming/",
+    "h": 20
+   },
+   {
+    "t": "Relaxing",
+    "href": "/product-category/mood/nighttime/relaxing/",
+    "h": 20
+   },
+   {
+    "t": "5mg THC",
+    "href": "/product-category/active-ingredients/thc-active-ingredients/5mg-thc-active-ingredients/",
+    "h": 20
+   },
+   {
+    "t": "10mg THC",
+    "href": "/product-category/active-ingredients/thc-active-ingredients/10mg-thc-active-ingredients/",
+    "h": 20
+   },
+   {
+    "t": "5mg CBD",
+    "href": "/product-category/active-ingredients/cbd-active-ingredients/5mg-cbd-active-ingredients/",
+    "h": 20
+   },
+   {
+    "t": "10mg CBD",
+    "href": "/product-category/active-ingredients/cbd-active-ingredients/10mg-cbd-active-ingredients/",
+    "h": 20
+   },
+   {
+    "t": "25mg CBD",
+    "href": "/product-category/active-ingredients/cbd-active-ingredients/25mg-cbd-active-ingredients/",
+    "h": 20
+   },
+   {
+    "t": "5mg CBG",
+    "href": "/product-category/active-ingredients/cbg-active-ingredients/5mg-cbg-active-ingredients/",
+    "h": 20
+   },
+   {
+    "t": "10mg CBG",
+    "href": "/product-category/active-ingredients/cbg-active-ingredients/10mg-cbg-active-ingredients/",
+    "h": 20
+   },
+   {
+    "t": "1mg CBN",
+    "href": "/product-category/active-ingredients/cbn/1mg-cbn/",
+    "h": 20
+   },
+   {
+    "t": "5mg CBN",
+    "href": "/product-category/active-ingredients/cbn/5mg-cbn/",
+    "h": 20
+   },
+   {
+    "t": "Whole Body Wellness",
+    "href": "/product-tag/whole-body-wellness/",
+    "h": 20
+   },
+   {
+    "t": "Aids Digestion",
+    "href": "/product-tag/aids-digestion/",
+    "h": 20
+   },
+   {
+    "t": "Soothe Discomfort",
+    "href": "/product-tag/soothe-discomfort/",
+    "h": 20
+   },
+   {
+    "t": "Energizing",
+    "href": "/product-tag/energizing/",
+    "h": 20
+   },
+   {
+    "t": "Antioxidant",
+    "href": "/product-tag/antioxidant/",
+    "h": 20
+   },
+   {
+    "t": "Sharpens Focus",
+    "href": "/product-tag/sharpens-focus/",
+    "h": 20
+   },
+   {
+    "t": "Increases Stamina",
+    "href": "/product-tag/increases-stamina/",
+    "h": 20
+   },
+   {
+    "t": "Aids Recovery",
+    "href": "/product-tag/aids-recovery/",
+    "h": 20
+   },
+   {
+    "t": "Privacy Policy",
+    "href": "https://youbetchacannabis.com/privacy-policy/",
+    "h": 17
+   },
+   {
+    "t": "Disclaimer",
+    "href": "https://youbetchacannabis.com/disclaimer/",
+    "h": 17
+   },
+   {
+    "t": "Terms of Service",
+    "href": "/terms-of-service/",
+    "h": 17
+   },
+   {
+    "t": "Cookie Settings",
+    "href": "/terms-of-service/",
+    "h": 17
+   },
+   {
+    "t": "SITE BY",
+    "href": "https://delta9digital.com/",
+    "h": 17
+   },
+   {
+    "t": "",
+    "href": "https://delta9digital.com/",
+    "h": 28
+   },
+   {
+    "t": "START SHOPPING",
+    "href": "https://youbetchacannabis.com/products-old/",
+    "h": 53
+   }
+  ],
+  "menuEsc": true,
+  "cat": {
+   "cards": 40,
+   "cardCls": "wc-block-product post-584 product type-product status-publish has-post-thumbnail",
+   "firstCardY": 1799,
+   "cardW": 376,
+   "cols": 1,
+   "btns": [],
+   "h1": [],
+   "filters": false,
+   "pageH": 15790
+  },
+  "catAxe": [
+   {
+    "id": "aria-hidden-focus",
+    "impact": "serious",
+    "n": 1,
+    "help": "ARIA hidden element must not be focusable or contain focusable elements",
+    "ex": [
+     ".wc-block-mini-cart__drawer"
+    ]
+   },
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 4,
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "ex": [
+     ".post-1850 > .wp-container-core-group-is-layout-f77ec21e.is-content-justification-stretch.",
+     "div[data-id=\"b04cfd5b\"] > .wrapper__inner > .block-product-category.product-categories-con"
+    ]
+   },
+   {
+    "id": "link-name",
+    "impact": "serious",
+    "n": 6,
+    "help": "Links must have discernible text",
+    "ex": [
+     ".wp-duotone-ffffff-ffffff-1 > a[href$=\"youbetchacannabis.com/\"]",
+     ".wp-duotone-ffffff-ffffff-3 > a"
+    ]
+   }
+  ],
+  "prod": {
+   "blocks": [
+    {
+     "y": 756,
+     "h": 321,
+     "cls": "yb-single-product__flavors",
+     "text": "ANY TIME | Kiwi Strawberry | DAY TIME | Jasmine Lemon | NIGHT TIME | H"
+    },
+    {
+     "y": 206,
+     "h": 510,
+     "cls": "yb-single-product__heroImage",
+     "text": ""
+    },
+    {
+     "y": 1117,
+     "h": 731,
+     "cls": "yb-single-product__panel",
+     "text": "Description | The Experience | Nutritional facts |  | DAY TIME! For "
+    },
+    {
+     "y": 1872,
+     "h": 424,
+     "cls": "yb-single-product__purchase",
+     "text": "Blood Orange Lime | $20.00 | DAYTIME | 4 Pack — $20.00 | 12 Pack — $"
+    },
+    {
+     "y": 2360,
+     "h": 703,
+     "cls": "wp-block-group product-page-description-pattern has-border-color has-p",
+     "text": "Description | CBG | SUPPORTS CREATIVITY AND FLOW | UPLIFTING | WHOLE"
+    }
+   ],
+   "qty": [
+    {
+     "tag": "BUTTON",
+     "w": 48,
+     "h": 48,
+     "label": "Decrease quantity",
+     "fs": "20px"
+    },
+    {
+     "tag": "INPUT",
+     "w": 64,
+     "h": 48,
+     "label": "Quantity",
+     "fs": "16px"
+    },
+    {
+     "tag": "BUTTON",
+     "w": 48,
+     "h": 48,
+     "label": "Increase quantity",
+     "fs": "20px"
+    }
+   ],
+   "stickyAtc": [],
+   "canvas": []
+  },
+  "prodAxe": [
+   {
+    "id": "aria-hidden-focus",
+    "impact": "serious",
+    "n": 1,
+    "help": "ARIA hidden element must not be focusable or contain focusable elements",
+    "ex": [
+     ".wc-block-mini-cart__drawer"
+    ]
+   },
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 41,
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "ex": [
+     "button[data-wp-context=\"{\\\"id\\\":1083}\"] > .yb-single-product__flavorCard__mood",
+     "button[data-wp-context=\"{\\\"id\\\":1571}\"] > .yb-single-product__flavorCard__mood"
+    ]
+   },
+   {
+    "id": "link-name",
+    "impact": "serious",
+    "n": 6,
+    "help": "Links must have discernible text",
+    "ex": [
+     ".wp-duotone-ffffff-ffffff-11 > a[href$=\"youbetchacannabis.com/\"]",
+     ".wp-duotone-ffffff-ffffff-13 > a"
+    ]
+   }
+  ],
+  "atc": {
+   "url": "/product/blood-orange-lime/",
+   "drawerOpen": true,
+   "drawerText": "Your cart | (items: 1) | Products in cart | Blood Orange Lime | Maca, Yerba Mate | DAYTIME | 10MG THC | − | + | $20.00 | Subtotal | $20.00 | VIEW MY CART | GO TO CHECKOUT |  | Your cart is currently empty! |  | START SHOPPING",
+   "drawerBtns": [
+    "→",
+    "→/product/blood-orange-lime/",
+    "Blood Orange Lime→/product/blood-orange-lime/",
+    "−→",
+    "+→",
+    "→",
+    "VIEW MY CART→/cart/",
+    "GO TO CHECKOUT→/checkout/",
+    "START SHOPPING→/products-old/"
+   ],
+   "notice": [],
+   "badge": "1",
+   "liveRegions": 2,
+   "posts": [
+    {
+     "u": "/?wc-ajax=add_to_cart",
+     "s": 200
+    },
+    {
+     "u": "/?wc-ajax=update_order_review",
+     "s": 200
+    }
+   ]
+  },
+  "cart": {
+   "text": "× | Blood Orange Lime | (4 Pack) | Maca, Yerba Mate | DAYTIME | 10MG THC | $20.00 | − | Blood Orange Lime (4 Pack) quantity | + | $20.00 | Coupon: | APPLY COUPON | UPDATE CART | Cart totals | $20.00 | Flat rate: $12.00 | Shipping to MN. | Change address | $5.41 | $37.41 | CHECKOUT",
+   "checkoutY": 1740,
+   "checkoutHref": "https://youbetchacannabis.com/checkout/",
+   "h1": [
+    "Cart"
+   ],
+   "pageH": 5431
+  },
+  "cartAxe": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 2,
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "ex": [
+     ".variation-Ingredients:nth-child(2) > p",
+     ".shipping-calculator-button"
+    ]
+   },
+   {
+    "id": "link-name",
+    "impact": "serious",
+    "n": 6,
+    "help": "Links must have discernible text",
+    "ex": [
+     ".wp-duotone-ffffff-ffffff-1 > a[href$=\"youbetchacannabis.com/\"]",
+     ".wp-duotone-ffffff-ffffff-3 > a"
+    ]
+   }
+  ],
+  "checkout": {
+   "url": "/checkout/",
+   "fields": 18,
+   "required": 10,
+   "noAutocomplete": [
+    "order_comments"
+   ],
+   "unlabeled": [],
+   "fsUnder16": 18,
+   "express": false,
+   "payment": [],
+   "placeY": null,
+   "notices": [
+    "Returning customer? Click here to login",
+    "Have a coupon? Click here to enter your code"
+   ],
+   "headings": [],
+   "pageH": 6695,
+   "shipText": [
+    " Ship to a different address?",
+    "SHIPMENT\t"
+   ]
+  },
+  "checkoutAxe": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 4,
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "ex": [
+     ".product-quantity",
+     ".variation-Ingredients:nth-child(2) > p"
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "n": 1,
+    "help": "Elements must have their visible text as part of their accessible name",
+    "ex": [
+     ".showcoupon"
+    ]
+   },
+   {
+    "id": "link-name",
+    "impact": "serious",
+    "n": 6,
+    "help": "Links must have discernible text",
+    "ex": [
+     ".wp-duotone-ffffff-ffffff-1 > a[href$=\"youbetchacannabis.com/\"]",
+     ".wp-duotone-ffffff-ffffff-3 > a"
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "n": 1,
+    "help": "All touch targets must be 24px large, or leave sufficient space",
+    "ex": [
+     "button[aria-describedby=\"account_password\"]"
+    ]
+   }
+  ],
+  "cartEmptied": true,
+  "desk": {
+   "topBanners": [
+    "Checkout is Temporarily PAUSED. Need to order? Email info@northstarhemp.com. Thank you for your patience!\n\nSHOP\nABOUT US\nNEWS\nFAQ\nCONTACT\nAward Winning\nBeverages\nYummy\nGummies\n\nDay Time\n\nProductivity\n",
+    "Checkout is Temporarily PAUSED. Need to order? Email info@northstarhemp.com. Thank you for your patience!"
+   ],
+   "tabOrder": [
+    "info@northstarhemp.com",
+    "A",
+    "SHOP",
+    "ABOUT US",
+    "NEWS",
+    "FAQ",
+    "CONTACT",
+    "Login",
+    "Number of items in the",
+    "A",
+    "Award Winning",
+    "Beverages",
+    "A",
+    "Yummy"
+   ]
+  }
+ },
+ "html": {
+  "home": {
+   "uncompressedKB": 2770,
+   "interactivityDataKB": 1782,
+   "productsInData": 10
+  },
+  "product": {
+   "uncompressedKB": 1845,
+   "interactivityDataKB": 1434
+  },
+  "faq": {
+   "uncompressedKB": 335,
+   "interactivityDataKB": 3
+  },
+  "pageCache": "cache-control: max-age=600"
+ }
+}

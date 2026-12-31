@@ -14,7 +14,7 @@ page.on("requestfailed", (r) => errors.push(`request failed: ${r.url()}`));
 
 await page.goto(url, { waitUntil: "networkidle" });
 const tabs = await page.$$eval("nav.tabs button", (bs) => bs.map((b) => [b.dataset.tab, b.textContent.trim()]));
-let ok = tabs.length === 9;
+let ok = tabs.length === 10;
 for (const [id, label] of tabs) {
   await page.click(`nav.tabs button[data-tab="${id}"]`);
   await page.waitForTimeout(300);

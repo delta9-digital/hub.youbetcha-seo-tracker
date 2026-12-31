@@ -4,7 +4,7 @@
     "live": "https://youbetchacannabis.com",
     "old": "https://youbetchastg.wpenginepowered.com",
     "lastCrawl": "2026-12-28",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "auditDate": "2026-11-23",
     "preparedBy": "D9D (Delta 9 Digital)",
     "client": "North Star Hemp",
@@ -840,7 +840,7 @@
     "/where-to-buy/": "Does not exist yet (p2-2).",
     "/store-locator/": "Does not exist yet (p2-2)."
   },
-  "planIntro": "Built from the Nov 23 prioritized action plan, the SEO proposal phases and the Dec 28 UI/UX audit. Task notes record what the Dec 28 re-check found.",
+  "planIntro": "Built from the Nov 23 prioritized action plan, the SEO proposal phases, the Dec 28 UI/UX audit and the Dec 30 catch-up plan. Task notes record what the latest re-check found.",
   "plan": [
     {
       "title": "Phase 0: Quick wins (this week)",
@@ -865,6 +865,17 @@
               "impact": "High",
               "tags": [
                 "UI/UX audit"
+              ]
+            },
+            {
+              "id": "shop-1",
+              "text": "Decide how ordering works while checkout is paused, and make the site say one thing: either replace Add to Cart and checkout with an order-by-email request, or reopen checkout and take the banner down",
+              "status": "client",
+              "effort": "Decision, then 2 to 4 hours",
+              "impact": "High",
+              "note": "Dec 30: the banner on every page says \"Checkout is Temporarily PAUSED\", but Add to Cart works, the cart drawer offers Go to checkout, and the checkout page shows the card form and a Checkout button. We did not submit an order, so we don't know whether a payment would go through.",
+              "tags": [
+                "Catch-up plan"
               ]
             }
           ]
@@ -1010,13 +1021,14 @@
           "tasks": [
             {
               "id": "p1-8",
-              "text": "Cut homepage weight: lazy-load the mega-menu and below-the-fold images, serve sized WebP, and defer the 3D and form scripts. Target: under 3 MB and LCP under 2.5 seconds on mobile",
+              "text": "Cut image weight: resize and recompress the three heaviest homepage images, lazy-load everything below the first screen (menu images included), and serve images at the size they are shown. Target: homepage under 3 MB from this task alone",
               "status": "todo",
-              "effort": "1 to 2 days",
+              "effort": "1 day",
               "impact": "High",
-              "note": "Dec 28 lab test (fresh browser): the homepage is 7.1 MB in 165 requests, with LCP around 10.8 seconds. Category pages are about 4.5 MB.",
+              "note": "Dec 30 (phone, lab): the homepage is 6.9 MB and 4.5 MB of that is images. Three files make up 3.2 MB: a 1.6 MB background photo near the bottom of the page (also on category pages), a 1.1 MB photo, and the first hero slide (1948×2560 px, shown 376 px wide). 49 of 87 images load straight away, but only 5 are on the first screen; 46 have no width and height set. A hidden 2560 px age-gate crest also downloads on every page, even after the visitor has answered. Dec 28 (desktop): 7.1 MB in 165 requests.",
               "tags": [
-                "UI/UX audit"
+                "UI/UX audit",
+                "Catch-up plan"
               ]
             },
             {
@@ -1024,7 +1036,85 @@
               "text": "Run PageSpeed Insights (field data) on the homepage, a category page and a product page, mobile and desktop, and record Core Web Vitals here",
               "status": "todo",
               "effort": "1 hour",
-              "impact": "Medium"
+              "impact": "Medium",
+              "note": "Run it once now as the baseline and again after the speed tasks. Our lab numbers (Dec 30) come from one fresh browser on a fast connection; PageSpeed shows what real visitors get."
+            },
+            {
+              "id": "sp-1",
+              "text": "Make the first hero image load first: mark it high priority, serve a phone-sized version, and hold the other slides back until they are needed. Target: largest paint (LCP) under 2.5 seconds on a phone",
+              "status": "todo",
+              "effort": "2 to 3 hours",
+              "impact": "High",
+              "note": "Dec 30 (phone, lab): LCP 7.3 s on the homepage, 4.5 s on THC Drinks, 3.4 s on a product page. No page tells the browser which image matters most.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "sp-2",
+              "text": "Trim the product data built into every shop page: send only the fields the product cards and pickers use",
+              "status": "todo",
+              "effort": "1 day",
+              "impact": "High",
+              "note": "The homepage HTML is 2.8 MB before compression (488 KB over the wire). 1.7 MB of it is one block of product data for 10 products, with full image markup; two products are almost 500 KB each. Product pages carry 1.4 MB of it. The FAQ page, which has no product cards, is 335 KB.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "sp-3",
+              "text": "Fonts: convert the four brand fonts from TTF and OTF to WOFF2, preload the two used at the top of the page, and keep text visible while they load",
+              "status": "todo",
+              "effort": "1 to 2 hours",
+              "impact": "Medium",
+              "note": "415 KB of fonts on every page in 4 files (Poppins Regular 155 KB and Bold 151 KB as TTF). WOFF2 files are usually less than half that size.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "sp-4",
+              "text": "Load reCAPTCHA only when someone starts filling in a form",
+              "status": "todo",
+              "effort": "2 hours",
+              "impact": "Medium",
+              "note": "A 359 KB reCAPTCHA script loads on every page because the newsletter form is in the footer.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "sp-5",
+              "text": "Script and stylesheet diet: stop loading files on pages that don't use them and combine what is left. Target: under 45 script files and under 8 render-blocking stylesheets per page",
+              "status": "todo",
+              "effort": "2 to 3 days",
+              "impact": "High",
+              "note": "Every page loads 82 to 92 script files (1.3 MB) and 24 stylesheets, 23 of which hold up the first paint. That includes the WordPress editor components (267 KB), the cart and checkout bundle, the forms bundle and a wholesale-pricing table script on pages that show none of them.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "sp-6",
+              "text": "Page cache: keep pages cached for hours instead of 10 minutes, clear the cache on publish, and find out why an uncached page takes 2 to 4 seconds to build",
+              "status": "todo",
+              "effort": "Half a day",
+              "impact": "Medium",
+              "note": "Dec 30: pages are served with a 10-minute cache lifetime. The first, uncached hits took 2.4 s (product) and 4.1 s (THC Drinks) before any content arrived; cached hits took 0.2 to 0.4 s. Shoppers with an item in their cart normally skip the page cache, so they see the slow version.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "sp-7",
+              "text": "Stop the phone product page jumping while it loads: reserve the space for the can image and flavor cards. Target: layout shift (CLS) under 0.1",
+              "status": "todo",
+              "effort": "2 to 3 hours",
+              "impact": "Medium",
+              "note": "Dec 30: CLS 0.33 on the phone product page (Google counts 0.1 or less as good). Homepage 0.06, THC Drinks 0.00.",
+              "tags": [
+                "Catch-up plan"
+              ]
             }
           ]
         },
@@ -1062,7 +1152,8 @@
               "impact": "High",
               "tags": [
                 "UI/UX audit"
-              ]
+              ],
+              "note": "Dec 30: the phone menu lists Beverages, Gummies, Day Time, Any Time, Night Time, Strength and Additional Benefits only. Escape does not close it (a11y-5)."
             },
             {
               "id": "ux-3",
@@ -1101,7 +1192,107 @@
               "effort": "1 day",
               "impact": "High",
               "tags": [
-                "UI/UX audit"
+                "UI/UX audit",
+                "Catch-up plan"
+              ],
+              "note": "Dec 30: on a phone the purchase box comes after the can image, the flavor cards and the description tabs. The product name is 2.3 screens down and Add to Cart 2.5 screens down. On desktop the name starts at 773 px of an 800 px screen and Add to Cart sits at 918 px, below the fold. Contrast is tracked in a11y-1."
+            }
+          ]
+        },
+        {
+          "name": "Catch-up: shopping path and mobile",
+          "tasks": [
+            {
+              "id": "shop-2",
+              "text": "Phone product page: add a bar with the product name, price and Add to Cart that stays on screen while scrolling",
+              "status": "todo",
+              "effort": "Half a day",
+              "impact": "High",
+              "note": "Works together with ux-6, which moves the purchase box up.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "shop-3",
+              "text": "Shorter product cards and category intros on phones: two cards per row (or cards about half today's height), with the first product inside one and a half screens",
+              "status": "todo",
+              "effort": "1 day",
+              "impact": "High",
+              "note": "Dec 30: cards are 806 px tall, one per row, on an 844 px phone screen. The first Add to Cart button is 2.3 screens down on the homepage, 3 screens down on THC Drinks and 6.9 screens down on All Products. THC Drinks is 18.7 screens long for 5 products.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "mob-1",
+              "text": "Shrink the fixed header on phones: a one-line banner that can be closed or scrolls away. Target: 96 px or less",
+              "status": "todo",
+              "effort": "2 to 3 hours",
+              "impact": "High",
+              "note": "Dec 30: the header stays fixed at 142 px, a 3-line banner (78 px) plus the logo row (64 px). That is 17% of an 844 px phone screen on every page.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "mob-3",
+              "text": "Set form fields to 16 px text on phones so iPhones don't zoom the page when a field is tapped",
+              "status": "todo",
+              "effort": "30 min",
+              "impact": "Medium",
+              "note": "Dec 30: all 18 checkout fields and the newsletter field (14 px) are under 16 px.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "mob-4",
+              "text": "Fix the \"feel good vibes\" heading running into the Grown in Minnesota badge on phones",
+              "status": "todo",
+              "effort": "30 min",
+              "impact": "Low",
+              "note": "Seen on the checkout page at 390 px wide.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catch-up: accessibility",
+          "tasks": [
+            {
+              "id": "a11y-1",
+              "text": "Color contrast: bring all text to at least 4.5:1, starting with product pages. Pick one readable text color for each product panel color, and darken the header menu background",
+              "status": "todo",
+              "effort": "1 day",
+              "impact": "High",
+              "note": "Dec 30 scan: 41 failing elements on the product page, 7 on the homepage, 4 on THC Drinks, 4 on checkout and 2 in the cart. Lowest: inactive tab labels 1.4:1, description text 1.7:1 and the active tab 2.2:1 (pale green or orange on an orange panel); header menu links 3.2:1. Price and Add to Cart pass at 5.5:1.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "a11y-2",
+              "text": "Add the main-content landmark to the home, category, All Products, FAQ, About and Contact templates. WordPress then adds the skip link by itself",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "High",
+              "note": "Dec 30: only the product, cart and checkout templates have a main element, and those are the only pages with a skip link.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "a11y-3",
+              "text": "Give every link and button a name (the logo, the account icon, the menu image links) and keep the closed cart drawer out of keyboard reach",
+              "status": "todo",
+              "effort": "1 to 2 hours",
+              "impact": "Medium",
+              "note": "Dec 30 scan: 6 links with no name on every page. The closed cart drawer is hidden from screen readers but its buttons can still take keyboard focus.",
+              "tags": [
+                "Catch-up plan"
               ]
             }
           ]
@@ -1261,7 +1452,8 @@
               "impact": "Medium",
               "tags": [
                 "UI/UX audit"
-              ]
+              ],
+              "note": "Dec 30: the skip link follows from a11y-2. WordPress adds it by itself on templates that have a main-content landmark."
             },
             {
               "id": "ux-10",
@@ -1281,6 +1473,91 @@
               "impact": "Medium",
               "tags": [
                 "UI/UX audit"
+              ]
+            },
+            {
+              "id": "shop-4",
+              "text": "Show the shipping cost, where you ship and any free-shipping threshold on product pages and in the cart drawer, so the cart page is not the first place shoppers see it",
+              "status": "todo",
+              "effort": "2 hours",
+              "impact": "Medium",
+              "note": "Dec 30: a $20.00 4-pack comes to $37.41 in the cart ($12.00 flat-rate shipping plus $5.41 tax). Whether to offer a free-shipping threshold is North Star Hemp's call.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "shop-5",
+              "text": "Cart and checkout on phones: bring the Checkout button onto the first screen of the cart, take the marketing sections off the checkout page, and fold optional fields (company, address line 2, order notes) behind links",
+              "status": "todo",
+              "effort": "1 day",
+              "impact": "Medium",
+              "note": "Dec 30: on the cart page the Checkout button is 2.1 screens down. Checkout has 18 fields (10 required) and continues with the feature icons, FAQ and newsletter sections after the Checkout button. There is no Apple Pay or Google Pay button; whether one is possible depends on the payment processor.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "shop-6",
+              "text": "Confirm GA4 records the four shopping steps (view product, add to cart, begin checkout, purchase) and add any that are missing, so we can see where shoppers drop off",
+              "status": "todo",
+              "effort": "2 to 3 hours",
+              "impact": "Medium",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "mob-2",
+              "text": "Shorter pages on phones: show the shared sections (FAQ, feature icons, photo banners) once, trimmed or collapsed. Target: homepage under 15 screens",
+              "status": "todo",
+              "effort": "1 day",
+              "impact": "Medium",
+              "note": "Dec 30, screens of scrolling on a phone: homepage 27.5, All Products 26.9, THC Drinks 18.7, product page 13.8.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "mob-5",
+              "text": "After the fixes, test the buy path on a real iPhone (Safari) and Android phone (Chrome): home, category, product, add to cart, cart, checkout",
+              "status": "todo",
+              "effort": "1 hour",
+              "impact": "Medium",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "a11y-4",
+              "text": "Give the homepage video a pause button (it plays on a loop with no controls) and stop it for visitors who ask for reduced motion",
+              "status": "todo",
+              "effort": "1 to 2 hours",
+              "impact": "Medium",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "a11y-5",
+              "text": "Keyboard: Escape closes the phone menu and the age gate; focus stays inside an open menu, drawer or gate and returns to the button that opened it",
+              "status": "todo",
+              "effort": "Half a day",
+              "impact": "Medium",
+              "note": "Escape closes neither the phone menu (Dec 30) nor the age gate (Dec 28). Already good: all 58 links and buttons we tested show a visible focus ring.",
+              "tags": [
+                "Catch-up plan"
+              ]
+            },
+            {
+              "id": "a11y-6",
+              "text": "Add the automated accessibility scan (axe, WCAG 2.2 AA) to this tracker's UI/UX check, and do one screen-reader pass of the buy path. Target: 0 failures on the five key pages",
+              "status": "todo",
+              "effort": "Half a day",
+              "impact": "Medium",
+              "note": "Dec 30 baseline: 93 failing elements across the homepage (14), THC Drinks (11), product page (48), cart (8) and checkout (12).",
+              "tags": [
+                "Catch-up plan"
               ]
             }
           ]
@@ -2557,7 +2834,13 @@
           "tasks": [
             "q-1",
             "q-10",
-            "ux-6"
+            "shop-1",
+            "ux-6",
+            "shop-2",
+            "shop-3",
+            "shop-4",
+            "shop-5",
+            "shop-6"
           ],
           "old": 6,
           "oldNote": "One Products page grouped into gummies, bars and drinks. On product pages, the name, price and Add to cart sit above the fold. But 8 of the 22 products in the sitemap were 404s."
@@ -2592,10 +2875,17 @@
           "note": "No horizontal overflow. The banner takes 3 lines; on product pages, the price and Add to Cart sit after the can image and a flavor grid; footer links are small.",
           "future": 8,
           "tasks": [
+            "mob-1",
             "ux-6",
+            "shop-2",
+            "shop-3",
+            "ux-2",
             "ux-8",
+            "mob-2",
+            "mob-3",
+            "mob-4",
             "ux-10",
-            "ux-2"
+            "mob-5"
           ],
           "old": 6,
           "oldNote": "Full menu with search and no horizontal overflow. On product pages, the price and Add to cart come after the can image and gallery."
@@ -2606,11 +2896,17 @@
           "note": "No H1 on key templates; the menu's H2s come first on every page; 34 of 87 homepage images have empty or no alt; 4 image links (the logo and menu images) have no accessible name; newsletter field has a placeholder but no label; no skip link on home, shop, FAQ, About or Contact.",
           "future": 8,
           "tasks": [
+            "a11y-1",
+            "a11y-2",
+            "a11y-3",
             "q-5",
             "ux-5",
             "q-9",
             "ux-9",
-            "ux-8"
+            "ux-8",
+            "a11y-4",
+            "a11y-5",
+            "a11y-6"
           ],
           "old": 6,
           "oldNote": "Skip link on every page, one H1 on most pages (none on the homepage), only 2 or 3 images per page without alt, 2 unnamed controls on product pages."
@@ -2622,6 +2918,13 @@
           "future": 7,
           "tasks": [
             "p1-8",
+            "sp-1",
+            "sp-2",
+            "sp-3",
+            "sp-4",
+            "sp-5",
+            "sp-6",
+            "sp-7",
             "p1-9"
           ],
           "old": 8,
@@ -3290,6 +3593,10 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-30",
+      "text": "Catch-up plan added for the four areas where the new site trails the old one: speed, shopping path, mobile and accessibility. New measurements (page weight by type, buy-path walk on a phone, contrast and an automated accessibility scan), 24 new tasks, and a target number for each area."
+    },
+    {
       "date": "2026-12-29",
       "text": "UI/UX audit of the old site added (same checks and viewports): old 5.2 vs live 5.1. Old column in the scorecard and page-by-page tables, old screenshots and an old-site checks table. The age-gate × and missing-https exit URL were already on the old site."
     },
@@ -3321,5 +3628,379 @@
       "date": "2026-09-16",
       "text": "SEO proposal: discovery audit, then technical, content and authority phases."
     }
-  ]
+  ],
+  "catchup": {
+    "title": "Catch-up plan: speed, shopping path, mobile and accessibility",
+    "date": "2026-12-30",
+    "intro": "These are the four areas where the new site scores below the old one in the UI/UX audit. For each one: what we measured, what is causing it, the fixes in the order we would do them, and the number that tells us it worked.",
+    "method": "Measured Dec 30 on the live site in a fresh browser with analytics blocked and the age gate already answered. Phone = 390×844, desktop = 1280×800. Speed figures are lab numbers from one run on a fast connection, so real phones will be slower. To walk the buy path we added one item to the cart and removed it again; no order was submitted.",
+    "areas": [
+      {
+        "id": "speed",
+        "area": "Speed",
+        "old": 8,
+        "now": 3,
+        "target": 7,
+        "headline": "The homepage is 6.9 MB on a phone. Two thirds of that is images, most of them far below the first screen, and every page carries about 90 script files.",
+        "causes": [
+          "Images are 4.5 MB of the homepage, and three files are 3.2 MB of that. 49 of 87 images load straight away; 5 are on the first screen.",
+          "The main hero image is not marked as the priority, so the largest paint lands at 7.3 seconds.",
+          "Shop pages carry 1.4 to 1.7 MB of product data inside the HTML itself.",
+          "82 to 92 script files (1.3 MB) and 24 stylesheets load on every page, including reCAPTCHA (359 KB) and editor code that visitors never use.",
+          "Fonts are 415 KB in older file formats.",
+          "Pages are cached for only 10 minutes; an uncached page took 2.4 to 4.1 seconds to start arriving."
+        ],
+        "measures": [
+          {
+            "metric": "Homepage weight (phone)",
+            "now": "6.9 MB",
+            "target": "Under 2 MB",
+            "old": "0.8 to 2 MB per page"
+          },
+          {
+            "metric": "Largest paint, LCP (phone, lab)",
+            "now": "Home 7.3 s · category 4.5 s · product 3.4 s",
+            "target": "Under 2.5 s on all three",
+            "old": "0.3 to 2.7 s"
+          },
+          {
+            "metric": "Layout shift, CLS (phone product page)",
+            "now": "0.33",
+            "target": "Under 0.1"
+          },
+          {
+            "metric": "Script files per page",
+            "now": "82 to 92",
+            "target": "Under 45"
+          },
+          {
+            "metric": "Render-blocking stylesheets",
+            "now": "23",
+            "target": "Under 8"
+          },
+          {
+            "metric": "Time to first byte, uncached page",
+            "now": "2.4 to 4.1 s",
+            "target": "Under 1 s"
+          },
+          {
+            "metric": "PageSpeed Insights, Core Web Vitals",
+            "now": "Not yet recorded (p1-9)",
+            "target": "All three pass on mobile"
+          }
+        ],
+        "tasks": [
+          "p1-9",
+          "p1-8",
+          "sp-1",
+          "sp-3",
+          "sp-4",
+          "sp-7",
+          "sp-2",
+          "sp-6",
+          "sp-5"
+        ],
+        "good": "Already fine: files are compressed and cached long-term in the browser, and cached pages start arriving in 0.2 to 0.4 seconds."
+      },
+      {
+        "id": "shopping",
+        "area": "Shopping path",
+        "old": 6,
+        "now": 4,
+        "target": 8.5,
+        "headline": "The path to buying has dead ends at the start, a long scroll in the middle, and a mixed message at the end: the banner says checkout is paused while the checkout page still takes card details.",
+        "causes": [
+          "Shop, Start shopping and Return to shop lead to /products-old/; Shop Chocolates leads to a 404.",
+          "The banner says checkout is paused, but Add to Cart, the cart and the checkout form all still work.",
+          "On a phone product page, Add to Cart is 2.5 screens down, after the can image, the flavor cards and the description tabs. On desktop it is just below the fold.",
+          "Product cards fill a whole phone screen each, so the first Add to Cart is 2.3 to 6.9 screens down on listing pages.",
+          "Shipping ($12.00 flat on a $20.00 pack) first appears on the cart page.",
+          "On the phone cart the Checkout button is 2.1 screens down; checkout has 18 fields and no express pay."
+        ],
+        "measures": [
+          {
+            "metric": "Links to /products-old/ or a 404 in the buy path",
+            "now": "4 (Shop, Start shopping, Return to shop, Shop Chocolates)",
+            "target": "0"
+          },
+          {
+            "metric": "Banner and checkout agree",
+            "now": "No",
+            "target": "Yes"
+          },
+          {
+            "metric": "Add to Cart on a phone product page",
+            "now": "2.5 screens down",
+            "target": "On the first screen, or always on screen"
+          },
+          {
+            "metric": "Add to Cart on a desktop product page",
+            "now": "918 px (below an 800 px fold)",
+            "target": "Above the fold",
+            "old": "Above the fold"
+          },
+          {
+            "metric": "First Add to Cart on THC Drinks (phone)",
+            "now": "3 screens down",
+            "target": "Within 1.5 screens"
+          },
+          {
+            "metric": "Checkout button on the phone cart",
+            "now": "2.1 screens down",
+            "target": "On the first screen"
+          },
+          {
+            "metric": "Funnel tracking in GA4",
+            "now": "Not confirmed",
+            "target": "4 steps recorded"
+          }
+        ],
+        "tasks": [
+          "q-1",
+          "q-10",
+          "ux-3",
+          "shop-1",
+          "ux-6",
+          "shop-2",
+          "shop-3",
+          "shop-4",
+          "shop-5",
+          "shop-6"
+        ],
+        "good": "Already fine: Add to Cart responds straight away and opens a clear cart drawer with View my cart and Go to checkout; quantity buttons are large and labeled."
+      },
+      {
+        "id": "mobile",
+        "area": "Mobile",
+        "old": 6,
+        "now": 5,
+        "target": 8,
+        "headline": "Nothing is broken on a phone, but everything is tall: a fixed header that takes a sixth of the screen, one product per screen, and a homepage 27 screens long.",
+        "causes": [
+          "The fixed header is 142 px (a 3-line banner plus the logo row), 17% of the screen on every page.",
+          "Product cards are 806 px tall, one per row.",
+          "The purchase box on product pages comes third, after the image and the flavor cards and tabs.",
+          "The phone menu has no About, News, FAQ or Contact.",
+          "41 of 46 footer links are under 24 px tall.",
+          "Checkout and newsletter fields use text under 16 px, which makes iPhones zoom in on tap."
+        ],
+        "measures": [
+          {
+            "metric": "Fixed header height",
+            "now": "142 px (17% of the screen)",
+            "target": "96 px or less"
+          },
+          {
+            "metric": "Homepage length",
+            "now": "27.5 screens",
+            "target": "Under 15 screens"
+          },
+          {
+            "metric": "Product card height",
+            "now": "806 px, one per row",
+            "target": "About 420 px, or two per row"
+          },
+          {
+            "metric": "Footer links under 24 px tall",
+            "now": "41 of 46",
+            "target": "0"
+          },
+          {
+            "metric": "Form fields under 16 px",
+            "now": "18 on checkout, 1 in the footer",
+            "target": "0"
+          },
+          {
+            "metric": "Site sections in the phone menu",
+            "now": "Shop filters only",
+            "target": "Shop, About, News, FAQ, Contact",
+            "old": "All five, plus search"
+          }
+        ],
+        "tasks": [
+          "mob-1",
+          "ux-6",
+          "shop-2",
+          "shop-3",
+          "ux-2",
+          "mob-3",
+          "mob-4",
+          "ux-8",
+          "mob-2",
+          "shop-5",
+          "ux-10",
+          "mob-5"
+        ],
+        "good": "Already fine: no sideways scrolling on any page, the menu button is 44 px, quantity buttons are 48 px, and no text is smaller than 12 px."
+      },
+      {
+        "id": "accessibility",
+        "area": "Accessibility",
+        "old": 6,
+        "now": 4,
+        "target": 8,
+        "headline": "An automated scan finds 93 failing elements on five key pages. Most are text colors on the product page; the rest are a handful of template issues that repeat on every page.",
+        "causes": [
+          "Low contrast: 41 elements on the product page, down to 1.4:1 where 4.5:1 is the minimum.",
+          "No main-content landmark or skip link on home, category, FAQ, About and Contact.",
+          "No H1 on home, category and product pages; the first heading on every page is the menu's \"Beverages\".",
+          "6 links with no name on every page (logo, account icon, menu images); 900 of 1,348 images have empty or no alt text.",
+          "The homepage video loops with no pause button; Escape does not close the phone menu or the age gate.",
+          "The newsletter field has no label; footer links are small tap targets."
+        ],
+        "measures": [
+          {
+            "metric": "Automated scan failures (5 key pages)",
+            "now": "93 elements",
+            "target": "0"
+          },
+          {
+            "metric": "Lowest text contrast",
+            "now": "1.4:1",
+            "target": "4.5:1 or better"
+          },
+          {
+            "metric": "Templates with a main landmark and skip link",
+            "now": "3 of 8 checked",
+            "target": "All",
+            "old": "Skip link on every page"
+          },
+          {
+            "metric": "Pages with exactly one H1",
+            "now": "28 sitemap pages have none",
+            "target": "Every page"
+          },
+          {
+            "metric": "Links and buttons with no name",
+            "now": "6 per page",
+            "target": "0"
+          },
+          {
+            "metric": "Buy path usable by keyboard and screen reader",
+            "now": "Not tested end to end",
+            "target": "Passes one manual run"
+          }
+        ],
+        "tasks": [
+          "a11y-2",
+          "a11y-3",
+          "q-5",
+          "ux-5",
+          "ux-9",
+          "a11y-1",
+          "ux-8",
+          "q-9",
+          "ux-1",
+          "a11y-4",
+          "a11y-5",
+          "a11y-6"
+        ],
+        "good": "Already fine: every link and button we tested shows a visible focus ring, checkout fields are all labeled, the page language is set, and price and Add to Cart pass contrast."
+      }
+    ],
+    "waves": [
+      {
+        "name": "This week",
+        "sub": "Fast fixes, no design decisions",
+        "days": "About 3 days of work",
+        "goal": "Close the dead ends, take the heaviest images off the page, and fix the template issues that repeat on every page.",
+        "tasks": [
+          "p1-9",
+          "q-1",
+          "q-10",
+          "ux-3",
+          "shop-1",
+          "p1-8",
+          "sp-3",
+          "sp-4",
+          "a11y-2",
+          "a11y-3",
+          "mob-3",
+          "mob-4"
+        ]
+      },
+      {
+        "name": "Weeks 2 and 3",
+        "sub": "The screens people buy on",
+        "days": "About 6 days of work",
+        "goal": "Get the product name, price and Add to Cart in front of the shopper on every screen size, and make the text readable.",
+        "tasks": [
+          "ux-6",
+          "shop-2",
+          "shop-3",
+          "mob-1",
+          "ux-2",
+          "a11y-1",
+          "sp-1",
+          "sp-7",
+          "q-5",
+          "ux-5",
+          "ux-8",
+          "ux-9"
+        ]
+      },
+      {
+        "name": "Week 4 onward",
+        "sub": "Deeper work, then re-measure",
+        "days": "About 9 days of work",
+        "goal": "Slim down what every page loads, tidy cart and checkout, finish the accessibility work, and re-run all the measurements.",
+        "tasks": [
+          "sp-2",
+          "sp-5",
+          "sp-6",
+          "shop-4",
+          "shop-5",
+          "shop-6",
+          "mob-2",
+          "q-9",
+          "ux-1",
+          "ux-10",
+          "a11y-4",
+          "a11y-5",
+          "a11y-6",
+          "mob-5"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "text": "Is checkout paused or open? If paused, should shoppers send an order request by email instead? The site currently says both.",
+        "task": "shop-1"
+      },
+      {
+        "text": "Is there a free-shipping threshold, and which states do you ship to? We'll show it on product pages.",
+        "task": "shop-4"
+      },
+      {
+        "text": "Does the payment processor allow Apple Pay or Google Pay?",
+        "task": "shop-5"
+      }
+    ],
+    "shots": [
+      {
+        "file": "catchup-product-1.jpg",
+        "label": "Product page · phone · first screen",
+        "caption": "The fixed header takes 142 px. No product name, price or Add to Cart yet.",
+        "alt": "Phone product page showing the paused-checkout banner, the header and a large Blood Orange Lime can"
+      },
+      {
+        "file": "catchup-product-3.jpg",
+        "label": "Product page · phone · third screen",
+        "caption": "The name, price and Add to Cart arrive on the third screen.",
+        "alt": "Phone product page scrolled to the purchase box with the name Blood Orange Lime, $20.00, a pack picker and Add To Cart"
+      },
+      {
+        "file": "catchup-category.jpg",
+        "label": "THC Drinks · phone · first screen",
+        "caption": "The intro fills the first two screens; the first product starts 2.1 screens down.",
+        "alt": "Phone category page showing the header, the heading Award Winning Beverages and a large can drawing"
+      },
+      {
+        "file": "catchup-checkout.jpg",
+        "label": "Checkout · phone",
+        "caption": "The banner says checkout is paused, but the card form and Checkout button are still here.",
+        "alt": "Phone checkout page showing a credit card form, an age confirmation checkbox and a Checkout button"
+      }
+    ]
+  }
 }
